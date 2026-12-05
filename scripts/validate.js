@@ -40,6 +40,7 @@ if (!Array.isArray(vocab.words)) {
   process.exit(1);
 }
 const MAX_THEMES_PER_WORD = 3;
+const STARTS_WITH_VOWEL = /^[aeiouâàäéèêëîïôöûùüœ]/i;
 const knownThemes = new Set(Array.isArray(vocab.themes) ? vocab.themes : []);
 if (!Array.isArray(vocab.themes) || vocab.themes.length === 0 || !vocab.themes.every(isText)) errors.push('"themes" (top level) must be a list of theme names');
 else if (knownThemes.size !== vocab.themes.length) errors.push('"themes" (top level) lists a theme twice');
@@ -72,6 +73,11 @@ for (const [index, w] of vocab.words.entries()) {
     if (w.article === 'le' && w.gender === 'f') fail('article "le" with gender f');
     if (w.article === 'la' && w.gender !== 'f') fail('article "la" needs gender f');
     if (w.article === "l'" && isText(w.fr) && !/^[aeiouyhâàäéèêëîïôöûùüœ]/i.test(w.fr)) fail("article l' but the word doesn't start with a vowel or h");
+    // le / la before a vowel elides to l'; y (le yaourt) and h (le haricot, la Hongrie) can take either, so they aren't checked
+    if ((w.article === 'le' || w.article === 'la') && isText(w.fr) && STARTS_WITH_VOWEL.test(w.fr)) fail(`article "${w.article}" before a vowel: use l'`);
+    for (const alt of w.alt || []) {
+      if (isText(alt) && /^(le|la) /i.test(alt) && STARTS_WITH_VOWEL.test(alt.slice(3))) fail(`alt "${alt}": le / la before a vowel, use l'`);
+    }
     if (w.article === 'les' && w.pluralOnly !== true) fail('article "les" needs "pluralOnly": true');
     if (w.pluralOnly !== undefined && typeof w.pluralOnly !== 'boolean') fail('pluralOnly must be true or false');
     if (w.inTo !== undefined && !isText(w.inTo)) fail('inTo must be text');

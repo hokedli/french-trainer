@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 31,
   "themes": [
     "People & identity",
     "Jobs & work",
@@ -291,6 +291,7 @@
         "People & identity",
         "Language & grammar"
       ],
+      "tip": "In \"vingt-deux\" the proper word is \"le trait d'union\" (hyphen); \"le tiret\" is really the dash, but people often say it for both.",
       "examples": [
         {
           "fr": "Vingt-deux s'écrit avec un tiret.",
@@ -860,8 +861,7 @@
       ],
       "examples": [
         {
-          "fr": "Martin est au travail.",
-          "en": "Martin is at work."
+          "fr": "Martin est au travail."
         }
       ]
     },
@@ -2363,6 +2363,9 @@
         "Jobs & work",
         "Transport"
       ],
+      "alt": [
+        "la chauffeur"
+      ],
       "tip": "For a woman say \"elle est chauffeur\". \"Une chauffeuse\" is a low armless chair.",
       "confusables": [
         "n-conducteur"
@@ -2385,6 +2388,9 @@
         "Transport"
       ],
       "kindOf": "n-chauffeur",
+      "alt": [
+        "la chauffeur de bus"
+      ],
       "tip": "For a woman say \"elle est chauffeur\". \"Une chauffeuse\" is a low armless chair.",
       "confusables": [
         "n-conducteur"
@@ -2407,6 +2413,9 @@
         "Transport"
       ],
       "kindOf": "n-chauffeur",
+      "alt": [
+        "la chauffeur de taxi"
+      ],
       "tip": "For a woman say \"elle est chauffeur\". \"Une chauffeuse\" is a low armless chair.",
       "confusables": [
         "n-conducteur"
@@ -4182,14 +4191,19 @@
     {
       "id": "n-nom",
       "type": "noun",
-      "en": "noun (also: name)",
+      "en": "name; noun",
       "fr": "nom",
       "gender": "m",
       "article": "le",
       "themes": [
+        "People & identity",
         "Language & grammar"
       ],
       "examples": [
+        {
+          "fr": "Quel est votre nom ?",
+          "en": "What is your name?"
+        },
         {
           "fr": "On utilise « une » avec un nom féminin.",
           "en": "We use \"une\" with a feminine noun."
@@ -4453,6 +4467,9 @@
       "article": "la",
       "themes": [
         "Common words"
+      ],
+      "confusables": [
+        "adj-fin"
       ],
       "examples": [
         {
@@ -6005,6 +6022,9 @@
         "Food & dishes"
       ],
       "tip": "Also: \"faire la cuisine\".",
+      "confusables": [
+        "v-cuire"
+      ],
       "examples": [
         {
           "fr": "Oui, je cuisine souvent.",
@@ -6405,22 +6425,19 @@
       "themes": [
         "Common words"
       ],
-      "acceptedSynonyms": [
-        "v-croire"
-      ],
       "tip": "\"penser à\" = to think about; to remember to: \"Pense à acheter du pain !\" For an opinion, \"je pense que\" = \"je crois que\".",
       "examples": [
         {
           "fr": "Il pense que l'art moderne est génial.",
           "en": "He thinks modern art is great."
         },
-        { 
-          "fr": "Pense à acheter du pain, s'il te plaît !", 
-          "en": "Remember to buy bread, please!" 
+        {
+          "fr": "Pense à acheter du pain, s'il te plaît !",
+          "en": "Remember to buy bread, please!"
         },
-        { 
-          "fr": "Je pense à toi.", 
-          "en": "I'm thinking of you." 
+        {
+          "fr": "Je pense à toi.",
+          "en": "I'm thinking of you."
         }
       ]
     },
@@ -7347,6 +7364,9 @@
       "rule": "-cer",
       "themes": [
         "Common words"
+      ],
+      "confusables": [
+        "v-recommencer"
       ],
       "examples": [
         {
@@ -8718,7 +8738,7 @@
       "themes": [
         "Describing"
       ],
-      "tip": "plural: \"locaux / locales\".",
+      "tip": "Plural: \"locaux / locales\".",
       "examples": [
         {
           "fr": "C'est 100 % local !",
@@ -9202,7 +9222,7 @@
       "themes": [
         "Colours"
       ],
-      "tip": "never changes.",
+      "tip": "It never changes.",
       "examples": [
         {
           "fr": "Une carotte orange.",
@@ -9318,7 +9338,7 @@
         "Colours",
         "Describing"
       ],
-      "tip": "never changes.",
+      "tip": "It never changes.",
       "confusables": [
         "adj-brun"
       ],
@@ -11095,6 +11115,9 @@
       "themes": [
         "Linking words"
       ],
+      "acceptedSynonyms": [
+        "x-car"
+      ],
       "tip": "\"parce qu'\" before a vowel: \"parce qu'il est calme\". \"parce que\" + sentence = the reason; \"pour\" + infinitive = the aim.",
       "examples": [
         {
@@ -11552,6 +11575,9 @@
       "fr": "en général",
       "themes": [
         "Common words"
+      ],
+      "acceptedSynonyms": [
+        "x-d-habitude"
       ],
       "examples": [
         {
@@ -12331,6 +12357,9 @@
       "themes": [
         "Time & dates"
       ],
+      "confusables": [
+        "n-soiree"
+      ],
       "examples": [
         {
           "fr": "Tu téléphones à ta mère tous les soirs.",
@@ -12730,7 +12759,7 @@
       "themes": [
         "Time & dates"
       ],
-      "tip": "say \"oot\"",
+      "tip": "Say \"oot\".",
       "examples": [
         {
           "fr": "Je suis né en août.",
@@ -13813,13 +13842,12 @@
       ]
     },
     {
-      "id": "n-pyramides",
+      "id": "n-pyramide",
       "type": "noun",
-      "en": "pyramids",
-      "fr": "pyramides",
+      "en": "pyramid",
+      "fr": "pyramide",
       "gender": "f",
-      "article": "les",
-      "pluralOnly": true,
+      "article": "la",
       "themes": [
         "Travel & sightseeing"
       ],
@@ -13912,6 +13940,9 @@
       "article": "le",
       "themes": [
         "Transport"
+      ],
+      "confusables": [
+        "x-car"
       ],
       "examples": [
         {
@@ -15382,6 +15413,9 @@
       "article": "la",
       "themes": [
         "Hobbies & free time"
+      ],
+      "confusables": [
+        "n-batterie-power"
       ],
       "examples": [
         {
@@ -17645,24 +17679,6 @@
       ]
     },
     {
-      "id": "n-aliments",
-      "type": "noun",
-      "en": "foods, groceries",
-      "fr": "aliments",
-      "gender": "m",
-      "article": "les",
-      "pluralOnly": true,
-      "themes": [
-        "Food & dishes"
-      ],
-      "examples": [
-        {
-          "fr": "Les aliments au marché.",
-          "en": "The food at the market."
-        }
-      ]
-    },
-    {
       "id": "n-pique-nique",
       "type": "noun",
       "en": "picnic",
@@ -19191,7 +19207,7 @@
     {
       "id": "x-faire-une-reservation",
       "type": "expression",
-      "en": "to make a reservation, to book",
+      "en": "to make a reservation",
       "fr": "faire une réservation",
       "themes": [
         "Restaurant & café"
@@ -19806,6 +19822,9 @@
       "article": "le",
       "themes": [
         "Animals"
+      ],
+      "confusables": [
+        "n-cheveux"
       ],
       "examples": [
         {
@@ -20857,6 +20876,9 @@
       "themes": [
         "Clothes & accessories"
       ],
+      "confusables": [
+        "n-anneau"
+      ],
       "examples": [
         {
           "fr": "Une bague rouge.",
@@ -21365,7 +21387,7 @@
       "themes": [
         "Body & health"
       ],
-      "tip": "same \"œ\" sound as \"sœur\".",
+      "tip": "Same \"œ\" sound as \"sœur\".",
       "examples": [
         {
           "fr": "Le cœur est rouge.",
@@ -25577,7 +25599,7 @@
       "alt": [
         "le kilogramme"
       ],
-      "tip": "quantity + \"de\": \"un kilo de pommes\".",
+      "tip": "Quantity + \"de\": \"un kilo de pommes\".",
       "examples": [
         {
           "fr": "Un kilo de pêches.",
@@ -26773,11 +26795,35 @@
       "themes": [
         "Everyday objects"
       ],
+      "acceptedSynonyms": [
+        "n-smartphone"
+      ],
+      "alt": [
+        "le téléphone portable",
+        "le téléphone tactile"
+      ],
       "tip": "\"le (téléphone) portable\" = mobile phone; \"un ordinateur portable\" = laptop.",
       "examples": [
         {
           "fr": "On regarde sur mon portable ?",
           "en": "Shall we look on my phone?"
+        }
+      ]
+    },
+    {
+      "id": "n-ecran-tactile",
+      "type": "noun",
+      "en": "touchscreen",
+      "fr": "écran tactile",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Everyday objects"
+      ],
+      "examples": [
+        {
+          "fr": "La tablette a un grand écran tactile.",
+          "en": "The tablet has a big touchscreen."
         }
       ]
     },
@@ -27883,7 +27929,8 @@
       "gender": "m",
       "article": "le",
       "themes": [
-        "Countries"
+        "Nature & weather",
+        "Travel & sightseeing"
       ],
       "tip": "\"le nord\", \"le sud\", \"l'est\", \"l'ouest\".",
       "examples": [
@@ -28073,6 +28120,9 @@
         "Shopping"
       ],
       "tip": "Also: silver.",
+      "confusables": [
+        "n-argent-silver"
+      ],
       "examples": [
         {
           "fr": "Économisez de l'argent !",
@@ -28605,7 +28655,7 @@
         "Shopping",
         "Transport"
       ],
-      "tip": "free time = \"le temps libre\".",
+      "tip": "Free time = \"le temps libre\".",
       "examples": [
         {
           "fr": "Les transports en commun sont gratuits.",
@@ -28669,7 +28719,7 @@
     {
       "id": "adj-rapide",
       "type": "adjective",
-      "en": "fast, quick",
+      "en": "fast, quick (adjective)",
       "masc": "rapide",
       "fem": "rapide",
       "themes": [
@@ -29187,7 +29237,7 @@
         "Shopping"
       ],
       "kindOf": "n-tarif",
-      "tip": "for children, students, retired people…",
+      "tip": "For children, students, retired people…",
       "examples": [
         {
           "fr": "Le tarif réduit, c'est moins cher.",
@@ -29228,6 +29278,9 @@
         "Transport"
       ],
       "tip": "\"une place côté fenêtre\" = a window seat.",
+      "confusables": [
+        "n-vitre"
+      ],
       "examples": [
         {
           "fr": "Isabelle est près de la fenêtre.",
@@ -29797,7 +29850,7 @@
     {
       "id": "v-retirer",
       "type": "verb",
-      "en": "to withdraw (money); to take off",
+      "en": "to withdraw (money)",
       "infinitive": "retirer",
       "conj": [
         "retire",
@@ -30171,6 +30224,7 @@
         "Hobbies & free time",
         "Town & places"
       ],
+      "kindOf": "n-salle",
       "examples": [
         {
           "fr": "La salle de concert est rue Mozart.",
@@ -30422,6 +30476,9 @@
         "le baccalauréat"
       ],
       "tip": "The exam at the end of the \"lycée\".",
+      "confusables": [
+        "n-bac-tray"
+      ],
       "examples": [
         {
           "fr": "Il passe le bac à 18 ans.",
@@ -30648,6 +30705,9 @@
         "School & studies",
         "Jobs & work"
       ],
+      "acceptedSynonyms": [
+        "n-cafeteria"
+      ],
       "examples": [
         {
           "fr": "La cantine est au troisième étage.",
@@ -30665,6 +30725,7 @@
       "themes": [
         "Jobs & work"
       ],
+      "kindOf": "n-salle",
       "examples": [
         {
           "fr": "La salle de réunion est au sixième étage.",
@@ -30830,7 +30891,7 @@
       ],
       "examples": [
         {
-          "fr": "La Lune est belle ce soir.",
+          "fr": "La lune est belle ce soir.",
           "en": "The moon is beautiful tonight."
         }
       ]
@@ -31192,6 +31253,9 @@
         "Common words"
       ],
       "tip": "\"passer devant\" = to go past; \"passer un examen\" = to take an exam.",
+      "confusables": [
+        "v-repasser"
+      ],
       "examples": [
         {
           "fr": "Vous passez devant la boulangerie.",
@@ -31614,6 +31678,9 @@
       "fr": "il fait froid",
       "themes": [
         "Nature & weather"
+      ],
+      "acceptedSynonyms": [
+        "x-il-fait-un-froid-de-canard"
       ],
       "tip": "\"il fait chaud\" = it's hot.",
       "examples": [
@@ -32949,6 +33016,9 @@
       "themes": [
         "Clothes & accessories"
       ],
+      "confusables": [
+        "n-foulard"
+      ],
       "examples": [
         {
           "fr": "En hiver, je porte une écharpe.",
@@ -33057,6 +33127,9 @@
         "Clothes & accessories"
       ],
       "tip": "\"en cuir\" = (made of) leather.",
+      "confusables": [
+        "v-cuire"
+      ],
       "examples": [
         {
           "fr": "Ma veste est en cuir.",
@@ -33117,7 +33190,7 @@
       "examples": [
         {
           "fr": "Quelle est ta matière préférée ?",
-          "en": "What is your favourite (school) subject ?"
+          "en": "What is your favourite (school) subject?"
         }
       ]
     },
@@ -33492,6 +33565,9 @@
         "Town & places"
       ],
       "tip": "\"entrer dans\" + place.",
+      "confusables": [
+        "v-rentrer"
+      ],
       "examples": [
         {
           "fr": "Ils vont entrer dans la cathédrale.",
@@ -33861,7 +33937,7 @@
     {
       "id": "x-au-minimum",
       "type": "expression",
-      "en": "at least, minimum",
+      "en": "at least",
       "fr": "au minimum",
       "themes": [
         "Quantity & degree"
@@ -34416,6 +34492,9 @@
         "Clothes & accessories",
         "Home & housework"
       ],
+      "acceptedSynonyms": [
+        "n-pantoufle"
+      ],
       "alt": [
         "les chaussons"
       ],
@@ -34558,6 +34637,9 @@
       ],
       "alt": [
         "le portique de sécurité"
+      ],
+      "confusables": [
+        "n-portail"
       ],
       "examples": [
         {
@@ -34749,6 +34831,9 @@
       ],
       "themes": [
         "Clothes & accessories"
+      ],
+      "confusables": [
+        "v-se-deshabiller"
       ],
       "examples": [
         {
@@ -35326,6 +35411,9 @@
         "Position words"
       ],
       "tip": "\"la taille au-dessus\" = the next size up.",
+      "confusables": [
+        "x-en-dessous"
+      ],
       "examples": [
         {
           "fr": "Le café est au-dessus de la boulangerie.",
@@ -35637,8 +35725,8 @@
           "en": "She's wearing a white blouse."
         },
         {
-          "fr": "J'achète des chemisiers pour le travail.", 
-          "en": "I buy blouses for work.", 
+          "fr": "J'achète des chemisiers pour le travail.",
+          "en": "I buy blouses for work.",
           "eitherGender": true
         }
       ]
@@ -35829,8 +35917,8 @@
       "gender": "m",
       "article": "le",
       "themes": [
-        "Countries",
-        "Nature & weather"
+        "Nature & weather",
+        "Travel & sightseeing"
       ],
       "tip": "\"le nord\", \"le sud\", \"l'est\", \"l'ouest\".",
       "examples": [
@@ -36438,6 +36526,9 @@
       "alt": [
         "les appareils photo"
       ],
+      "confusables": [
+        "n-camera"
+      ],
       "examples": [
         {
           "fr": "Je prends mon appareil photo en vacances.",
@@ -36552,7 +36643,7 @@
     {
       "id": "v-croire",
       "type": "verb",
-      "en": "to believe; to think (opinion)",
+      "en": "to believe",
       "infinitive": "croire",
       "conj": [
         "crois",
@@ -36575,9 +36666,9 @@
         {
           "fr": "Je crois qu'elles sont un peu petites."
         },
-        { 
-          "fr": "Les enfants croient au Père Noël.", 
-          "en": "Children believe in Father Christmas." 
+        {
+          "fr": "Les enfants croient au Père Noël.",
+          "en": "Children believe in Father Christmas."
         }
       ]
     },
@@ -37024,6 +37115,9 @@
       "themes": [
         "Nature & weather"
       ],
+      "acceptedSynonyms": [
+        "x-il-fait-un-temps-de-chien"
+      ],
       "examples": [
         {
           "fr": "Aujourd'hui, il fait mauvais : il pleut.",
@@ -37055,7 +37149,7 @@
       "themes": [
         "Nature & weather"
       ],
-      "tip": "\"pleuvoir\": \"il va pleuvoir\" = it's going to rain.",
+      "tip": "From \"pleuvoir\": \"il va pleuvoir\" = it's going to rain. Don't confuse with \"il pleure\" (he's crying, from \"pleurer\").",
       "examples": [
         {
           "fr": "Il pleut, je prends mon parapluie.",
@@ -37225,6 +37319,4321 @@
         {
           "fr": "J'ai mal à la gorge.",
           "en": "I have a sore throat."
+        }
+      ]
+    },
+    {
+      "id": "n-chale",
+      "type": "noun",
+      "en": "shawl",
+      "fr": "châle",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "examples": [
+        {
+          "fr": "Le soir, ma grand-mère met un châle sur ses épaules.",
+          "en": "In the evening my grandmother puts a shawl round her shoulders."
+        }
+      ]
+    },
+    {
+      "id": "n-foulard",
+      "type": "noun",
+      "en": "(silk or cotton) scarf, headscarf",
+      "fr": "foulard",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "tip": "\"le foulard\" = a light scarf (silk, cotton); \"l'écharpe\" = a warm scarf.",
+      "confusables": [
+        "n-echarpe"
+      ],
+      "examples": [
+        {
+          "fr": "Elle porte un foulard sur la tête.",
+          "en": "She's wearing a scarf on her head."
+        }
+      ]
+    },
+    {
+      "id": "n-pompon",
+      "type": "noun",
+      "en": "pompom, bobble (on a hat)",
+      "fr": "pompon",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "examples": [
+        {
+          "fr": "J'ai un bonnet bleu avec un pompon.",
+          "en": "I have a blue hat with a bobble."
+        }
+      ]
+    },
+    {
+      "id": "n-poche",
+      "type": "noun",
+      "en": "pocket",
+      "fr": "poche",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "examples": [
+        {
+          "fr": "Mon téléphone est dans ma poche.",
+          "en": "My phone is in my pocket."
+        }
+      ]
+    },
+    {
+      "id": "n-paire",
+      "type": "noun",
+      "en": "pair",
+      "fr": "paire",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Clothes & accessories",
+        "Shopping"
+      ],
+      "examples": [
+        {
+          "fr": "J'achète une paire de chaussures.",
+          "en": "I'm buying a pair of shoes."
+        }
+      ]
+    },
+    {
+      "id": "n-centimetre",
+      "type": "noun",
+      "en": "centimetre",
+      "fr": "centimètre",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Numbers",
+        "Describing"
+      ],
+      "tip": "\"cm\" = centimètre.",
+      "examples": [
+        {
+          "fr": "Il y a 15 centimètres de neige.",
+          "en": "There are 15 centimetres of snow."
+        }
+      ]
+    },
+    {
+      "id": "n-pantoufle",
+      "type": "noun",
+      "en": "slipper",
+      "fr": "pantoufle",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Clothes & accessories",
+        "Home & housework"
+      ],
+      "acceptedSynonyms": [
+        "n-chausson"
+      ],
+      "tip": "\"les pantoufles\" = \"les chaussons\".",
+      "examples": [
+        {
+          "fr": "Le soir, je mets mes pantoufles.",
+          "en": "In the evening I put my slippers on."
+        }
+      ]
+    },
+    {
+      "id": "n-reduction",
+      "type": "noun",
+      "en": "discount, reduction",
+      "fr": "réduction",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Shopping"
+      ],
+      "acceptedSynonyms": [
+        "n-promotion"
+      ],
+      "tip": "\"Il est en réduction ?\" = Is it reduced?",
+      "examples": [
+        {
+          "fr": "Il y a une réduction de 30 % sur les pulls.",
+          "en": "There's a 30% discount on the jumpers."
+        }
+      ]
+    },
+    {
+      "id": "n-promotion",
+      "type": "noun",
+      "en": "special offer",
+      "fr": "promotion",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Shopping"
+      ],
+      "acceptedSynonyms": [
+        "n-reduction"
+      ],
+      "tip": "\"en promotion\" = \"en promo\" (informal).",
+      "examples": [
+        {
+          "fr": "Les pulls sont en promotion cette semaine.",
+          "en": "The jumpers are on special offer this week."
+        }
+      ]
+    },
+    {
+      "id": "n-soldes",
+      "type": "noun",
+      "en": "(the) sales",
+      "fr": "soldes",
+      "gender": "m",
+      "article": "les",
+      "pluralOnly": true,
+      "themes": [
+        "Shopping"
+      ],
+      "tip": "In France the sales are in January and in July.",
+      "examples": [
+        {
+          "fr": "Les soldes commencent en janvier.",
+          "en": "The sales start in January."
+        }
+      ]
+    },
+    {
+      "id": "n-bac-tray",
+      "type": "noun",
+      "en": "tray, container (for example at airport security)",
+      "fr": "bac",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Transport",
+        "Everyday objects"
+      ],
+      "tip": "\"le bac\" is also the \"baccalauréat\" (the school-leaving exam).",
+      "confusables": [
+        "n-bac"
+      ],
+      "examples": [
+        {
+          "fr": "Mettez votre téléphone dans le bac, s'il vous plaît.",
+          "en": "Put your phone in the tray, please."
+        }
+      ]
+    },
+    {
+      "id": "n-metal",
+      "type": "noun",
+      "en": "metal",
+      "fr": "métal",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Everyday objects"
+      ],
+      "tip": "\"en métal\" = (made of) metal; plural \"les métaux\".",
+      "examples": [
+        {
+          "fr": "Ma montre est en métal.",
+          "en": "My watch is made of metal."
+        }
+      ]
+    },
+    {
+      "id": "n-portail",
+      "type": "noun",
+      "en": "gate (of a garden, a house)",
+      "fr": "portail",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "\"le portique\" = the security gate at an airport.",
+      "confusables": [
+        "n-portique"
+      ],
+      "examples": [
+        {
+          "fr": "Le portail du jardin est vert.",
+          "en": "The garden gate is green."
+        }
+      ]
+    },
+    {
+      "id": "n-ouest",
+      "type": "noun",
+      "en": "west",
+      "fr": "ouest",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Nature & weather",
+        "Travel & sightseeing"
+      ],
+      "tip": "\"à l'ouest de\" = west of.",
+      "examples": [
+        {
+          "fr": "Le soleil se couche à l'ouest.",
+          "en": "The sun sets in the west."
+        }
+      ]
+    },
+    {
+      "id": "n-est",
+      "type": "noun",
+      "en": "east",
+      "fr": "est",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Nature & weather",
+        "Travel & sightseeing"
+      ],
+      "tip": "Here you say the s and the t (\"esst\"), unlike \"il est\".",
+      "examples": [
+        {
+          "fr": "Le soleil se lève à l'est.",
+          "en": "The sun rises in the east."
+        }
+      ]
+    },
+    {
+      "id": "n-moitie",
+      "type": "noun",
+      "en": "half",
+      "fr": "moitié",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Quantity & degree"
+      ],
+      "tip": "\"mi-\" = \"la moitié\": \"mi-août\" = mid-August.",
+      "examples": [
+        {
+          "fr": "Je mange la moitié de la pizza.",
+          "en": "I eat half of the pizza."
+        }
+      ]
+    },
+    {
+      "id": "n-jour-ferie",
+      "type": "noun",
+      "en": "public holiday, bank holiday",
+      "fr": "jour férié",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Time & dates"
+      ],
+      "alt": [
+        "les jours fériés"
+      ],
+      "examples": [
+        {
+          "fr": "Le 1er mai est un jour férié en France.",
+          "en": "The 1st of May is a public holiday in France."
+        }
+      ]
+    },
+    {
+      "id": "n-tradition",
+      "type": "noun",
+      "en": "tradition",
+      "fr": "tradition",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Common words",
+        "Time & dates"
+      ],
+      "examples": [
+        {
+          "fr": "Le sapin de Noël est une tradition.",
+          "en": "The Christmas tree is a tradition."
+        }
+      ]
+    },
+    {
+      "id": "n-feu-d-artifice",
+      "type": "noun",
+      "en": "fireworks display",
+      "fr": "feu d'artifice",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Time & dates",
+        "Hobbies & free time"
+      ],
+      "alt": [
+        "les feux d'artifice"
+      ],
+      "examples": [
+        {
+          "fr": "Le 14 juillet, il y a un feu d'artifice.",
+          "en": "On 14 July there is a fireworks display."
+        }
+      ]
+    },
+    {
+      "id": "n-tenue",
+      "type": "noun",
+      "en": "outfit",
+      "fr": "tenue",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "tip": "\"une tenue sportive\" = sports clothes.",
+      "examples": [
+        {
+          "fr": "Pour le mariage, je porte une tenue élégante.",
+          "en": "For the wedding I'm wearing an elegant outfit."
+        }
+      ]
+    },
+    {
+      "id": "n-haut",
+      "type": "noun",
+      "en": "top (clothing)",
+      "fr": "haut",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "tip": "A top: a tee-shirt, a shirt, a vest top. Also \"en haut\" = upstairs, at the top.",
+      "examples": [
+        {
+          "fr": "Je cherche un haut pour aller avec ce pantalon.",
+          "en": "I'm looking for a top to go with these trousers."
+        }
+      ]
+    },
+    {
+      "id": "n-bas",
+      "type": "noun",
+      "en": "bottoms (trousers, skirt, shorts)",
+      "fr": "bas",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "tip": "\"un bas\" is also a stocking. \"en bas\" = downstairs, at the bottom.",
+      "examples": [
+        {
+          "fr": "Pour le sport, je mets un bas confortable.",
+          "en": "For sport I put on comfortable bottoms."
+        }
+      ]
+    },
+    {
+      "id": "n-interdiction",
+      "type": "noun",
+      "en": "ban",
+      "fr": "interdiction",
+      "gender": "f",
+      "article": "l'",
+      "themes": [
+        "Common words"
+      ],
+      "tip": "\"interdit\" = forbidden.",
+      "examples": [
+        {
+          "fr": "Il y a une interdiction de fumer dans le bus.",
+          "en": "There's a smoking ban on the bus."
+        }
+      ]
+    },
+    {
+      "id": "n-autorisation",
+      "type": "noun",
+      "en": "permission",
+      "fr": "autorisation",
+      "gender": "f",
+      "article": "l'",
+      "themes": [
+        "Common words"
+      ],
+      "examples": [
+        {
+          "fr": "Tu as l'autorisation de tes parents ?",
+          "en": "Do you have your parents' permission?"
+        }
+      ]
+    },
+    {
+      "id": "n-cable",
+      "type": "noun",
+      "en": "cable, lead",
+      "fr": "câble",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Everyday objects"
+      ],
+      "examples": [
+        {
+          "fr": "J'ai besoin d'un câble pour charger mon téléphone.",
+          "en": "I need a cable to charge my phone."
+        }
+      ]
+    },
+    {
+      "id": "n-adaptateur",
+      "type": "noun",
+      "en": "adapter",
+      "fr": "adaptateur",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Everyday objects",
+        "Travel & sightseeing"
+      ],
+      "examples": [
+        {
+          "fr": "En Angleterre, j'ai besoin d'un adaptateur.",
+          "en": "In England I need an adapter."
+        }
+      ]
+    },
+    {
+      "id": "n-camera",
+      "type": "noun",
+      "en": "video camera",
+      "fr": "caméra",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Everyday objects",
+        "Hobbies & free time"
+      ],
+      "tip": "\"la caméra\" makes films; \"l'appareil photo\" takes photos.",
+      "confusables": [
+        "n-appareil-photo"
+      ],
+      "examples": [
+        {
+          "fr": "Il filme le mariage avec sa caméra.",
+          "en": "He's filming the wedding with his video camera."
+        }
+      ]
+    },
+    {
+      "id": "n-batterie-power",
+      "type": "noun",
+      "en": "battery (of a phone, a laptop)",
+      "fr": "batterie",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Everyday objects"
+      ],
+      "tip": "\"une batterie externe\" = a power bank. \"la batterie\" is also the drums.",
+      "confusables": [
+        "n-batterie"
+      ],
+      "examples": [
+        {
+          "fr": "La batterie de mon téléphone est vide.",
+          "en": "My phone battery is flat."
+        }
+      ]
+    },
+    {
+      "id": "n-ordinateur-fixe",
+      "type": "noun",
+      "en": "desktop computer",
+      "fr": "ordinateur fixe",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Everyday objects",
+        "Jobs & work"
+      ],
+      "kindOf": "n-ordinateur",
+      "alt": [
+        "les ordinateurs fixes"
+      ],
+      "tip": "\"un PC\" = a computer (portable or fixe).",
+      "examples": [
+        {
+          "fr": "Au bureau, j'ai un ordinateur fixe.",
+          "en": "At the office I have a desktop computer."
+        }
+      ]
+    },
+    {
+      "id": "n-smartphone",
+      "type": "noun",
+      "en": "smartphone",
+      "fr": "smartphone",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Everyday objects"
+      ],
+      "acceptedSynonyms": [
+        "n-portable"
+      ],
+      "examples": [
+        {
+          "fr": "J'ai un nouveau smartphone.",
+          "en": "I have a new smartphone."
+        }
+      ]
+    },
+    {
+      "id": "n-gps",
+      "type": "noun",
+      "en": "GPS, satnav",
+      "fr": "GPS",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Everyday objects",
+        "Transport"
+      ],
+      "tip": "Say \"gé-pé-èss\".",
+      "examples": [
+        {
+          "fr": "Dans la voiture, j'utilise le GPS.",
+          "en": "In the car I use the satnav."
+        }
+      ]
+    },
+    {
+      "id": "n-cagnotte",
+      "type": "noun",
+      "en": "kitty, (online) collection for a group present",
+      "fr": "cagnotte",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Shopping",
+        "Hobbies & free time"
+      ],
+      "examples": [
+        {
+          "fr": "On fait une cagnotte pour le cadeau de Valentin.",
+          "en": "We're doing a collection for Valentin's present."
+        }
+      ]
+    },
+    {
+      "id": "n-concours",
+      "type": "noun",
+      "en": "competition, contest",
+      "fr": "concours",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Hobbies & free time",
+        "School & studies"
+      ],
+      "tip": "Same in the plural: \"les concours\".",
+      "examples": [
+        {
+          "fr": "Elle participe à un concours de dessin.",
+          "en": "She's taking part in a drawing competition."
+        }
+      ]
+    },
+    {
+      "id": "n-note",
+      "type": "noun",
+      "en": "mark, grade",
+      "fr": "note",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "School & studies"
+      ],
+      "tip": "\"une bonne note\" / \"une mauvaise note\" = a good / bad mark. Also a (musical) note.",
+      "examples": [
+        {
+          "fr": "Nous voulons avoir de bonnes notes.",
+          "en": "We want to get good marks."
+        }
+      ]
+    },
+    {
+      "id": "n-augmentation",
+      "type": "noun",
+      "en": "pay rise; increase",
+      "fr": "augmentation",
+      "gender": "f",
+      "article": "l'",
+      "themes": [
+        "Jobs & work"
+      ],
+      "examples": [
+        {
+          "fr": "Ils veulent une augmentation de salaire.",
+          "en": "They want a pay rise."
+        }
+      ]
+    },
+    {
+      "id": "n-salaire",
+      "type": "noun",
+      "en": "salary, pay",
+      "fr": "salaire",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Jobs & work"
+      ],
+      "examples": [
+        {
+          "fr": "Son salaire est de 2 000 euros par mois.",
+          "en": "His salary is 2,000 euros a month."
+        }
+      ]
+    },
+    {
+      "id": "n-voeu",
+      "type": "noun",
+      "en": "wish",
+      "fr": "vœu",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Greetings & phrases"
+      ],
+      "tip": "\"Meilleurs vœux !\" = Best wishes! (at New Year).",
+      "examples": [
+        {
+          "fr": "Je fais un vœu pour mon anniversaire.",
+          "en": "I make a wish for my birthday."
+        }
+      ]
+    },
+    {
+      "id": "n-badge",
+      "type": "noun",
+      "en": "badge, pass",
+      "fr": "badge",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Jobs & work"
+      ],
+      "examples": [
+        {
+          "fr": "Pour entrer au bureau, j'ai un badge.",
+          "en": "To get into the office I have a pass."
+        }
+      ]
+    },
+    {
+      "id": "n-conference",
+      "type": "noun",
+      "en": "conference; talk",
+      "fr": "conférence",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Jobs & work"
+      ],
+      "examples": [
+        {
+          "fr": "Elles doivent préparer la conférence.",
+          "en": "They have to prepare the conference."
+        }
+      ]
+    },
+    {
+      "id": "n-billet-d-avion",
+      "type": "noun",
+      "en": "plane ticket",
+      "fr": "billet d'avion",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Transport",
+        "Travel & sightseeing"
+      ],
+      "kindOf": "n-billet",
+      "alt": [
+        "les billets d'avion"
+      ],
+      "examples": [
+        {
+          "fr": "Elle doit acheter un billet d'avion.",
+          "en": "She has to buy a plane ticket."
+        }
+      ]
+    },
+    {
+      "id": "n-luxe",
+      "type": "noun",
+      "en": "luxury",
+      "fr": "luxe",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Shopping",
+        "Describing"
+      ],
+      "tip": "\"luxueux / luxueuse\" = luxurious.",
+      "examples": [
+        {
+          "fr": "C'est un hôtel de luxe.",
+          "en": "It's a luxury hotel."
+        }
+      ]
+    },
+    {
+      "id": "n-insecte",
+      "type": "noun",
+      "en": "insect",
+      "fr": "insecte",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Animals"
+      ],
+      "examples": [
+        {
+          "fr": "Il y a un insecte sur la table.",
+          "en": "There's an insect on the table."
+        }
+      ]
+    },
+    {
+      "id": "n-table-basse",
+      "type": "noun",
+      "en": "coffee table",
+      "fr": "table basse",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "kindOf": "n-table",
+      "alt": [
+        "les tables basses"
+      ],
+      "examples": [
+        {
+          "fr": "Mon livre est sur la table basse.",
+          "en": "My book is on the coffee table."
+        }
+      ]
+    },
+    {
+      "id": "n-or",
+      "type": "noun",
+      "en": "gold",
+      "fr": "or",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "tip": "\"en or\" = (made of) gold; \"en argent\" = (made of) silver.",
+      "examples": [
+        {
+          "fr": "Ma bague est en or.",
+          "en": "My ring is gold."
+        }
+      ]
+    },
+    {
+      "id": "n-argent-silver",
+      "type": "noun",
+      "en": "silver",
+      "fr": "argent",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "tip": "Also money, as in \"je n'ai pas d'argent\".",
+      "confusables": [
+        "n-argent"
+      ],
+      "examples": [
+        {
+          "fr": "Elle porte un bracelet en argent.",
+          "en": "She's wearing a silver bracelet."
+        }
+      ]
+    },
+    {
+      "id": "n-acier",
+      "type": "noun",
+      "en": "steel",
+      "fr": "acier",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Clothes & accessories",
+        "Everyday objects"
+      ],
+      "examples": [
+        {
+          "fr": "J'ai une montre en acier.",
+          "en": "I have a steel watch."
+        }
+      ]
+    },
+    {
+      "id": "n-lin",
+      "type": "noun",
+      "en": "linen",
+      "fr": "lin",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "examples": [
+        {
+          "fr": "En été, je porte un pantalon en lin.",
+          "en": "In summer I wear linen trousers."
+        }
+      ]
+    },
+    {
+      "id": "n-boucle-d-oreille",
+      "type": "noun",
+      "en": "earring",
+      "fr": "boucle d'oreille",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "alt": [
+        "les boucles d'oreilles"
+      ],
+      "tip": "\"l'oreille\" = the ear.",
+      "examples": [
+        {
+          "fr": "Je prends cette paire de boucles d'oreilles.",
+          "en": "I'll take this pair of earrings."
+        }
+      ]
+    },
+    {
+      "id": "n-anneau",
+      "type": "noun",
+      "en": "ring (a plain band)",
+      "fr": "anneau",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Clothes & accessories"
+      ],
+      "tip": "\"la bague\" = a ring (often with a stone).",
+      "confusables": [
+        "n-bague"
+      ],
+      "examples": [
+        {
+          "fr": "Je porte un anneau en argent.",
+          "en": "I'm wearing a silver ring."
+        }
+      ]
+    },
+    {
+      "id": "n-alarme",
+      "type": "noun",
+      "en": "alarm",
+      "fr": "alarme",
+      "gender": "f",
+      "article": "l'",
+      "themes": [
+        "Everyday objects"
+      ],
+      "examples": [
+        {
+          "fr": "Je vais mettre mon alarme à 6 h 30.",
+          "en": "I'm going to set my alarm for 6:30."
+        }
+      ]
+    },
+    {
+      "id": "n-soiree",
+      "type": "noun",
+      "en": "evening; party",
+      "fr": "soirée",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Hobbies & free time",
+        "Time & dates"
+      ],
+      "tip": "\"le soir\" = the evening (a moment); \"la soirée\" = the whole evening, or a party.",
+      "confusables": [
+        "n-soir"
+      ],
+      "examples": [
+        {
+          "fr": "Je passe la soirée chez mes parents.",
+          "en": "I'm spending the evening at my parents'."
+        }
+      ]
+    },
+    {
+      "id": "n-match",
+      "type": "noun",
+      "en": "match, game",
+      "fr": "match",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Sports",
+        "Hobbies & free time"
+      ],
+      "tip": "Plural \"matchs\" (or \"matches\").",
+      "examples": [
+        {
+          "fr": "Vendredi soir, il y a un match de football.",
+          "en": "On Friday evening there's a football match."
+        }
+      ]
+    },
+    {
+      "id": "n-terrain",
+      "type": "noun",
+      "en": "pitch, ground; plot of land",
+      "fr": "terrain",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Sports"
+      ],
+      "examples": [
+        {
+          "fr": "Rendez-vous devant le terrain de football !",
+          "en": "See you in front of the football pitch!"
+        }
+      ]
+    },
+    {
+      "id": "n-spectacle",
+      "type": "noun",
+      "en": "show, performance",
+      "fr": "spectacle",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Hobbies & free time"
+      ],
+      "examples": [
+        {
+          "fr": "Le spectacle de danse commence à 21 heures.",
+          "en": "The dance show starts at 9 pm."
+        }
+      ]
+    },
+    {
+      "id": "n-piece-de-theatre",
+      "type": "noun",
+      "en": "play (in a theatre)",
+      "fr": "pièce de théâtre",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Hobbies & free time"
+      ],
+      "alt": [
+        "les pièces de théâtre",
+        "la pièce"
+      ],
+      "tip": "\"la pièce\" is also a room and a coin.",
+      "examples": [
+        {
+          "fr": "Ce soir, nous allons voir une pièce de théâtre.",
+          "en": "Tonight we're going to see a play."
+        }
+      ]
+    },
+    {
+      "id": "n-salle",
+      "type": "noun",
+      "en": "room, hall",
+      "fr": "salle",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework",
+        "Town & places"
+      ],
+      "tip": "\"la salle de bains\" = bathroom; \"la salle de sport\" = gym.",
+      "examples": [
+        {
+          "fr": "La salle des expositions est au premier étage.",
+          "en": "The exhibition room is on the first floor."
+        }
+      ]
+    },
+    {
+      "id": "n-rendez-vous",
+      "type": "noun",
+      "en": "appointment; meeting (place and time)",
+      "fr": "rendez-vous",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Hobbies & free time",
+        "Greetings & phrases"
+      ],
+      "tip": "Same in the plural. \"Rendez-vous à 20 h devant le terrain !\" = Let's meet at 8 pm in front of the pitch!",
+      "examples": [
+        {
+          "fr": "J'ai rendez-vous chez le médecin à 10 heures.",
+          "en": "I've got an appointment at the doctor's at 10."
+        }
+      ]
+    },
+    {
+      "id": "n-aliment",
+      "type": "noun",
+      "en": "food (one kind), foodstuff",
+      "fr": "aliment",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Food & dishes"
+      ],
+      "tip": "\"un aliment\" = one kind of food; \"la nourriture\" = food in general. In the plural, \"les aliments\" = foods, groceries.",
+      "examples": [
+        {
+          "fr": "Le pain est un aliment important en France.",
+          "en": "Bread is an important food in France."
+        },
+        {
+          "fr": "J'achète mes aliments au marché.",
+          "en": "I buy my food at the market."
+        }
+      ]
+    },
+    {
+      "id": "n-nourriture",
+      "type": "noun",
+      "en": "food (in general)",
+      "fr": "nourriture",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Food & dishes"
+      ],
+      "examples": [
+        {
+          "fr": "J'aime la nourriture italienne.",
+          "en": "I like Italian food."
+        }
+      ]
+    },
+    {
+      "id": "n-routine",
+      "type": "noun",
+      "en": "routine",
+      "fr": "routine",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework",
+        "Time & dates"
+      ],
+      "examples": [
+        {
+          "fr": "Le matin, j'ai toujours la même routine.",
+          "en": "In the morning I always have the same routine."
+        }
+      ]
+    },
+    {
+      "id": "n-miroir",
+      "type": "noun",
+      "en": "mirror",
+      "fr": "miroir",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework",
+        "Everyday objects"
+      ],
+      "examples": [
+        {
+          "fr": "Il y a un grand miroir dans la salle de bains.",
+          "en": "There's a big mirror in the bathroom."
+        }
+      ]
+    },
+    {
+      "id": "n-barbe",
+      "type": "noun",
+      "en": "beard",
+      "fr": "barbe",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Body & health"
+      ],
+      "examples": [
+        {
+          "fr": "Mon père a une barbe grise.",
+          "en": "My father has a grey beard."
+        }
+      ]
+    },
+    {
+      "id": "n-cheveux",
+      "type": "noun",
+      "en": "hair (on your head)",
+      "fr": "cheveux",
+      "gender": "m",
+      "article": "les",
+      "pluralOnly": true,
+      "themes": [
+        "Body & health"
+      ],
+      "tip": "Always plural for \"hair\": \"un cheveu\" = one single hair. Don't confuse with \"les chevaux\" (horses).",
+      "confusables": [
+        "n-cheval"
+      ],
+      "examples": [
+        {
+          "fr": "Elle a les cheveux longs.",
+          "en": "She has long hair."
+        }
+      ]
+    },
+    {
+      "id": "n-dent",
+      "type": "noun",
+      "en": "tooth",
+      "fr": "dent",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Body & health"
+      ],
+      "tip": "\"se brosser les dents\" = to brush your teeth.",
+      "examples": [
+        {
+          "fr": "J'ai mal aux dents.",
+          "en": "I've got toothache."
+        }
+      ]
+    },
+    {
+      "id": "n-visage",
+      "type": "noun",
+      "en": "face",
+      "fr": "visage",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Body & health"
+      ],
+      "examples": [
+        {
+          "fr": "Je me lave le visage avec de l'eau froide.",
+          "en": "I wash my face with cold water."
+        }
+      ]
+    },
+    {
+      "id": "n-lit",
+      "type": "noun",
+      "en": "bed",
+      "fr": "lit",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "\"aller au lit\" = to go to bed.",
+      "examples": [
+        {
+          "fr": "Le soir, je lis un peu dans mon lit.",
+          "en": "In the evening I read a bit in bed."
+        }
+      ]
+    },
+    {
+      "id": "n-salle-de-bains",
+      "type": "noun",
+      "en": "bathroom",
+      "fr": "salle de bains",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "kindOf": "n-salle",
+      "alt": [
+        "la salle de bain",
+        "les salles de bains"
+      ],
+      "tip": "Also spelt \"salle de bain\".",
+      "examples": [
+        {
+          "fr": "Je me douche dans la salle de bains.",
+          "en": "I have a shower in the bathroom."
+        }
+      ]
+    },
+    {
+      "id": "n-machine-a-cafe",
+      "type": "noun",
+      "en": "coffee machine",
+      "fr": "machine à café",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework",
+        "Drinks"
+      ],
+      "alt": [
+        "les machines à café"
+      ],
+      "examples": [
+        {
+          "fr": "La machine à café est dans la cuisine.",
+          "en": "The coffee machine is in the kitchen."
+        }
+      ]
+    },
+    {
+      "id": "n-cafeteria",
+      "type": "noun",
+      "en": "canteen, cafeteria",
+      "fr": "cafétéria",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "School & studies",
+        "Restaurant & café"
+      ],
+      "acceptedSynonyms": [
+        "n-cantine"
+      ],
+      "examples": [
+        {
+          "fr": "À midi, je mange à la cafétéria avec mes collègues.",
+          "en": "At lunchtime I eat in the canteen with my colleagues."
+        }
+      ]
+    },
+    {
+      "id": "n-emploi-du-temps",
+      "type": "noun",
+      "en": "timetable, schedule",
+      "fr": "emploi du temps",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "School & studies",
+        "Time & dates"
+      ],
+      "alt": [
+        "les emplois du temps"
+      ],
+      "examples": [
+        {
+          "fr": "Voici l'emploi du temps de la semaine.",
+          "en": "Here is the week's timetable."
+        }
+      ]
+    },
+    {
+      "id": "n-mathematiques",
+      "type": "noun",
+      "en": "maths, mathematics",
+      "fr": "mathématiques",
+      "gender": "f",
+      "article": "les",
+      "pluralOnly": true,
+      "themes": [
+        "School & studies"
+      ],
+      "alt": [
+        "les maths"
+      ],
+      "examples": [
+        {
+          "fr": "Mon fils est bon en mathématiques.",
+          "en": "My son is good at maths."
+        }
+      ]
+    },
+    {
+      "id": "n-arts-plastiques",
+      "type": "noun",
+      "en": "art (school subject)",
+      "fr": "arts plastiques",
+      "gender": "m",
+      "article": "les",
+      "pluralOnly": true,
+      "themes": [
+        "School & studies"
+      ],
+      "examples": [
+        {
+          "fr": "Ma fille adore les arts plastiques.",
+          "en": "My daughter loves art."
+        }
+      ]
+    },
+    {
+      "id": "n-eps",
+      "type": "noun",
+      "en": "PE (physical education)",
+      "fr": "EPS",
+      "gender": "f",
+      "article": "l'",
+      "themes": [
+        "School & studies",
+        "Sports"
+      ],
+      "tip": "\"l'éducation physique et sportive\".",
+      "examples": [
+        {
+          "fr": "Le mardi, les élèves ont deux heures d'EPS.",
+          "en": "On Tuesdays the pupils have two hours of PE."
+        }
+      ]
+    },
+    {
+      "id": "n-histoire-geo",
+      "type": "noun",
+      "en": "history and geography (school subject)",
+      "fr": "histoire-géo",
+      "gender": "f",
+      "article": "l'",
+      "themes": [
+        "School & studies"
+      ],
+      "examples": [
+        {
+          "fr": "Le jeudi, j'ai histoire-géo à 8 heures.",
+          "en": "On Thursdays I have history and geography at 8."
+        }
+      ]
+    },
+    {
+      "id": "n-technologie",
+      "type": "noun",
+      "en": "technology (school subject)",
+      "fr": "technologie",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "School & studies"
+      ],
+      "examples": [
+        {
+          "fr": "Le cours de technologie est le jeudi.",
+          "en": "The technology class is on Thursdays."
+        }
+      ]
+    },
+    {
+      "id": "n-biologie",
+      "type": "noun",
+      "en": "biology",
+      "fr": "biologie",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "School & studies"
+      ],
+      "examples": [
+        {
+          "fr": "J'adore la biologie et les animaux.",
+          "en": "I love biology and animals."
+        }
+      ]
+    },
+    {
+      "id": "n-physique-chimie",
+      "type": "noun",
+      "en": "physics and chemistry (school subject)",
+      "fr": "physique-chimie",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "School & studies"
+      ],
+      "examples": [
+        {
+          "fr": "En physique-chimie, on fait des expériences.",
+          "en": "In physics and chemistry we do experiments."
+        }
+      ]
+    },
+    {
+      "id": "n-taches-menageres",
+      "type": "noun",
+      "en": "housework, household chores",
+      "fr": "tâches ménagères",
+      "gender": "f",
+      "article": "les",
+      "pluralOnly": true,
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "\"faire les tâches ménagères\" = \"faire le ménage\".",
+      "examples": [
+        {
+          "fr": "Le samedi, je fais les tâches ménagères.",
+          "en": "On Saturdays I do the housework."
+        }
+      ]
+    },
+    {
+      "id": "n-vaisselle",
+      "type": "noun",
+      "en": "dishes, crockery",
+      "fr": "vaisselle",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "\"faire la vaisselle\" = to do the washing-up.",
+      "examples": [
+        {
+          "fr": "La vaisselle est propre.",
+          "en": "The dishes are clean."
+        }
+      ]
+    },
+    {
+      "id": "n-poussiere",
+      "type": "noun",
+      "en": "dust",
+      "fr": "poussière",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Il y a de la poussière sous le lit.",
+          "en": "There's dust under the bed."
+        }
+      ]
+    },
+    {
+      "id": "n-aspirateur",
+      "type": "noun",
+      "en": "vacuum cleaner",
+      "fr": "aspirateur",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Home & housework"
+      ],
+      "alt": [
+        "l'aspi (m)"
+      ],
+      "examples": [
+        {
+          "fr": "Mon aspirateur ne fonctionne pas.",
+          "en": "My vacuum cleaner isn't working."
+        }
+      ]
+    },
+    {
+      "id": "n-balai",
+      "type": "noun",
+      "en": "broom",
+      "fr": "balai",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "\"passer le balai\" = \"balayer\" (to sweep).",
+      "examples": [
+        {
+          "fr": "Le balai est derrière la porte.",
+          "en": "The broom is behind the door."
+        }
+      ]
+    },
+    {
+      "id": "n-linge",
+      "type": "noun",
+      "en": "laundry (the clothes), linen",
+      "fr": "linge",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework",
+        "Clothes & accessories"
+      ],
+      "examples": [
+        {
+          "fr": "Il y a beaucoup de linge à laver.",
+          "en": "There's a lot of washing to do."
+        }
+      ]
+    },
+    {
+      "id": "n-machine-a-laver",
+      "type": "noun",
+      "en": "washing machine",
+      "fr": "machine à laver",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "acceptedSynonyms": [
+        "n-lave-linge"
+      ],
+      "alt": [
+        "les machines à laver"
+      ],
+      "examples": [
+        {
+          "fr": "La machine à laver est dans la salle de bains.",
+          "en": "The washing machine is in the bathroom."
+        }
+      ]
+    },
+    {
+      "id": "n-lave-linge",
+      "type": "noun",
+      "en": "washing machine",
+      "fr": "lave-linge",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "acceptedSynonyms": [
+        "n-machine-a-laver"
+      ],
+      "tip": "= \"la machine à laver\".",
+      "examples": [
+        {
+          "fr": "Nous avons un lave-linge dans la cuisine.",
+          "en": "We have a washing machine in the kitchen."
+        }
+      ]
+    },
+    {
+      "id": "n-lessive",
+      "type": "noun",
+      "en": "washing powder; the washing (chore)",
+      "fr": "lessive",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Je fais la lessive le lundi.",
+          "en": "I do the washing on Mondays."
+        }
+      ]
+    },
+    {
+      "id": "n-seche-linge",
+      "type": "noun",
+      "en": "tumble dryer",
+      "fr": "sèche-linge",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Je n'ai pas de sèche-linge.",
+          "en": "I don't have a tumble dryer."
+        }
+      ]
+    },
+    {
+      "id": "n-poubelle",
+      "type": "noun",
+      "en": "bin, rubbish bin",
+      "fr": "poubelle",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "La poubelle de la cuisine est pleine.",
+          "en": "The kitchen bin is full."
+        }
+      ]
+    },
+    {
+      "id": "n-herbe",
+      "type": "noun",
+      "en": "grass",
+      "fr": "herbe",
+      "gender": "f",
+      "article": "l'",
+      "themes": [
+        "Home & housework",
+        "Nature & weather"
+      ],
+      "examples": [
+        {
+          "fr": "Les enfants jouent dans l'herbe.",
+          "en": "The children are playing in the grass."
+        }
+      ]
+    },
+    {
+      "id": "n-tondeuse",
+      "type": "noun",
+      "en": "lawnmower",
+      "fr": "tondeuse",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "\"passer la tondeuse\" = \"tondre l'herbe\".",
+      "examples": [
+        {
+          "fr": "La tondeuse fait beaucoup de bruit.",
+          "en": "The lawnmower makes a lot of noise."
+        }
+      ]
+    },
+    {
+      "id": "n-vitre",
+      "type": "noun",
+      "en": "window (pane), glass",
+      "fr": "vitre",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "\"la vitre\" = the glass; \"la fenêtre\" = the whole window.",
+      "confusables": [
+        "n-fenetre"
+      ],
+      "examples": [
+        {
+          "fr": "Je lave les vitres au printemps.",
+          "en": "I clean the windows in spring."
+        }
+      ]
+    },
+    {
+      "id": "v-mesurer",
+      "type": "verb",
+      "en": "to measure; to be (so many cm) high or tall",
+      "infinitive": "mesurer",
+      "conj": [
+        "mesure",
+        "mesures",
+        "mesure",
+        "mesurons",
+        "mesurez",
+        "mesurent"
+      ],
+      "themes": [
+        "Describing"
+      ],
+      "tip": "\"Je mesure 1,70 m.\" = I'm 1.70 m tall.",
+      "examples": [
+        {
+          "fr": "Ses talons mesurent 5 centimètres.",
+          "en": "Her heels are 5 centimetres high."
+        }
+      ]
+    },
+    {
+      "id": "v-tester",
+      "type": "verb",
+      "en": "to test, to try (out)",
+      "infinitive": "tester",
+      "conj": [
+        "teste",
+        "testes",
+        "teste",
+        "testons",
+        "testez",
+        "testent"
+      ],
+      "themes": [
+        "Shopping",
+        "Common words"
+      ],
+      "acceptedSynonyms": [
+        "v-essayer"
+      ],
+      "tip": "For clothes, people usually say \"essayer\".",
+      "examples": [
+        {
+          "fr": "Ce soir, on va tester le nouveau restaurant.",
+          "en": "Tonight we're going to try the new restaurant."
+        }
+      ]
+    },
+    {
+      "id": "v-chausser",
+      "type": "verb",
+      "en": "to take (a shoe size)",
+      "infinitive": "chausser",
+      "conj": [
+        "chausse",
+        "chausses",
+        "chausse",
+        "chaussons",
+        "chaussez",
+        "chaussent"
+      ],
+      "themes": [
+        "Clothes & accessories",
+        "Shopping"
+      ],
+      "tip": "\"Vous chaussez du combien ?\" = What size shoe do you take? \"Ma pointure est 38.\" means the same.",
+      "confusables": [
+        "v-se-chausser"
+      ],
+      "examples": [
+        {
+          "fr": "Je chausse du 38.",
+          "en": "I take a size 38 shoe."
+        }
+      ]
+    },
+    {
+      "id": "v-lecher",
+      "type": "verb",
+      "en": "to lick",
+      "infinitive": "lécher",
+      "conj": [
+        "lèche",
+        "lèches",
+        "lèche",
+        "léchons",
+        "léchez",
+        "lèchent"
+      ],
+      "rule": "é→è",
+      "themes": [
+        "Common words"
+      ],
+      "examples": [
+        {
+          "fr": "Le chien lèche ma main.",
+          "en": "The dog is licking my hand."
+        }
+      ]
+    },
+    {
+      "id": "v-cuire",
+      "type": "verb",
+      "en": "to cook (in heat), to bake",
+      "infinitive": "cuire",
+      "conj": [
+        "cuis",
+        "cuis",
+        "cuit",
+        "cuisons",
+        "cuisez",
+        "cuisent"
+      ],
+      "rule": "irregular",
+      "themes": [
+        "Food & dishes"
+      ],
+      "tip": "Like \"conduire\". Don't mix it up with \"le cuir\" (leather). \"cuisiner\" = to cook (make a meal).",
+      "confusables": [
+        "n-cuir",
+        "v-cuisiner"
+      ],
+      "examples": [
+        {
+          "fr": "Le gâteau cuit pendant 30 minutes.",
+          "en": "The cake bakes for 30 minutes."
+        }
+      ]
+    },
+    {
+      "id": "v-ouvrir",
+      "type": "verb",
+      "en": "to open",
+      "infinitive": "ouvrir",
+      "conj": [
+        "j'ouvre",
+        "ouvres",
+        "ouvre",
+        "ouvrons",
+        "ouvrez",
+        "ouvrent"
+      ],
+      "rule": "irregular",
+      "themes": [
+        "Common words"
+      ],
+      "tip": "-ir verb with -er endings, like \"découvrir\": \"j'ouvre\", \"nous ouvrons\".",
+      "examples": [
+        {
+          "fr": "J'ouvre la fenêtre.",
+          "en": "I'm opening the window."
+        }
+      ]
+    },
+    {
+      "id": "v-elire",
+      "type": "verb",
+      "en": "to elect",
+      "infinitive": "élire",
+      "conj": [
+        "j'élis",
+        "élis",
+        "élit",
+        "élisons",
+        "élisez",
+        "élisent"
+      ],
+      "rule": "irregular",
+      "themes": [
+        "Common words"
+      ],
+      "tip": "Like \"lire\". \"une élection\" = an election.",
+      "examples": [
+        {
+          "fr": "Les Français élisent le président.",
+          "en": "The French elect the president."
+        }
+      ]
+    },
+    {
+      "id": "v-charger",
+      "type": "verb",
+      "en": "to charge (a phone); to load",
+      "infinitive": "charger",
+      "conj": [
+        "charge",
+        "charges",
+        "charge",
+        "chargeons",
+        "chargez",
+        "chargent"
+      ],
+      "rule": "-ger",
+      "themes": [
+        "Everyday objects"
+      ],
+      "tip": "\"le chargeur\" = the charger.",
+      "examples": [
+        {
+          "fr": "Je charge mon téléphone la nuit.",
+          "en": "I charge my phone at night."
+        }
+      ]
+    },
+    {
+      "id": "v-filmer",
+      "type": "verb",
+      "en": "to film",
+      "infinitive": "filmer",
+      "conj": [
+        "filme",
+        "filmes",
+        "filme",
+        "filmons",
+        "filmez",
+        "filment"
+      ],
+      "themes": [
+        "Hobbies & free time",
+        "Everyday objects"
+      ],
+      "examples": [
+        {
+          "fr": "Je filme mes enfants avec mon téléphone.",
+          "en": "I film my children with my phone."
+        }
+      ]
+    },
+    {
+      "id": "v-vider",
+      "type": "verb",
+      "en": "to empty",
+      "infinitive": "vider",
+      "conj": [
+        "vide",
+        "vides",
+        "vide",
+        "vidons",
+        "videz",
+        "vident"
+      ],
+      "themes": [
+        "Home & housework",
+        "Common words"
+      ],
+      "tip": "The adjective is \"vide\" (empty), as in \"la batterie est vide\".",
+      "examples": [
+        {
+          "fr": "Le matin, je vide le lave-vaisselle.",
+          "en": "In the morning I empty the dishwasher."
+        }
+      ]
+    },
+    {
+      "id": "v-se-reperer",
+      "type": "verb",
+      "en": "to find your way",
+      "infinitive": "se repérer",
+      "conj": [
+        "me repère",
+        "te repères",
+        "se repère",
+        "nous repérons",
+        "vous repérez",
+        "se repèrent"
+      ],
+      "rule": "é→è",
+      "themes": [
+        "Travel & sightseeing",
+        "Transport"
+      ],
+      "examples": [
+        {
+          "fr": "Avec le GPS, je me repère facilement.",
+          "en": "With the satnav I find my way easily."
+        }
+      ]
+    },
+    {
+      "id": "v-se-connecter",
+      "type": "verb",
+      "en": "to connect, to log on",
+      "infinitive": "se connecter",
+      "conj": [
+        "me connecte",
+        "te connectes",
+        "se connecte",
+        "nous connectons",
+        "vous connectez",
+        "se connectent"
+      ],
+      "themes": [
+        "Everyday objects"
+      ],
+      "tip": "\"se connecter à Internet\" = to go online.",
+      "examples": [
+        {
+          "fr": "Je me connecte à Internet avec mon téléphone.",
+          "en": "I go online with my phone."
+        }
+      ]
+    },
+    {
+      "id": "v-servir",
+      "type": "verb",
+      "en": "to serve; to be used for (servir à)",
+      "infinitive": "servir",
+      "conj": [
+        "sers",
+        "sers",
+        "sert",
+        "servons",
+        "servez",
+        "servent"
+      ],
+      "rule": "irregular",
+      "themes": [
+        "Common words"
+      ],
+      "tip": "Like \"partir\": \"je sers\", \"nous servons\". \"Ça sert à quoi ?\" = What's it for?",
+      "examples": [
+        {
+          "fr": "Une montre connectée sert à téléphoner.",
+          "en": "A smartwatch can be used for phone calls."
+        }
+      ]
+    },
+    {
+      "id": "v-se-reposer",
+      "type": "verb",
+      "en": "to rest, to have a rest",
+      "infinitive": "se reposer",
+      "conj": [
+        "me repose",
+        "te reposes",
+        "se repose",
+        "nous reposons",
+        "vous reposez",
+        "se reposent"
+      ],
+      "themes": [
+        "Hobbies & free time",
+        "Body & health"
+      ],
+      "tip": "\"se reposer\" = to rest; \"se détendre\" = to relax.",
+      "examples": [
+        {
+          "fr": "Je suis malade, je dois me reposer.",
+          "en": "I'm ill, I have to rest."
+        }
+      ]
+    },
+    {
+      "id": "v-offrir",
+      "type": "verb",
+      "en": "to give (as a present), to offer",
+      "infinitive": "offrir",
+      "conj": [
+        "j'offre",
+        "offres",
+        "offre",
+        "offrons",
+        "offrez",
+        "offrent"
+      ],
+      "rule": "irregular",
+      "themes": [
+        "Shopping",
+        "Family & relationships"
+      ],
+      "acceptedSynonyms": [
+        "v-donner"
+      ],
+      "tip": "-ir verb with -er endings, like \"ouvrir\": \"j'offre\", \"nous offrons\". \"un cadeau\" = a present.",
+      "examples": [
+        {
+          "fr": "J'offre des fleurs à ma mère.",
+          "en": "I give my mother flowers."
+        }
+      ]
+    },
+    {
+      "id": "v-devenir",
+      "type": "verb",
+      "en": "to become",
+      "infinitive": "devenir",
+      "conj": [
+        "deviens",
+        "deviens",
+        "devient",
+        "devenons",
+        "devenez",
+        "deviennent"
+      ],
+      "rule": "irregular",
+      "themes": [
+        "Jobs & work",
+        "Common words"
+      ],
+      "tip": "Like \"venir\": \"je deviens\", \"ils deviennent\".",
+      "examples": [
+        {
+          "fr": "Je veux devenir ingénieur."
+        }
+      ]
+    },
+    {
+      "id": "v-augmenter",
+      "type": "verb",
+      "en": "to increase, to go up",
+      "infinitive": "augmenter",
+      "conj": [
+        "j'augmente",
+        "augmentes",
+        "augmente",
+        "augmentons",
+        "augmentez",
+        "augmentent"
+      ],
+      "themes": [
+        "Quantity & degree",
+        "Shopping"
+      ],
+      "tip": "The opposite is \"diminuer\" (= \"réduire\").",
+      "examples": [
+        {
+          "fr": "Le prix du café augmente.",
+          "en": "The price of coffee is going up."
+        }
+      ]
+    },
+    {
+      "id": "v-verifier",
+      "type": "verb",
+      "en": "to check",
+      "infinitive": "vérifier",
+      "conj": [
+        "vérifie",
+        "vérifies",
+        "vérifie",
+        "vérifions",
+        "vérifiez",
+        "vérifient"
+      ],
+      "themes": [
+        "Jobs & work",
+        "Common words"
+      ],
+      "examples": [
+        {
+          "fr": "Ils doivent vérifier les badges.",
+          "en": "They have to check the badges."
+        }
+      ]
+    },
+    {
+      "id": "v-annoncer",
+      "type": "verb",
+      "en": "to announce; to forecast (weather)",
+      "infinitive": "annoncer",
+      "conj": [
+        "j'annonce",
+        "annonces",
+        "annonce",
+        "annonçons",
+        "annoncez",
+        "annoncent"
+      ],
+      "rule": "-cer",
+      "themes": [
+        "Common words",
+        "Nature & weather"
+      ],
+      "examples": [
+        {
+          "fr": "La météo annonce du soleil cette semaine.",
+          "en": "The forecast says sunshine this week."
+        }
+      ]
+    },
+    {
+      "id": "v-confirmer",
+      "type": "verb",
+      "en": "to confirm",
+      "infinitive": "confirmer",
+      "conj": [
+        "confirme",
+        "confirmes",
+        "confirme",
+        "confirmons",
+        "confirmez",
+        "confirment"
+      ],
+      "themes": [
+        "Common words"
+      ],
+      "examples": [
+        {
+          "fr": "Appelle-moi avant demain pour confirmer.",
+          "en": "Call me before tomorrow to confirm."
+        }
+      ]
+    },
+    {
+      "id": "v-expliquer",
+      "type": "verb",
+      "en": "to explain",
+      "infinitive": "expliquer",
+      "conj": [
+        "j'explique",
+        "expliques",
+        "explique",
+        "expliquons",
+        "expliquez",
+        "expliquent"
+      ],
+      "themes": [
+        "School & studies",
+        "Common words"
+      ],
+      "examples": [
+        {
+          "fr": "Le professeur explique la grammaire.",
+          "en": "The teacher explains the grammar."
+        }
+      ]
+    },
+    {
+      "id": "v-se-reveiller",
+      "type": "verb",
+      "en": "to wake up",
+      "infinitive": "se réveiller",
+      "conj": [
+        "me réveille",
+        "te réveilles",
+        "se réveille",
+        "nous réveillons",
+        "vous réveillez",
+        "se réveillent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Time & dates"
+      ],
+      "examples": [
+        {
+          "fr": "Je me réveille à 7 heures.",
+          "en": "I wake up at 7."
+        }
+      ]
+    },
+    {
+      "id": "v-se-lever",
+      "type": "verb",
+      "en": "to get up",
+      "infinitive": "se lever",
+      "conj": [
+        "me lève",
+        "te lèves",
+        "se lève",
+        "nous levons",
+        "vous levez",
+        "se lèvent"
+      ],
+      "rule": "e→è",
+      "themes": [
+        "Home & housework",
+        "Time & dates"
+      ],
+      "tip": "\"se réveiller\" = to wake up; \"se lever\" = to get up (out of bed).",
+      "examples": [
+        {
+          "fr": "Mes parents se lèvent très tôt pendant la semaine.",
+          "en": "My parents get up very early during the week."
+        }
+      ]
+    },
+    {
+      "id": "v-se-doucher",
+      "type": "verb",
+      "en": "to have a shower",
+      "infinitive": "se doucher",
+      "conj": [
+        "me douche",
+        "te douches",
+        "se douche",
+        "nous douchons",
+        "vous douchez",
+        "se douchent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Body & health"
+      ],
+      "tip": "= \"prendre une douche\".",
+      "examples": [
+        {
+          "fr": "Vous vous douchez le matin ou le soir ?",
+          "en": "Do you have a shower in the morning or in the evening?"
+        }
+      ]
+    },
+    {
+      "id": "v-se-coiffer",
+      "type": "verb",
+      "en": "to do your hair, to brush or comb your hair",
+      "infinitive": "se coiffer",
+      "conj": [
+        "me coiffe",
+        "te coiffes",
+        "se coiffe",
+        "nous coiffons",
+        "vous coiffez",
+        "se coiffent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Body & health"
+      ],
+      "tip": "\"le coiffeur\" = the hairdresser.",
+      "examples": [
+        {
+          "fr": "Je me coiffe tous les matins.",
+          "en": "I do my hair every morning."
+        }
+      ]
+    },
+    {
+      "id": "v-se-brosser",
+      "type": "verb",
+      "en": "to brush (your teeth, your hair)",
+      "infinitive": "se brosser",
+      "conj": [
+        "me brosse",
+        "te brosses",
+        "se brosse",
+        "nous brossons",
+        "vous brossez",
+        "se brossent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Body & health"
+      ],
+      "tip": "\"se brosser les dents\" = to brush your teeth; \"se brosser les cheveux\" = to brush your hair.",
+      "examples": [
+        {
+          "fr": "Nous nous brossons les dents après le repas.",
+          "en": "We brush our teeth after meals."
+        }
+      ]
+    },
+    {
+      "id": "v-se-coucher",
+      "type": "verb",
+      "en": "to go to bed; to set (the sun)",
+      "infinitive": "se coucher",
+      "conj": [
+        "me couche",
+        "te couches",
+        "se couche",
+        "nous couchons",
+        "vous couchez",
+        "se couchent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Time & dates"
+      ],
+      "tip": "\"se coucher\" = to go to bed; \"s'endormir\" = to fall asleep.",
+      "examples": [
+        {
+          "fr": "Le week-end, on se couche très tard.",
+          "en": "At weekends we go to bed very late."
+        }
+      ]
+    },
+    {
+      "id": "v-s-endormir",
+      "type": "verb",
+      "en": "to fall asleep, to go to sleep",
+      "infinitive": "s'endormir",
+      "conj": [
+        "m'endors",
+        "t'endors",
+        "s'endort",
+        "nous endormons",
+        "vous endormez",
+        "s'endorment"
+      ],
+      "rule": "irregular",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "Like \"dormir\": \"je m'endors\", \"nous nous endormons\".",
+      "examples": [
+        {
+          "fr": "Je m'endors vers 23 heures.",
+          "en": "I fall asleep around 11 pm."
+        }
+      ]
+    },
+    {
+      "id": "v-se-maquiller",
+      "type": "verb",
+      "en": "to put on make-up",
+      "infinitive": "se maquiller",
+      "conj": [
+        "me maquille",
+        "te maquilles",
+        "se maquille",
+        "nous maquillons",
+        "vous maquillez",
+        "se maquillent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Body & health"
+      ],
+      "confusables": [
+        "v-se-demaquiller"
+      ],
+      "examples": [
+        {
+          "fr": "Elle se maquille avant de partir au travail.",
+          "en": "She puts her make-up on before leaving for work."
+        }
+      ]
+    },
+    {
+      "id": "v-se-demaquiller",
+      "type": "verb",
+      "en": "to take off your make-up",
+      "infinitive": "se démaquiller",
+      "conj": [
+        "me démaquille",
+        "te démaquilles",
+        "se démaquille",
+        "nous démaquillons",
+        "vous démaquillez",
+        "se démaquillent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Body & health"
+      ],
+      "confusables": [
+        "v-se-maquiller"
+      ],
+      "examples": [
+        {
+          "fr": "Avant de dormir, je me démaquille.",
+          "en": "Before going to sleep, I take my make-up off."
+        }
+      ]
+    },
+    {
+      "id": "v-se-laver",
+      "type": "verb",
+      "en": "to wash (yourself)",
+      "infinitive": "se laver",
+      "conj": [
+        "me lave",
+        "te laves",
+        "se lave",
+        "nous lavons",
+        "vous lavez",
+        "se lavent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Body & health"
+      ],
+      "tip": "\"se laver les mains / le visage\" = to wash your hands / your face. Without \"se\": \"je lave la voiture\".",
+      "examples": [
+        {
+          "fr": "Les enfants se lavent les mains plusieurs fois par jour.",
+          "en": "The children wash their hands several times a day."
+        }
+      ]
+    },
+    {
+      "id": "v-se-raser",
+      "type": "verb",
+      "en": "to shave",
+      "infinitive": "se raser",
+      "conj": [
+        "me rase",
+        "te rases",
+        "se rase",
+        "nous rasons",
+        "vous rasez",
+        "se rasent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Body & health"
+      ],
+      "examples": [
+        {
+          "fr": "Mon père se rase la barbe deux fois par semaine.",
+          "en": "My father shaves his beard twice a week."
+        }
+      ]
+    },
+    {
+      "id": "v-se-secher",
+      "type": "verb",
+      "en": "to dry yourself; to dry (your hair)",
+      "infinitive": "se sécher",
+      "conj": [
+        "me sèche",
+        "te sèches",
+        "se sèche",
+        "nous séchons",
+        "vous séchez",
+        "se sèchent"
+      ],
+      "rule": "é→è",
+      "themes": [
+        "Home & housework",
+        "Body & health"
+      ],
+      "examples": [
+        {
+          "fr": "Les filles se sèchent les cheveux dans la salle de bains.",
+          "en": "The girls dry their hair in the bathroom."
+        }
+      ]
+    },
+    {
+      "id": "v-se-deshabiller",
+      "type": "verb",
+      "en": "to get undressed",
+      "infinitive": "se déshabiller",
+      "conj": [
+        "me déshabille",
+        "te déshabilles",
+        "se déshabille",
+        "nous déshabillons",
+        "vous déshabillez",
+        "se déshabillent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Clothes & accessories"
+      ],
+      "tip": "\"s'habiller\" = to put your clothes on; \"se déshabiller\" = to take them off.",
+      "confusables": [
+        "v-s-habiller"
+      ],
+      "examples": [
+        {
+          "fr": "Le soir, je me déshabille et je mets mon pyjama.",
+          "en": "In the evening I get undressed and put my pyjamas on."
+        }
+      ]
+    },
+    {
+      "id": "v-se-parfumer",
+      "type": "verb",
+      "en": "to put on perfume",
+      "infinitive": "se parfumer",
+      "conj": [
+        "me parfume",
+        "te parfumes",
+        "se parfume",
+        "nous parfumons",
+        "vous parfumez",
+        "se parfument"
+      ],
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Je me parfume tous les matins.",
+          "en": "I put perfume on every morning."
+        }
+      ]
+    },
+    {
+      "id": "v-se-chausser",
+      "type": "verb",
+      "en": "to put your shoes on",
+      "infinitive": "se chausser",
+      "conj": [
+        "me chausse",
+        "te chausses",
+        "se chausse",
+        "nous chaussons",
+        "vous chaussez",
+        "se chaussent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Clothes & accessories"
+      ],
+      "tip": "\"chausser du 38\" = to take a size 38 shoe.",
+      "confusables": [
+        "v-chausser"
+      ],
+      "examples": [
+        {
+          "fr": "Quand je suis prête, je me chausse et je pars au travail.",
+          "en": "When I'm ready, I put my shoes on and leave for work."
+        }
+      ]
+    },
+    {
+      "id": "v-s-amuser",
+      "type": "verb",
+      "en": "to have fun, to play",
+      "infinitive": "s'amuser",
+      "conj": [
+        "m'amuse",
+        "t'amuses",
+        "s'amuse",
+        "nous amusons",
+        "vous amusez",
+        "s'amusent"
+      ],
+      "themes": [
+        "Hobbies & free time"
+      ],
+      "examples": [
+        {
+          "fr": "Mes enfants s'amusent dans le jardin.",
+          "en": "My children are playing in the garden."
+        }
+      ]
+    },
+    {
+      "id": "v-se-fatiguer",
+      "type": "verb",
+      "en": "to get tired",
+      "infinitive": "se fatiguer",
+      "conj": [
+        "me fatigue",
+        "te fatigues",
+        "se fatigue",
+        "nous fatiguons",
+        "vous fatiguez",
+        "se fatiguent"
+      ],
+      "themes": [
+        "Body & health"
+      ],
+      "tip": "\"fatigué / fatiguée\" = tired.",
+      "examples": [
+        {
+          "fr": "Il se fatigue très vite.",
+          "en": "He gets tired very quickly."
+        }
+      ]
+    },
+    {
+      "id": "v-se-regarder",
+      "type": "verb",
+      "en": "to look at yourself",
+      "infinitive": "se regarder",
+      "conj": [
+        "me regarde",
+        "te regardes",
+        "se regarde",
+        "nous regardons",
+        "vous regardez",
+        "se regardent"
+      ],
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Elle se regarde dans le miroir.",
+          "en": "She looks at herself in the mirror."
+        }
+      ]
+    },
+    {
+      "id": "v-se-depecher",
+      "type": "verb",
+      "en": "to hurry",
+      "infinitive": "se dépêcher",
+      "conj": [
+        "me dépêche",
+        "te dépêches",
+        "se dépêche",
+        "nous dépêchons",
+        "vous dépêchez",
+        "se dépêchent"
+      ],
+      "themes": [
+        "Time & dates"
+      ],
+      "tip": "\"Dépêche-toi !\" = Hurry up!",
+      "examples": [
+        {
+          "fr": "Le matin, je me dépêche pour prendre le bus.",
+          "en": "In the morning I hurry to catch the bus."
+        }
+      ]
+    },
+    {
+      "id": "v-se-preparer",
+      "type": "verb",
+      "en": "to get ready",
+      "infinitive": "se préparer",
+      "conj": [
+        "me prépare",
+        "te prépares",
+        "se prépare",
+        "nous préparons",
+        "vous préparez",
+        "se préparent"
+      ],
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "Without \"se\": \"préparer le café\" = to make the coffee.",
+      "examples": [
+        {
+          "fr": "Je me prépare de 7 h 30 à 7 h 45.",
+          "en": "I get ready from 7:30 to 7:45."
+        }
+      ]
+    },
+    {
+      "id": "v-allumer",
+      "type": "verb",
+      "en": "to switch on, to turn on; to light",
+      "infinitive": "allumer",
+      "conj": [
+        "j'allume",
+        "allumes",
+        "allume",
+        "allumons",
+        "allumez",
+        "allument"
+      ],
+      "themes": [
+        "Home & housework",
+        "Everyday objects"
+      ],
+      "examples": [
+        {
+          "fr": "J'allume la télé après le dîner.",
+          "en": "I turn on the TV after dinner."
+        }
+      ]
+    },
+    {
+      "id": "v-rentrer",
+      "type": "verb",
+      "en": "to come home, to go home, to get back",
+      "infinitive": "rentrer",
+      "conj": [
+        "rentre",
+        "rentres",
+        "rentre",
+        "rentrons",
+        "rentrez",
+        "rentrent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Transport"
+      ],
+      "tip": "\"entrer\" = to go in; \"rentrer\" = to go back (home).",
+      "confusables": [
+        "v-entrer"
+      ],
+      "examples": [
+        {
+          "fr": "Le soir, je rentre à la maison vers 18 heures.",
+          "en": "In the evening I get home around 6 pm."
+        }
+      ]
+    },
+    {
+      "id": "v-recommencer",
+      "type": "verb",
+      "en": "to start again",
+      "infinitive": "recommencer",
+      "conj": [
+        "recommence",
+        "recommences",
+        "recommence",
+        "recommençons",
+        "recommencez",
+        "recommencent"
+      ],
+      "rule": "-cer",
+      "themes": [
+        "Time & dates",
+        "Common words"
+      ],
+      "confusables": [
+        "v-commencer"
+      ],
+      "examples": [
+        {
+          "fr": "L'école recommence à 13 h 30.",
+          "en": "School starts again at 1:30 pm."
+        }
+      ]
+    },
+    {
+      "id": "v-laver",
+      "type": "verb",
+      "en": "to wash",
+      "infinitive": "laver",
+      "conj": [
+        "lave",
+        "laves",
+        "lave",
+        "lavons",
+        "lavez",
+        "lavent"
+      ],
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "\"laver le linge\" = to do the laundry. For yourself: \"se laver\".",
+      "examples": [
+        {
+          "fr": "Je lave la voiture le dimanche.",
+          "en": "I wash the car on Sundays."
+        }
+      ]
+    },
+    {
+      "id": "v-balayer",
+      "type": "verb",
+      "en": "to sweep",
+      "infinitive": "balayer",
+      "conj": [
+        "balaie",
+        "balaies",
+        "balaie",
+        "balayons",
+        "balayez",
+        "balaient"
+      ],
+      "conjAlt": [
+        "balaye",
+        "balayes",
+        "balaye",
+        "balayons",
+        "balayez",
+        "balayent"
+      ],
+      "rule": "-yer",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "Like \"payer\": \"je balaie\" or \"je balaye\". = \"passer le balai\".",
+      "examples": [
+        {
+          "fr": "Je balaie la cuisine tous les soirs.",
+          "en": "I sweep the kitchen every evening."
+        }
+      ]
+    },
+    {
+      "id": "v-essuyer",
+      "type": "verb",
+      "en": "to wipe, to dry (dishes)",
+      "infinitive": "essuyer",
+      "conj": [
+        "j'essuie",
+        "essuies",
+        "essuie",
+        "essuyons",
+        "essuyez",
+        "essuient"
+      ],
+      "rule": "-yer",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "y → i except with \"nous\" and \"vous\". Only one spelling, like \"envoyer\".",
+      "examples": [
+        {
+          "fr": "J'essuie la table après le repas.",
+          "en": "I wipe the table after the meal."
+        }
+      ]
+    },
+    {
+      "id": "v-appuyer",
+      "type": "verb",
+      "en": "to press, to push (a button)",
+      "infinitive": "appuyer",
+      "conj": [
+        "j'appuie",
+        "appuies",
+        "appuie",
+        "appuyons",
+        "appuyez",
+        "appuient"
+      ],
+      "rule": "-yer",
+      "themes": [
+        "Everyday objects",
+        "Common words"
+      ],
+      "tip": "\"appuyer sur\" = to press: \"appuyer sur le bouton\".",
+      "examples": [
+        {
+          "fr": "Pour ouvrir la porte, appuyez ici, s'il vous plaît.",
+          "en": "To open the door, press here, please."
+        }
+      ]
+    },
+    {
+      "id": "v-suspendre",
+      "type": "verb",
+      "en": "to hang (up), to hang out (washing)",
+      "infinitive": "suspendre",
+      "conj": [
+        "suspends",
+        "suspends",
+        "suspend",
+        "suspendons",
+        "suspendez",
+        "suspendent"
+      ],
+      "rule": "-re",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "En été, je suspends le linge dehors.",
+          "en": "In summer I hang the washing outside."
+        }
+      ]
+    },
+    {
+      "id": "v-repasser",
+      "type": "verb",
+      "en": "to iron",
+      "infinitive": "repasser",
+      "conj": [
+        "repasse",
+        "repasses",
+        "repasse",
+        "repassons",
+        "repassez",
+        "repassent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Clothes & accessories"
+      ],
+      "tip": "Also \"to pass by again\". \"passer\" = to go past.",
+      "confusables": [
+        "v-passer"
+      ],
+      "examples": [
+        {
+          "fr": "Je repasse mes chemises le dimanche.",
+          "en": "I iron my shirts on Sundays."
+        }
+      ]
+    },
+    {
+      "id": "v-plier",
+      "type": "verb",
+      "en": "to fold",
+      "infinitive": "plier",
+      "conj": [
+        "plie",
+        "plies",
+        "plie",
+        "plions",
+        "pliez",
+        "plient"
+      ],
+      "themes": [
+        "Home & housework",
+        "Clothes & accessories"
+      ],
+      "examples": [
+        {
+          "fr": "Je plie mes vêtements.",
+          "en": "I fold my clothes."
+        }
+      ]
+    },
+    {
+      "id": "v-jeter",
+      "type": "verb",
+      "en": "to throw (away)",
+      "infinitive": "jeter",
+      "conj": [
+        "jette",
+        "jettes",
+        "jette",
+        "jetons",
+        "jetez",
+        "jettent"
+      ],
+      "rule": "irregular",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "Double t except with \"nous\" and \"vous\": \"je jette\", \"nous jetons\" (like \"appeler\" with l).",
+      "examples": [
+        {
+          "fr": "Je jette les vieux papiers à la poubelle.",
+          "en": "I throw the old papers in the bin."
+        }
+      ]
+    },
+    {
+      "id": "v-tondre",
+      "type": "verb",
+      "en": "to mow (the grass)",
+      "infinitive": "tondre",
+      "conj": [
+        "tonds",
+        "tonds",
+        "tond",
+        "tondons",
+        "tondez",
+        "tondent"
+      ],
+      "rule": "-re",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Le samedi, mon voisin tond l'herbe.",
+          "en": "On Saturdays my neighbour mows the grass."
+        }
+      ]
+    },
+    {
+      "id": "v-arroser",
+      "type": "verb",
+      "en": "to water (plants)",
+      "infinitive": "arroser",
+      "conj": [
+        "j'arrose",
+        "arroses",
+        "arrose",
+        "arrosons",
+        "arrosez",
+        "arrosent"
+      ],
+      "themes": [
+        "Home & housework",
+        "Nature & weather"
+      ],
+      "examples": [
+        {
+          "fr": "J'arrose les plantes deux fois par semaine.",
+          "en": "I water the plants twice a week."
+        }
+      ]
+    },
+    {
+      "id": "adj-utilisable",
+      "type": "adjective",
+      "en": "usable",
+      "masc": "utilisable",
+      "fem": "utilisable",
+      "themes": [
+        "Common words"
+      ],
+      "examples": [
+        {
+          "fr": "Ce vieux téléphone est encore utilisable.",
+          "en": "This old phone can still be used."
+        }
+      ]
+    },
+    {
+      "id": "adj-bleu-clair",
+      "type": "adjective",
+      "en": "light blue",
+      "masc": "bleu clair",
+      "fem": "bleu clair",
+      "themes": [
+        "Colours"
+      ],
+      "kindOf": "adj-bleu",
+      "tip": "Colours with two words never change: \"une chemise bleu clair\", \"des chaussettes bleu clair\".",
+      "examples": [
+        {
+          "fr": "J'ai une chemise bleu clair.",
+          "en": "I have a light blue shirt."
+        }
+      ]
+    },
+    {
+      "id": "adj-mignon",
+      "type": "adjective",
+      "en": "cute, sweet",
+      "masc": "mignon",
+      "fem": "mignonne",
+      "themes": [
+        "Describing"
+      ],
+      "examples": [
+        {
+          "fr": "Ton chat est très mignon !",
+          "en": "Your cat is really cute!"
+        }
+      ]
+    },
+    {
+      "id": "adj-fin",
+      "type": "adjective",
+      "en": "thin, fine",
+      "masc": "fin",
+      "fem": "fine",
+      "themes": [
+        "Describing",
+        "Food & dishes"
+      ],
+      "tip": "\"la fin\" = the end. The opposite is \"épais / épaisse\" (thick).",
+      "confusables": [
+        "n-fin"
+      ],
+      "examples": [
+        {
+          "fr": "Je voudrais une tranche fine de jambon.",
+          "en": "I'd like a thin slice of ham."
+        }
+      ]
+    },
+    {
+      "id": "adj-epais",
+      "type": "adjective",
+      "en": "thick",
+      "masc": "épais",
+      "fem": "épaisse",
+      "themes": [
+        "Describing",
+        "Food & dishes"
+      ],
+      "examples": [
+        {
+          "fr": "Ce livre est très épais.",
+          "en": "This book is very thick."
+        }
+      ]
+    },
+    {
+      "id": "adj-ferme",
+      "type": "adjective",
+      "en": "closed",
+      "masc": "fermé",
+      "fem": "fermée",
+      "themes": [
+        "Shopping",
+        "Town & places"
+      ],
+      "tip": "The opposite is \"ouvert / ouverte\".",
+      "examples": [
+        {
+          "fr": "Le bar est fermé le lundi.",
+          "en": "The bar is closed on Mondays."
+        }
+      ]
+    },
+    {
+      "id": "adj-festif",
+      "type": "adjective",
+      "en": "festive",
+      "masc": "festif",
+      "fem": "festive",
+      "themes": [
+        "Hobbies & free time",
+        "Describing"
+      ],
+      "examples": [
+        {
+          "fr": "C'est un repas festif.",
+          "en": "It's a festive meal."
+        }
+      ]
+    },
+    {
+      "id": "adj-sportif",
+      "type": "adjective",
+      "en": "sporty; sports (clothes)",
+      "masc": "sportif",
+      "fem": "sportive",
+      "themes": [
+        "Sports",
+        "Describing"
+      ],
+      "tip": "\"une tenue sportive\" = sports clothes.",
+      "examples": [
+        {
+          "fr": "Mon frère est très sportif.",
+          "en": "My brother is very sporty."
+        }
+      ]
+    },
+    {
+      "id": "adj-tactile",
+      "type": "adjective",
+      "en": "touchy-feely (a person); touch (screen)",
+      "masc": "tactile",
+      "fem": "tactile",
+      "themes": [
+        "People & identity",
+        "Describing"
+      ],
+      "tip": "\"un écran tactile\" = a touchscreen.",
+      "examples": [
+        {
+          "fr": "Elle est très tactile avec ses amis.",
+          "en": "She's very touchy-feely with her friends."
+        }
+      ]
+    },
+    {
+      "id": "adj-autorise",
+      "type": "adjective",
+      "en": "allowed",
+      "masc": "autorisé",
+      "fem": "autorisée",
+      "themes": [
+        "Common words"
+      ],
+      "tip": "The opposite is \"interdit\".",
+      "examples": [
+        {
+          "fr": "Ici, le vélo est autorisé.",
+          "en": "Bikes are allowed here."
+        }
+      ]
+    },
+    {
+      "id": "adj-externe",
+      "type": "adjective",
+      "en": "external",
+      "masc": "externe",
+      "fem": "externe",
+      "themes": [
+        "Everyday objects"
+      ],
+      "tip": "\"un disque dur externe\" = an external hard drive.",
+      "examples": [
+        {
+          "fr": "J'ai une batterie externe pour mon téléphone.",
+          "en": "I have a power bank for my phone."
+        }
+      ]
+    },
+    {
+      "id": "adj-high-tech",
+      "type": "adjective",
+      "en": "high-tech",
+      "masc": "high-tech",
+      "fem": "high-tech",
+      "themes": [
+        "Everyday objects"
+      ],
+      "tip": "It never changes: \"des objets high-tech\".",
+      "examples": [
+        {
+          "fr": "Il adore les objets high-tech.",
+          "en": "He loves high-tech gadgets."
+        }
+      ]
+    },
+    {
+      "id": "adj-utile",
+      "type": "adjective",
+      "en": "useful",
+      "masc": "utile",
+      "fem": "utile",
+      "themes": [
+        "Common words",
+        "Describing"
+      ],
+      "examples": [
+        {
+          "fr": "Une montre connectée, c'est très utile.",
+          "en": "A smartwatch is very useful."
+        }
+      ]
+    },
+    {
+      "id": "adj-professionnel",
+      "type": "adjective",
+      "en": "professional",
+      "masc": "professionnel",
+      "fem": "professionnelle",
+      "themes": [
+        "Jobs & work"
+      ],
+      "examples": [
+        {
+          "fr": "Elles veulent être danseuses professionnelles.",
+          "en": "They want to be professional dancers."
+        }
+      ]
+    },
+    {
+      "id": "adj-leger",
+      "type": "adjective",
+      "en": "light (not heavy)",
+      "masc": "léger",
+      "fem": "légère",
+      "themes": [
+        "Describing"
+      ],
+      "tip": "The opposite is \"lourd / lourde\".",
+      "examples": [
+        {
+          "fr": "Je prends cette tablette, elle est plus légère.",
+          "en": "I'm taking this tablet, it's lighter."
+        }
+      ]
+    },
+    {
+      "id": "adj-lourd",
+      "type": "adjective",
+      "en": "heavy",
+      "masc": "lourd",
+      "fem": "lourde",
+      "themes": [
+        "Describing"
+      ],
+      "examples": [
+        {
+          "fr": "Ma valise est très lourde.",
+          "en": "My suitcase is very heavy."
+        }
+      ]
+    },
+    {
+      "id": "adj-luxueux",
+      "type": "adjective",
+      "en": "luxurious",
+      "masc": "luxueux",
+      "fem": "luxueuse",
+      "themes": [
+        "Describing"
+      ],
+      "examples": [
+        {
+          "fr": "Il a une voiture luxueuse.",
+          "en": "He has a luxurious car."
+        }
+      ]
+    },
+    {
+      "id": "adj-volant",
+      "type": "adjective",
+      "en": "flying",
+      "masc": "volant",
+      "fem": "volante",
+      "themes": [
+        "Describing",
+        "Animals"
+      ],
+      "tip": "From \"voler\" (to fly). \"le volant\" = the steering wheel.",
+      "examples": [
+        {
+          "fr": "Regarde cet insecte volant !",
+          "en": "Look at that flying insect!"
+        }
+      ]
+    },
+    {
+      "id": "adj-drole",
+      "type": "adjective",
+      "en": "funny",
+      "masc": "drôle",
+      "fem": "drôle",
+      "themes": [
+        "Describing"
+      ],
+      "examples": [
+        {
+          "fr": "Mon père raconte des histoires drôles.",
+          "en": "My father tells funny stories."
+        }
+      ]
+    },
+    {
+      "id": "adj-passionnant",
+      "type": "adjective",
+      "en": "fascinating, exciting",
+      "masc": "passionnant",
+      "fem": "passionnante",
+      "themes": [
+        "Describing",
+        "Likes & opinions"
+      ],
+      "examples": [
+        {
+          "fr": "Ce livre est passionnant.",
+          "en": "This book is fascinating."
+        }
+      ]
+    },
+    {
+      "id": "adj-romantique",
+      "type": "adjective",
+      "en": "romantic",
+      "masc": "romantique",
+      "fem": "romantique",
+      "themes": [
+        "Describing",
+        "Likes & opinions"
+      ],
+      "examples": [
+        {
+          "fr": "On regarde un film romantique ce soir ?",
+          "en": "Shall we watch a romantic film tonight?"
+        }
+      ]
+    },
+    {
+      "id": "adj-prive",
+      "type": "adjective",
+      "en": "private",
+      "masc": "privé",
+      "fem": "privée",
+      "themes": [
+        "School & studies",
+        "Describing"
+      ],
+      "examples": [
+        {
+          "fr": "Mon fils va dans un lycée privé.",
+          "en": "My son goes to a private secondary school."
+        }
+      ]
+    },
+    {
+      "id": "adj-bloque",
+      "type": "adjective",
+      "en": "blocked, stopped",
+      "masc": "bloqué",
+      "fem": "bloquée",
+      "themes": [
+        "Transport"
+      ],
+      "examples": [
+        {
+          "fr": "Avec la grève, tout est bloqué.",
+          "en": "With the strike, everything is at a standstill."
+        }
+      ]
+    },
+    {
+      "id": "adj-situe",
+      "type": "adjective",
+      "en": "located, situated",
+      "masc": "situé",
+      "fem": "située",
+      "themes": [
+        "Town & places"
+      ],
+      "examples": [
+        {
+          "fr": "Mon bureau est situé près de la gare.",
+          "en": "My office is located near the station."
+        }
+      ]
+    },
+    {
+      "id": "adj-economique",
+      "type": "adjective",
+      "en": "economical, cheap; economic",
+      "masc": "économique",
+      "fem": "économique",
+      "themes": [
+        "Shopping",
+        "Transport"
+      ],
+      "examples": [
+        {
+          "fr": "Le tramway, c'est économique mais c'est long.",
+          "en": "The tram is cheap but it takes a long time."
+        }
+      ]
+    },
+    {
+      "id": "adj-ideal",
+      "type": "adjective",
+      "en": "ideal",
+      "masc": "idéal",
+      "fem": "idéale",
+      "themes": [
+        "Describing",
+        "Likes & opinions"
+      ],
+      "tip": "Masculine plural: \"idéaux\".",
+      "examples": [
+        {
+          "fr": "Quel est le mois idéal pour venir ?",
+          "en": "What is the ideal month to come?"
+        }
+      ]
+    },
+    {
+      "id": "adj-pret",
+      "type": "adjective",
+      "en": "ready",
+      "masc": "prêt",
+      "fem": "prête",
+      "themes": [
+        "Describing",
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Quand je suis prête, je pars au travail.",
+          "en": "When I'm ready, I leave for work.",
+          "eitherGender": true
+        }
+      ]
+    },
+    {
+      "id": "adj-quotidien",
+      "type": "adjective",
+      "en": "daily, everyday",
+      "masc": "quotidien",
+      "fem": "quotidienne",
+      "themes": [
+        "Time & dates",
+        "Describing"
+      ],
+      "tip": "\"ma routine quotidienne\" = my daily routine.",
+      "examples": [
+        {
+          "fr": "Le sport fait partie de ma vie quotidienne.",
+          "en": "Sport is part of my daily life."
+        }
+      ]
+    },
+    {
+      "id": "x-faire-des-essayages",
+      "type": "expression",
+      "en": "to try clothes on",
+      "fr": "faire des essayages",
+      "themes": [
+        "Clothes & accessories",
+        "Shopping"
+      ],
+      "tip": "\"la cabine d'essayage\" = the fitting room.",
+      "examples": [
+        {
+          "fr": "Le samedi, j'aime faire des essayages avec mes amies.",
+          "en": "On Saturdays I like trying clothes on with my friends."
+        }
+      ]
+    },
+    {
+      "id": "x-faire-du-leche-vitrine",
+      "type": "expression",
+      "en": "to go window-shopping",
+      "fr": "faire du lèche-vitrine",
+      "themes": [
+        "Shopping",
+        "Hobbies & free time"
+      ],
+      "tip": "Literally \"licking the shop windows\": \"lécher\" = to lick, \"la vitrine\" = shop window.",
+      "examples": [
+        {
+          "fr": "Je n'ai pas d'argent, alors je vais faire du lèche-vitrine.",
+          "en": "I've got no money, so I'm going to go window-shopping."
+        }
+      ]
+    },
+    {
+      "id": "x-en-dessous",
+      "type": "expression",
+      "en": "below, underneath",
+      "fr": "en dessous",
+      "themes": [
+        "Position words",
+        "Shopping"
+      ],
+      "tip": "\"en dessous de\" + noun: \"en dessous de la table\". The opposite is \"au-dessus\".",
+      "confusables": [
+        "x-au-dessus"
+      ],
+      "examples": [
+        {
+          "fr": "Vous avez la pointure en dessous ?",
+          "en": "Do you have the next size down?"
+        }
+      ]
+    },
+    {
+      "id": "x-il-fait-un-temps-de-chien",
+      "type": "expression",
+      "en": "the weather is awful",
+      "fr": "il fait un temps de chien",
+      "themes": [
+        "Nature & weather"
+      ],
+      "acceptedSynonyms": [
+        "x-il-fait-mauvais"
+      ],
+      "tip": "Informal. Literally \"dog's weather\" = \"il fait très mauvais\".",
+      "examples": [
+        {
+          "fr": "Reste à la maison, il fait un temps de chien !",
+          "en": "Stay at home, the weather is awful!"
+        }
+      ]
+    },
+    {
+      "id": "x-il-fait-un-froid-de-canard",
+      "type": "expression",
+      "en": "it's freezing (cold)",
+      "fr": "il fait un froid de canard",
+      "themes": [
+        "Nature & weather"
+      ],
+      "acceptedSynonyms": [
+        "x-il-fait-froid"
+      ],
+      "tip": "Informal. Literally \"duck cold\" = \"il fait très froid\".",
+      "examples": [
+        {
+          "fr": "Mets ton bonnet, il fait un froid de canard !",
+          "en": "Put your hat on, it's freezing!"
+        }
+      ]
+    },
+    {
+      "id": "x-avoir-faim",
+      "type": "expression",
+      "en": "to be hungry",
+      "fr": "avoir faim",
+      "themes": [
+        "Food & dishes",
+        "Body & health"
+      ],
+      "tip": "\"J'ai faim.\" = I'm hungry. With \"avoir\", like \"avoir mal\".",
+      "examples": [
+        {
+          "fr": "Après le sport, je vais avoir faim.",
+          "en": "After sport I'm going to be hungry."
+        }
+      ]
+    },
+    {
+      "id": "x-faire-le-pont",
+      "type": "expression",
+      "en": "to make a long weekend of it (take the day between a holiday and the weekend off)",
+      "fr": "faire le pont",
+      "themes": [
+        "Time & dates",
+        "Jobs & work"
+      ],
+      "tip": "\"le pont\" = the bridge: the day between the holiday and the weekend.",
+      "examples": [
+        {
+          "fr": "Jeudi est férié, alors je vais faire le pont.",
+          "en": "Thursday is a public holiday, so I'm going to take Friday off too."
+        }
+      ]
+    },
+    {
+      "id": "x-la-toussaint",
+      "type": "expression",
+      "en": "All Saints' Day (1 November)",
+      "fr": "la Toussaint",
+      "themes": [
+        "Time & dates"
+      ],
+      "tip": "\"tous les saints\" = all the saints.",
+      "examples": [
+        {
+          "fr": "À la Toussaint, les enfants ont deux semaines de vacances.",
+          "en": "At All Saints' the children have two weeks' holiday."
+        }
+      ]
+    },
+    {
+      "id": "x-paques",
+      "type": "expression",
+      "en": "Easter",
+      "fr": "Pâques",
+      "themes": [
+        "Time & dates"
+      ],
+      "tip": "No article: \"à Pâques\". \"Joyeuses Pâques !\" = Happy Easter!",
+      "examples": [
+        {
+          "fr": "À Pâques, les enfants cherchent des œufs en chocolat.",
+          "en": "At Easter children look for chocolate eggs."
+        }
+      ]
+    },
+    {
+      "id": "x-la-chandeleur",
+      "type": "expression",
+      "en": "Candlemas (2 February, the crêpe day)",
+      "fr": "la Chandeleur",
+      "themes": [
+        "Time & dates",
+        "Food & dishes"
+      ],
+      "examples": [
+        {
+          "fr": "À la Chandeleur, on mange des crêpes.",
+          "en": "At Candlemas we eat crêpes."
+        }
+      ]
+    },
+    {
+      "id": "x-car",
+      "type": "expression",
+      "en": "because, as",
+      "fr": "car",
+      "themes": [
+        "Linking words"
+      ],
+      "acceptedSynonyms": [
+        "x-parce-que"
+      ],
+      "tip": "\"car\" = \"parce que\", a bit more formal and never at the start of a sentence. \"le car\" = the coach.",
+      "confusables": [
+        "n-car"
+      ],
+      "examples": [
+        {
+          "fr": "Je reste à la maison car il pleut.",
+          "en": "I'm staying at home as it's raining."
+        }
+      ]
+    },
+    {
+      "id": "x-en-famille",
+      "type": "expression",
+      "en": "with the family, as a family",
+      "fr": "en famille",
+      "themes": [
+        "Family & relationships"
+      ],
+      "examples": [
+        {
+          "fr": "À Noël, je passe du temps en famille.",
+          "en": "At Christmas I spend time with my family."
+        }
+      ]
+    },
+    {
+      "id": "x-faire-la-bise",
+      "type": "expression",
+      "en": "to kiss on the cheek (to say hello)",
+      "fr": "faire la bise",
+      "themes": [
+        "Greetings & phrases"
+      ],
+      "tip": "\"faire la bise ou serrer la main ?\" = kiss on the cheek or shake hands?",
+      "examples": [
+        {
+          "fr": "Entre amis, on peut faire la bise.",
+          "en": "Between friends, you can kiss on the cheek."
+        }
+      ]
+    },
+    {
+      "id": "x-serrer-la-main",
+      "type": "expression",
+      "en": "to shake hands",
+      "fr": "serrer la main",
+      "themes": [
+        "Greetings & phrases"
+      ],
+      "examples": [
+        {
+          "fr": "Au travail, je préfère serrer la main.",
+          "en": "At work I prefer to shake hands."
+        }
+      ]
+    },
+    {
+      "id": "x-sans-fil",
+      "type": "expression",
+      "en": "wireless",
+      "fr": "sans fil",
+      "themes": [
+        "Everyday objects"
+      ],
+      "tip": "\"le fil\" = wire, thread.",
+      "examples": [
+        {
+          "fr": "J'écoute de la musique avec mes écouteurs sans fil.",
+          "en": "I listen to music with my wireless earphones."
+        }
+      ]
+    },
+    {
+      "id": "x-je-t-invite",
+      "type": "expression",
+      "en": "it's on me, my treat",
+      "fr": "je t'invite",
+      "themes": [
+        "Greetings & phrases",
+        "Restaurant & café"
+      ],
+      "alt": [
+        "je vous invite"
+      ],
+      "examples": [
+        {
+          "fr": "Tu veux prendre un café ? Je t'invite.",
+          "en": "Do you want a coffee? My treat."
+        }
+      ]
+    },
+    {
+      "id": "x-d-ou-viens-tu",
+      "type": "expression",
+      "en": "Where do you come from?",
+      "fr": "D'où viens-tu ?",
+      "themes": [
+        "Questions",
+        "People & identity"
+      ],
+      "alt": [
+        "Tu viens d'où ?",
+        "D'où venez-vous ?",
+        "Vous venez d'où ?"
+      ],
+      "examples": [
+        {
+          "fr": "– D'où viens-tu ? – Je viens d'Italie.",
+          "en": "– Where do you come from? – I come from Italy.",
+          "anyWording": true
+        }
+      ]
+    },
+    {
+      "id": "x-quelque-part",
+      "type": "expression",
+      "en": "somewhere",
+      "fr": "quelque part",
+      "themes": [
+        "Position words",
+        "Common words"
+      ],
+      "examples": [
+        {
+          "fr": "Tu vas quelque part ce week-end ?",
+          "en": "Are you going somewhere this weekend?"
+        }
+      ]
+    },
+    {
+      "id": "x-par-contre",
+      "type": "expression",
+      "en": "on the other hand, however",
+      "fr": "par contre",
+      "themes": [
+        "Linking words"
+      ],
+      "examples": [
+        {
+          "fr": "Je n'aime pas le thé. Mon frère, par contre, adore ça.",
+          "en": "I don't like tea. My brother, on the other hand, loves it."
+        }
+      ]
+    },
+    {
+      "id": "x-d-habitude",
+      "type": "expression",
+      "en": "usually",
+      "fr": "d'habitude",
+      "themes": [
+        "Time & dates"
+      ],
+      "acceptedSynonyms": [
+        "x-en-general"
+      ],
+      "examples": [
+        {
+          "fr": "D'habitude, je prends le métro."
+        }
+      ]
+    },
+    {
+      "id": "x-plusieurs",
+      "type": "expression",
+      "en": "several",
+      "fr": "plusieurs",
+      "themes": [
+        "Quantity & degree"
+      ],
+      "tip": "\"plusieurs\" = several; \"quelques\" = a few.",
+      "examples": [
+        {
+          "fr": "Cette semaine, j'ai plusieurs examens."
+        }
+      ]
+    },
+    {
+      "id": "x-en-raison-de",
+      "type": "expression",
+      "en": "because of, due to",
+      "fr": "en raison de",
+      "themes": [
+        "Linking words"
+      ],
+      "examples": [
+        {
+          "fr": "En raison de la grève, je vais au bureau à vélo.",
+          "en": "Because of the strike, I'm going to the office by bike."
+        }
+      ]
+    },
+    {
+      "id": "x-par-chance",
+      "type": "expression",
+      "en": "luckily",
+      "fr": "par chance",
+      "themes": [
+        "Common words"
+      ],
+      "examples": [
+        {
+          "fr": "Par chance, il fait beau cette semaine.",
+          "en": "Luckily, the weather's nice this week."
+        }
+      ]
+    },
+    {
+      "id": "x-rapidement",
+      "type": "expression",
+      "en": "quickly, fast",
+      "fr": "rapidement",
+      "themes": [
+        "Describing"
+      ],
+      "acceptedSynonyms": [
+        "x-vite"
+      ],
+      "tip": "\"rapidement\" = \"vite\".",
+      "examples": [
+        {
+          "fr": "Quand je marche rapidement, ça prend 8 minutes.",
+          "en": "When I walk fast, it takes 8 minutes."
+        }
+      ]
+    },
+    {
+      "id": "x-avoir-lieu",
+      "type": "expression",
+      "en": "to take place",
+      "fr": "avoir lieu",
+      "themes": [
+        "Time & dates",
+        "Hobbies & free time"
+      ],
+      "tip": "\"Où et quand a-t-il lieu ?\" = Where and when does it take place?",
+      "examples": [
+        {
+          "fr": "Le concert va avoir lieu samedi.",
+          "en": "The concert is going to take place on Saturday."
+        }
+      ]
+    },
+    {
+      "id": "x-puis",
+      "type": "expression",
+      "en": "then",
+      "fr": "puis",
+      "themes": [
+        "Linking words",
+        "Time & dates"
+      ],
+      "acceptedSynonyms": [
+        "x-ensuite",
+        "x-apres"
+      ],
+      "tip": "\"puis\" = \"ensuite\" = \"après\".",
+      "examples": [
+        {
+          "fr": "Je me lève, puis je prépare le café.",
+          "en": "I get up, then I make the coffee."
+        }
+      ]
+    },
+    {
+      "id": "x-ensuite",
+      "type": "expression",
+      "en": "then, next",
+      "fr": "ensuite",
+      "themes": [
+        "Linking words",
+        "Time & dates"
+      ],
+      "acceptedSynonyms": [
+        "x-puis",
+        "x-apres"
+      ],
+      "examples": [
+        {
+          "fr": "Je me douche et ensuite je m'habille.",
+          "en": "I have a shower and then I get dressed."
+        }
+      ]
+    },
+    {
+      "id": "x-tout-seul",
+      "type": "expression",
+      "en": "all by yourself",
+      "fr": "tout seul",
+      "themes": [
+        "Common words"
+      ],
+      "alt": [
+        "toute seule",
+        "tous seuls",
+        "toutes seules"
+      ],
+      "tip": "It agrees: \"elle s'habille toute seule\".",
+      "examples": [
+        {
+          "fr": "Mon fils s'habille tout seul.",
+          "en": "My son gets dressed by himself."
+        }
+      ]
+    },
+    {
+      "id": "x-vite",
+      "type": "expression",
+      "en": "quickly, fast",
+      "fr": "vite",
+      "themes": [
+        "Describing"
+      ],
+      "acceptedSynonyms": [
+        "x-rapidement"
+      ],
+      "examples": [
+        {
+          "fr": "Je marche vite pour arriver à l'heure.",
+          "en": "I walk fast to get there on time."
+        }
+      ]
+    },
+    {
+      "id": "x-exactement",
+      "type": "expression",
+      "en": "exactly",
+      "fr": "exactement",
+      "themes": [
+        "Quantity & degree"
+      ],
+      "examples": [
+        {
+          "fr": "Tu arrives à quelle heure exactement ?",
+          "en": "What time exactly are you arriving?"
+        }
+      ]
+    },
+    {
+      "id": "x-probablement",
+      "type": "expression",
+      "en": "probably",
+      "fr": "probablement",
+      "themes": [
+        "Common words"
+      ],
+      "examples": [
+        {
+          "fr": "Je ne sais pas, vers 7 heures probablement."
+        }
+      ]
+    },
+    {
+      "id": "x-quelle-heure-est-il",
+      "type": "expression",
+      "en": "What time is it?",
+      "fr": "Quelle heure est-il ?",
+      "themes": [
+        "Questions",
+        "Time & dates"
+      ],
+      "alt": [
+        "Quelle heure il est ?",
+        "Il est quelle heure ?"
+      ],
+      "examples": [
+        {
+          "fr": "– Quelle heure est-il ? – Il est 16 h 13.",
+          "en": "– What time is it? – It's 4:13 pm.",
+          "anyWording": true
+        }
+      ]
+    },
+    {
+      "id": "x-et-quart",
+      "type": "expression",
+      "en": "quarter past",
+      "fr": "et quart",
+      "themes": [
+        "Time & dates"
+      ],
+      "tip": "= \"huit heures quinze\".",
+      "examples": [
+        {
+          "fr": "Il est huit heures et quart.",
+          "en": "It's quarter past eight."
+        }
+      ]
+    },
+    {
+      "id": "x-et-demie",
+      "type": "expression",
+      "en": "half past",
+      "fr": "et demie",
+      "themes": [
+        "Time & dates"
+      ],
+      "tip": "\"demie\" with an e because \"heure\" is feminine. After \"midi\" and \"minuit\": \"midi et demi\".",
+      "examples": [
+        {
+          "fr": "Il est trois heures et demie.",
+          "en": "It's half past three."
+        }
+      ]
+    },
+    {
+      "id": "x-moins-le-quart",
+      "type": "expression",
+      "en": "quarter to",
+      "fr": "moins le quart",
+      "themes": [
+        "Time & dates"
+      ],
+      "tip": "\"moins dix\" = ten to: \"neuf heures moins dix\" = 8:50. In formal French: \"huit heures quarante-cinq\".",
+      "examples": [
+        {
+          "fr": "Il est neuf heures moins le quart.",
+          "en": "It's quarter to nine."
+        }
+      ]
+    },
+    {
+      "id": "x-de-a",
+      "type": "expression",
+      "en": "from… to (a time)",
+      "fr": "de… à",
+      "themes": [
+        "Prepositions",
+        "Time & dates"
+      ],
+      "examples": [
+        {
+          "fr": "Je travaille de 9 heures à 17 heures."
+        }
+      ]
+    },
+    {
+      "id": "x-mettre-la-table",
+      "type": "expression",
+      "en": "to lay the table, to set the table",
+      "fr": "mettre la table",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Les enfants, vous pouvez mettre la table ?",
+          "en": "Children, can you lay the table?"
+        }
+      ]
+    },
+    {
+      "id": "x-debarrasser-la-table",
+      "type": "expression",
+      "en": "to clear the table",
+      "fr": "débarrasser la table",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Après le repas, je vais débarrasser la table.",
+          "en": "After the meal I'm going to clear the table."
+        }
+      ]
+    },
+    {
+      "id": "x-faire-la-poussiere",
+      "type": "expression",
+      "en": "to dust, to do the dusting",
+      "fr": "faire la poussière",
+      "themes": [
+        "Home & housework"
+      ],
+      "alt": [
+        "enlever la poussière"
+      ],
+      "examples": [
+        {
+          "fr": "Le samedi, je vais faire la poussière.",
+          "en": "On Saturday I'm going to do the dusting.",
+          "anyWording": true
+        }
+      ]
+    },
+    {
+      "id": "x-passer-l-aspirateur",
+      "type": "expression",
+      "en": "to vacuum, to hoover",
+      "fr": "passer l'aspirateur",
+      "themes": [
+        "Home & housework"
+      ],
+      "alt": [
+        "passer l'aspi"
+      ],
+      "examples": [
+        {
+          "fr": "Je vais passer l'aspirateur dans le salon.",
+          "en": "I'm going to vacuum the living room.",
+          "anyWording": true
+        }
+      ]
+    },
+    {
+      "id": "x-passer-la-serpilliere",
+      "type": "expression",
+      "en": "to mop the floor",
+      "fr": "passer la serpillière",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "\"la serpillière\" = floor cloth, mop.",
+      "examples": [
+        {
+          "fr": "Après le balai, je vais passer la serpillière.",
+          "en": "After sweeping I'm going to mop the floor."
+        }
+      ]
+    },
+    {
+      "id": "x-faire-tourner-la-machine",
+      "type": "expression",
+      "en": "to put a wash on, to run the washing machine",
+      "fr": "faire tourner la machine",
+      "themes": [
+        "Home & housework"
+      ],
+      "alt": [
+        "faire tourner une machine",
+        "faire tourner la lessive"
+      ],
+      "tip": "\"faire tourner le lave-vaisselle\" = to run the dishwasher.",
+      "examples": [
+        {
+          "fr": "Dimanche, je vais faire tourner la machine.",
+          "en": "On Sunday I'm going to put a wash on.",
+          "anyWording": true
+        }
+      ]
+    },
+    {
+      "id": "x-sortir-les-poubelles",
+      "type": "expression",
+      "en": "to take the bins out",
+      "fr": "sortir les poubelles",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Mardi soir, je vais sortir les poubelles.",
+          "en": "On Tuesday evening I'm going to take the bins out."
         }
       ]
     }
