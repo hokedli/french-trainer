@@ -282,7 +282,11 @@ function promptHtml(item, index) {
     ? `<div class="prompt-text">${escapeHtml(item.fillIn.sentence)}${item.fillIn.hint ? ` <span class="paren">(${escapeHtml(item.fillIn.hint)})</span>` : ''}</div>
        <div class="prompt-sub">${escapeHtml(item.example.en)} · fill in the blank</div>`
     : `<div class="prompt-text">${escapeHtml(item.entry.en)}</div><div class="prompt-sub">${escapeHtml(typeHint(item.entry))}</div>`;
-  return `<li class="prompt"><label for="answer-${index}">${question}</label>${field}</li>`;
+  // Study aid: the example sentences with the word blanked. Outside the label, so opening it doesn't jump into the field.
+  const hints = item.hints?.length
+    ? `<details class="hints"><summary>Examples</summary><ul lang="fr">${item.hints.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}</ul></details>`
+    : '';
+  return `<li class="prompt"><label for="answer-${index}">${question}</label>${field}${hints}</li>`;
 }
 
 function renderPractice() {
@@ -315,7 +319,8 @@ function correctAnswerHtml(item, graded) {
   if (item.entry.type === 'verb' && !item.fillIn) {
     return `<b>${escapeHtml(item.entry.infinitive)}</b><br>${conjugationWithPronouns(item.entry).map(escapeHtml).join('<br>')}`;
   }
-  return escapeHtml(graded.correctAnswer);
+  // One accepted answer per line: the main form, then each alt
+  return escapeHtml(graded.correctAnswer).replace(/\n/g, '<br>');
 }
 
 function resultRowHtml({ item, answer, graded }, index) {
@@ -325,6 +330,9 @@ function resultRowHtml({ item, answer, graded }, index) {
     : escapeHtml(entry.en);
   const youWrote = isDontKnow(answer) ? '<span class="muted">—</span>' : escapeHtml(answer.trim()).replace(/\n/g, '<br>');
   const notes = graded.notes.map((n) => `<p>${formatNote(n)}</p>`);
+  if (graded.result === 'correct' && !notes.length) notes.push('<p class="muted">Parfait !</p>');
+  // The tip shows whatever the result: it is useful information, not a correction
+  if (graded.tip) notes.push(`<p>💡 ${formatNote(graded.tip)}</p>`);
   if (graded.showExample && example) {
     const translation = example.en ? ` — <i>${escapeHtml(example.en)}</i>` : '';
     notes.push(`<p class="example">${escapeHtml(example.fr)}${translation}</p>`);
@@ -335,13 +343,16 @@ function resultRowHtml({ item, answer, graded }, index) {
       <td data-label="English">${english}</td>
       <td data-label="You wrote" lang="fr">${youWrote}</td>
       <td data-label="Correct answer" lang="fr">${correctAnswerHtml(item, graded)}</td>
-      <td data-label="Explanation">${notes.join('') || (graded.result === 'correct' ? '<span class="muted">Parfait !</span>' : '')}</td>
+      <td data-label="Explanation">${notes.join('')}</td>
     </tr>`;
 }
 
+const SCORE_POINTS = { correct: 1, partial: 0.5, wrong: 0 };
+
 function renderResults(results) {
   accentBar.hidden = true;
-  const score = results.filter((r) => r.graded.result === 'correct').length;
+  // A partial answer is worth half a point (display only: the Leitner boxes still use correct / partial / wrong)
+  const score = results.reduce((points, r) => points + (SCORE_POINTS[r.graded.result] ?? 0), 0);
   main.innerHTML = `
     <section class="results">
       <h2 class="score">Score: ${score}/${results.length}</h2>

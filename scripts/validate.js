@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import { SEED } from '../js/seed-progress.js';
 import { buildFillIn } from '../js/selection.js';
-import { lookupKey, ownForms, altForms, synonymLinkProblem, fillInForms, wordBeforeBlank, BLANK, buildLookup, gradeItem, frenchPlural } from '../js/grading.js';
+import { lookupKey, ownForms, altForms, synonymLinkProblem, fillInForms, wordBeforeBlank, BLANK, buildLookup, gradeItem, frenchPlural, yesNoQuestionOrders, normalizeText } from '../js/grading.js';
 
 const vocabPath = new URL('../vocab.json', import.meta.url);
 const errors = [];
@@ -17,17 +17,19 @@ try {
 }
 
 const TYPES = ['noun', 'verb', 'adjective', 'expression', 'country', 'number'];
-const RULES = ['-ger', '-cer', '-yer', 'é→è', 'e→è', 'double-l', '-ir-iss', '-re', 'irregular'];
+const RULES = ['-ger', '-cer', '-yer', 'é→è', 'e→è', 'double-l', 'double-t', '-ir-iss', '-re', 'irregular'];
+// -eler / -eter verbs that double the consonant before a silent e: je / tu / il / ils have ll / tt, nous / vous don't
+const DOUBLED_CONSONANT_RULES = { 'double-l': 'll', 'double-t': 'tt' };
 const COMMON_FIELDS = ['id', 'type', 'en', 'themes', 'kindOf', 'acceptedSynonyms', 'alt', 'examples', 'tip', 'confusables'];
 const FIELDS_BY_TYPE = {
   noun: ['fr', 'gender', 'article', 'pluralOnly'],
   country: ['fr', 'gender', 'article', 'pluralOnly', 'inTo'],
-  adjective: ['masc', 'fem'],
+  adjective: ['masc', 'fem', 'invariable'],
   verb: ['infinitive', 'conj', 'conjAlt', 'rule'],
   expression: ['fr'],
   number: ['fr'],
 };
-const EXAMPLE_FIELDS = ['fr', 'en', 'eitherGender', 'anyWording'];
+const EXAMPLE_FIELDS = ['fr', 'en', 'eitherGender', 'anyWording', 'invariable'];
 const GENDER_FLEXIBLE_TYPES = ['noun', 'country', 'adjective'];
 // Right before the blank, these already show the gender, so an eitherGender flag there would accept a wrong agreement
 const GENDERED_WORDS_BEFORE_BLANK = new Set(['le', 'la', 'un', 'une', 'ce', 'cet', 'cette', 'du', 'au', 'ma', 'ta', 'sa', 'quel', 'quelle']);
@@ -85,6 +87,13 @@ for (const [index, w] of vocab.words.entries()) {
   if (w.type === 'adjective') {
     if (!isText(w.fem)) fail('missing "fem"');
     if (w.masc !== null && !isText(w.masc)) fail('"masc" must be text (or null for feminine-only words)');
+    if (w.invariable !== undefined) {
+      if (w.invariable !== true) fail('"invariable" must be true (leave it out otherwise)');
+      else if (!isText(w.masc) || w.masc !== w.fem) fail('"invariable" needs the same "masc" and "fem" (one spelling for every gender and number)');
+    } else if (isText(w.masc) && w.masc === w.fem && /[\s-]/.test(w.masc)) {
+      // Compound colours and the like (bleu foncé, bon marché, high-tech) never change
+      warnings.push(`${where}: "${w.masc}" is several words with one form — if it never changes, add "invariable": true`);
+    }
   }
   if (w.type === 'verb') {
     if (!isText(w.infinitive)) fail('missing "infinitive"');
@@ -97,6 +106,11 @@ for (const [index, w] of vocab.words.entries()) {
       else if (w.conjAlt.some((f) => /^(je|tu|il|elle|on|ils|elles) /.test(f))) fail('"conjAlt" forms must not include the subject pronoun');
     }
     if (w.rule !== undefined && !RULES.includes(w.rule)) fail(`rule must be one of ${RULES.join(', ')}`);
+    const doubled = DOUBLED_CONSONANT_RULES[w.rule];
+    if (doubled && Array.isArray(w.conj) && w.conj.length === 6) {
+      const wrongPersons = w.conj.filter((form, i) => form.includes(doubled) !== ![3, 4].includes(i));
+      if (wrongPersons.length) fail(`rule "${w.rule}": je / tu / il / ils need "${doubled}" and nous / vous must not have it (check ${wrongPersons.join(', ')})`);
+    }
   }
   if ((w.type === 'expression' || w.type === 'number') && !isText(w.fr)) fail('missing "fr"');
 
@@ -113,6 +127,11 @@ for (const [index, w] of vocab.words.entries()) {
       if (example?.anyWording !== undefined) {
         if (example.anyWording !== true) fail(`"examples[${i}].anyWording" must be true (leave it out otherwise)`);
         else if (w.type !== 'expression') fail(`"examples[${i}].anyWording" only works for expression entries`);
+      }
+      if (example?.invariable !== undefined) {
+        if (example.invariable !== true) fail(`"examples[${i}].invariable" must be true (leave it out otherwise)`);
+        else if (w.type !== 'adjective') fail(`"examples[${i}].invariable" only works for adjective entries`);
+        else if (example.eitherGender !== undefined) fail(`"examples[${i}]" has both invariable and eitherGender — invariable already accepts only the form in the sentence`);
       }
       for (const key of Object.keys(example || {})) if (!EXAMPLE_FIELDS.includes(key)) fail(`unknown field "${key}" in examples[${i}]`);
     });
@@ -177,6 +196,31 @@ for (const w of vocab.words) {
     }
   }
 }
+// Yes / no questions are also accepted in their other word orders (yesNoQuestionOrders in grading.js): an order that
+// is another entry's wording would make this card accept that entry; an alt that is one of them is redundant.
+const idsByWrittenForm = new Map();
+for (const w of vocab.words) {
+  for (const form of [...ownForms(w), ...altForms(w)]) {
+    const key = lookupKey(form);
+    if (!idsByWrittenForm.has(key)) idsByWrittenForm.set(key, new Set());
+    idsByWrittenForm.get(key).add(w.id);
+  }
+}
+for (const w of vocab.words.filter((entry) => entry.type === 'expression' && isText(entry.fr) && isText(entry.en))) {
+  const wordings = [w.fr, ...(Array.isArray(w.alt) ? w.alt.filter(isText) : [])];
+  for (const wording of wordings) {
+    for (const order of yesNoQuestionOrders(w, wording)) {
+      const others = [...(idsByWrittenForm.get(lookupKey(order)) || [])].filter((id) => id !== w.id);
+      if (others.length) errors.push(`${w.id}: "${order}" (another word order of "${wording}") is also ${others.join(', ')} — reword one of them`);
+    }
+  }
+  for (const [i, alt] of wordings.entries()) {
+    if (i === 0) continue;
+    const source = wordings.find((other) => other !== alt && yesNoQuestionOrders(w, other).some((order) => normalizeText(order) === normalizeText(alt)));
+    if (source) warnings.push(`${w.id}: alt "${alt}" is already accepted as another word order of "${source}" — remove it`);
+  }
+}
+
 const usedThemes = new Set(vocab.words.flatMap((w) => (Array.isArray(w.themes) ? w.themes : [])));
 for (const theme of knownThemes) if (!usedThemes.has(theme)) warnings.push(`theme "${theme}" has no words`);
 for (const id of Object.keys(SEED.boxes)) {
@@ -193,9 +237,17 @@ if (errors.length) {
 // Only after the errors: building fill-ins from a broken entry (e.g. a malformed conjAlt) would crash first
 const fillInCount = vocab.words.filter((w) => buildFillIn(w)).length;
 
-// eitherGender / anyWording flags that do nothing, or that the sentence contradicts
+// eitherGender / anyWording / invariable flags that do nothing, or that the sentence contradicts
 for (const w of vocab.words) {
   for (const [i, example] of (w.examples || []).entries()) {
+    if (example.invariable === true) {
+      const where = `${w.id} examples[${i}] (invariable)`;
+      const fillIn = buildFillIn({ ...w, examples: [example] });
+      if (!fillIn) warnings.push(`${where}: never becomes a fill-in (it needs "en" and the word in the sentence), so the flag does nothing`);
+      else if (w.invariable === true) warnings.push(`${where}: ${w.id} is invariable everywhere, so the flag does nothing`);
+      // A word used invariably keeps its basic form (marron foncé, ça coûte cher)
+      else if (fillIn.answer.toLowerCase() !== String(w.masc).toLowerCase()) warnings.push(`${where}: the blank is "${fillIn.answer}", not the masculine singular "${w.masc}" — an invariable use keeps the basic form`);
+    }
     if (example.anyWording === true) {
       const where = `${w.id} examples[${i}] (anyWording)`;
       if (!buildFillIn({ ...w, examples: [example] })) warnings.push(`${where}: never becomes a fill-in (it needs "en" and the expression in the sentence), so the flag does nothing`);

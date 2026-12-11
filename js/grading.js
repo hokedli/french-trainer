@@ -118,20 +118,22 @@ export function shortName(entry) {
   return entry.fr;
 }
 
+// The accepted answers, one per line (\n): the main form, then each alt. A " / " inside a line pairs forms of one
+// answer (grand / grande), never two answers. Verbs have no alts, so theirs is one line (also used inside a note).
 export function formatAnswer(entry) {
   const alt = entry.alt || [];
   switch (entry.type) {
     case 'noun':
     case 'country':
-      return [nounDisplay(entry.article, entry.fr, entry.gender), ...alt].join(' / ');
+      return [nounDisplay(entry.article, entry.fr, entry.gender), ...alt].join('\n');
     case 'adjective': {
       const main = !entry.masc ? `${entry.fem} (feminine only)` : entry.masc === entry.fem ? entry.masc : `${entry.masc} / ${entry.fem}`;
-      return alt.length ? `${main} (also: ${alt.join(', ')})` : main;
+      return [main, ...alt].join('\n');
     }
     case 'verb':
       return `${entry.infinitive}: ${entry.conj.map((_, i) => withPronoun(acceptedVerbForms(entry, i).join(' / '), i)).join(', ')}`;
     default:
-      return [entry.fr, ...alt].join(' / ');
+      return [entry.fr, ...alt].join('\n');
   }
 }
 
@@ -159,7 +161,10 @@ export function altForms(entry) {
   }
 }
 
-const formsForLookup = (entry) => [...ownForms(entry), ...altForms(entry)];
+// An expression's yes / no questions are indexed in all three word orders: "As-tu un animal ?" on another card is found
+const formsForLookup = (entry) => (entry.type === 'expression'
+  ? expressionWordings(entry).map((w) => w.text)
+  : [...ownForms(entry), ...altForms(entry)]);
 
 // Its forms in a sentence: the conjugated forms of a verb, the real plurals of a noun or adjective. Only fill-ins look
 // these up, to tell that "étudie" or "nombres" is another word; cards find verbs by their infinitive.
@@ -172,8 +177,12 @@ function sentenceFormsForLookup(entry) {
       return [...entry.conj, ...(entry.conjAlt || [])].flatMap((form) => [form, form.replace(/^j'/, '')]).concat(imperatives);
     }
     case 'noun':
-    case 'adjective':
       return [...forms, ...forms.map(frenchPlural)];
+    case 'adjective': {
+      // An invariable adjective has no plural of its own (marron, never marrons); its alts may (biologiques)
+      const variableForms = entry.invariable === true ? altForms(entry) : forms;
+      return [...forms, ...variableForms.map(frenchPlural)];
+    }
     default:
       return forms;
   }
@@ -196,7 +205,6 @@ function indexByForm(words, formsOf) {
 function buildKindOfLinks(words) {
   const byId = new Map(words.map((w) => [w.id, w]));
   const baseIdByKindId = new Map();
-  const kindsByBaseId = new Map();
   for (const entry of words) {
     if (entry.kindOf === undefined) continue;
     const base = byId.get(entry.kindOf);
@@ -209,10 +217,8 @@ function buildKindOfLinks(words) {
       continue;
     }
     baseIdByKindId.set(entry.id, base.id);
-    if (!kindsByBaseId.has(base.id)) kindsByBaseId.set(base.id, []);
-    kindsByBaseId.get(base.id).push(entry);
   }
-  return { byId, baseIdByKindId, kindsByBaseId };
+  return { byId, baseIdByKindId };
 }
 
 // Why entry's acceptedSynonyms link to otherId is invalid, or null. An entry never accepts its own confusables, and an id
@@ -249,7 +255,7 @@ function buildSynonymLinks(words, byId) {
 export function buildLookup(words) {
   const byForm = indexByForm(words, formsForLookup);
   const bySentenceForm = indexByForm(words, sentenceFormsForLookup);
-  const { byId, baseIdByKindId, kindsByBaseId } = buildKindOfLinks(words);
+  const { byId, baseIdByKindId } = buildKindOfLinks(words);
   const synonymIdsById = buildSynonymLinks(words, byId);
   const findIn = (index) => (form, excludeId, type) => (index.get(lookupKey(form)) || [])
     .filter((e) => e.id !== excludeId && (!type || e.type === type));
@@ -259,7 +265,6 @@ export function buildLookup(words) {
     findAllInSentenceForms: findIn(bySentenceForm),
     find: (form, excludeId, type) => findAll(form, excludeId, type)[0],
     baseOf: (entry) => byId.get(baseIdByKindId.get(entry.id)) || null,
-    kindsOf: (entry) => kindsByBaseId.get(entry.id) || [],
     synonymIdsOf: (entry) => synonymIdsById.get(entry.id) || new Set(),
     synonymsOf: (entry) => [...(synonymIdsById.get(entry.id) || [])].map((id) => byId.get(id)),
   };
@@ -267,13 +272,6 @@ export function buildLookup(words) {
 
 // The word without its article: "sac" for le sac, the masculine for adjectives.
 const bareName = (entry) => entry.fr || entry.infinitive || entry.masc || entry.fem;
-
-// "le sac à dos (backpack, rucksack) · le sac à main (handbag)" for a base word answered correctly
-function kindsNote(entry, lookup) {
-  const kinds = lookup?.kindsOf(entry) || [];
-  if (!kinds.length) return null;
-  return `Also: ${kinds.map((kind) => `**${shortName(kind)}** (${kind.en})`).join(' · ')}`;
-}
 
 // What the learner's wrong answer means, when it is another vocab entry
 function otherWordNote(entry, other, lookup) {
@@ -604,8 +602,26 @@ function gradeAdjectiveAgainst(forms, candidate) {
 const BRACKETED_GENDER_MARKER = /\s*\(\s*(?:m|f)(?:\s*[\/,]?\s*(?:m|f))?\s*\)/g;
 const withoutGenderMarkers = (text) => text.replace(BRACKETED_GENDER_MARKER, '');
 
+// Invariable adjectives (marron, bleu foncé) and adjectives used invariably in one sentence (foncé in "marron foncé"):
+// one spelling for every gender and number. agreedFormOf: the word written as if it agreed (marrons, bleue foncée),
+// each of its words taking -e, -s, -es or -x, or doubling its last consonant first (marronne, like bonne)
+function agreedFormOf(typed, invariableForm) {
+  const typedWords = typed.split(/[\s-]+/);
+  const words = normalizeText(invariableForm).split(/[\s-]+/);
+  const agreed = (word) => [word, ...['e', 's', 'es', 'x'].map((ending) => word + ending), word + word.slice(-1) + 'e', word + word.slice(-1) + 'es'];
+  return typedWords.length === words.length && typedWords.join(' ') !== words.join(' ')
+    && typedWords.every((t, i) => agreed(words[i]).includes(t));
+}
+const invariableNote = (form) => `**${form}** never changes: no -e, no -s.`;
+
 function gradeAdjective(entry, raw, ctx) {
   const forms = splitAdjectiveForms(withoutGenderMarkers(normalizeText(raw)), entry);
+  if (entry.invariable === true && forms.length) {
+    const base = normalizeText(entry.masc);
+    if (forms.every((f) => f === base || agreedFormOf(f, entry.masc)) && forms.some((f) => f !== base)) {
+      return { result: 'partial', notes: [invariableNote(entry.masc)] };
+    }
+  }
   const candidates = [
     { masc: entry.masc && normalizeText(entry.masc), fem: normalizeText(entry.fem) },
     ...(entry.alt || []).map((a) => { const [m, f] = withoutGenderMarkers(a).split('/').map(normalizeText); return { masc: m, fem: f || m }; }),
@@ -662,8 +678,12 @@ export function verbRuleNote(entry, wrongIndices) {
       return wrong.has(3) ? `-cer verbs take a **ç** before -ons: nous ${boldFirst(nous, /ç/)} (it keeps the soft c sound).` : null;
     case '-yer':
       return `**y → i** except with nous and vous: je ${boldFirst(je, /i/)}, tu ${boldFirst(tu, /i/)}, il ${boldFirst(il, /i/)}, ils ${boldFirst(ils, /i/)} — but nous ${nous}, vous ${vous}.`;
-    case 'double-l':
-      return `Double **l** except with nous and vous: ${withPronoun(boldFirst(je, /ll/), 0)}, tu ${boldFirst(tu, /ll/)}, il ${boldFirst(il, /ll/)}, ils ${boldFirst(ils, /ll/)} — but nous ${nous}, vous ${vous}.`;
+    case 'double-l': // appeler: j'appelle, nous appelons
+    case 'double-t': { // jeter: je jette, nous jetons
+      const letter = entry.rule.slice(-1);
+      const doubled = new RegExp(letter + letter);
+      return `Double **${letter}** except with nous and vous: ${withPronoun(boldFirst(je, doubled), 0)}, tu ${boldFirst(tu, doubled)}, il ${boldFirst(il, doubled)}, ils ${boldFirst(ils, doubled)} — but nous ${nous}, vous ${vous}.`;
+    }
     case 'é→è':
       return `**é → è** except with nous and vous: je ${boldFirst(je, /è/)}, tu ${boldFirst(tu, /è/)}, il ${boldFirst(il, /è/)}, ils ${boldFirst(ils, /è/)} — but nous ${nous}, vous ${vous}.`;
     case 'e→è':
@@ -748,9 +768,55 @@ function gradeVerb(entry, raw, ctx) {
 
 // ---------- expressions & numbers ----------
 
+// Yes / no questions in three word orders: a question wording that starts with tu / vous + verb ("Tu as un animal ?")
+// or with est-ce que tu / vous is also right as "Est-ce que tu as un animal ?" and "As-tu un animal ?". Tu forms end
+// in -s / -x and vous forms in -ez / -es, so the inversion never needs -t-, and est-ce que never elides before tu / vous.
+// Not covered (their other orders stay hand-written alts): a question word anywhere ("Tu habites où ?" is not
+// "Est-ce que tu habites où ?"; ou = or is fine), an English prompt that asks what / where / how… ("Vous désirez ?" =
+// What would you like?), and a pronoun or ne after the subject ("Tu t'appelles comment ?").
+const QUESTION_WORD = /(?:^|[^\p{L}])(?:où|quand|comment|combien|pourquoi|qui|que|qu|quoi|quel|quelle|quels|quelles|lequel|laquelle|lesquels|lesquelles)(?![\p{L}])/iu;
+const ENGLISH_QUESTION_WORD = /^(?:what|where|when|how|who|whom|whose|why|which)(?![\p{L}])/i;
+const NOT_A_VERB_AFTER_SUBJECT = /^(?:ne|le|la|les|me|te|se|nous|vous|lui|leur|y|en)$/i;
+const YES_NO_QUESTION = /^(tu|vous) (\p{L}+)(.*)$/iu;
+
+// The question in its plain order ("Tu as un animal ?"), or null if the rule doesn't cover this wording
+function yesNoQuestionBase(entry, wording) {
+  if (entry.type !== 'expression' || ENGLISH_QUESTION_WORD.test(entry.en.trim()) || !/\?\s*$/.test(wording)) return null;
+  const base = wording.trim().replace(/^est-ce que (tu|vous) /i, (_, subject) => `${capitalize(subject.toLowerCase())} `);
+  const match = base.match(YES_NO_QUESTION);
+  if (!match || NOT_A_VERB_AFTER_SUBJECT.test(match[2]) || /^\p{L}+'/u.test(match[2] + match[3]) || QUESTION_WORD.test(base)) return null;
+  return base;
+}
+
+// The other word orders of a wording the rule covers ([] if it doesn't): "Tu as un animal ?" → "Est-ce que tu as
+// un animal ?", "As-tu un animal ?"
+export function yesNoQuestionOrders(entry, wording) {
+  const base = yesNoQuestionBase(entry, wording);
+  if (!base) return [];
+  const [, subject, verb, rest] = base.match(YES_NO_QUESTION);
+  const pronoun = subject.toLowerCase();
+  return [base, `Est-ce que ${pronoun} ${verb}${rest}`, `${capitalize(verb)}-${pronoun}${rest}`]
+    .filter((order) => normalizeText(order) !== normalizeText(wording));
+}
+
+// Every wording of an expression: its fr and alts as written, then the other orders of its yes / no questions.
+// { text, wording, fromAlt }: wording = the question in its plain order for all three orders (else the text itself),
+// so a fill-in can tell another order of the blanked wording from another wording (the vous form).
+export function expressionWordings(entry) {
+  const wordings = [];
+  const add = (text, wording, fromAlt) => {
+    if (!wordings.some((w) => normalizeText(w.text) === normalizeText(text))) wordings.push({ text, wording, fromAlt });
+  };
+  [entry.fr, ...(entry.alt || [])].forEach((text, index) => add(text, yesNoQuestionBase(entry, text) ?? text, index > 0));
+  [entry.fr, ...(entry.alt || [])].forEach((text) => {
+    for (const order of yesNoQuestionOrders(entry, text)) add(order, yesNoQuestionBase(entry, text), true);
+  });
+  return wordings;
+}
+
 function gradePlain(entry, raw, ctx) {
   const text = withoutPunctuation(normalizeText(raw));
-  const candidates = [entry.fr, ...(entry.alt || [])];
+  const candidates = entry.type === 'expression' ? expressionWordings(entry).map((w) => w.text) : [entry.fr, ...(entry.alt || [])];
   const comparisons = candidates.map((c) => compareText(text, withoutPunctuation(normalizeText(c)), c));
   const cmp = bestComparison(comparisons);
   if (cmp.kind === 'accent') {
@@ -827,12 +893,14 @@ function nounFillInForms(entry) {
 }
 
 function adjectiveFillInForms(entry) {
-  const main = { masc: entry.masc, fem: entry.fem, fromAlt: false };
+  const main = { masc: entry.masc, fem: entry.fem, fromAlt: false, invariable: entry.invariable === true };
   const alternatives = (entry.alt || []).map((altText) => {
     const [masc, fem] = withoutGenderMarkers(altText).split('/').map((s) => s.trim());
-    return { masc, fem: fem || masc, fromAlt: true };
+    return { masc, fem: fem || masc, fromAlt: true, invariable: false };
   });
-  return [main, ...alternatives].flatMap(({ masc, fem, fromAlt }) => {
+  return [main, ...alternatives].flatMap(({ masc, fem, fromAlt, invariable }) => {
+    // One spelling that fits any gender and number: marron, bleu foncé (no marrons, no bleu foncés)
+    if (invariable) return [{ form: masc, slot: { gender: 'mf', plural: null }, hint: masc, fromAlt }];
     const byGender = !masc ? [[fem, 'f']] : masc === fem ? [[masc, 'mf']] : [[masc, 'm'], [fem, 'f']];
     return byGender.flatMap(([word, gender]) => withPlurals(word, { gender }).map((f) => ({ ...f, hint: masc || fem, fromAlt })));
   });
@@ -850,10 +918,13 @@ export function fillInForms(entry) {
     case 'noun':
     case 'country':
       return nounFillInForms(entry);
-    case 'expression':
-      return [entry.fr, ...(entry.alt || [])].map((text, index) => ({
-        form: text.replace(/…/g, '').replace(/[\s.!?]+$/, ''), slot: {}, hint: null, fromAlt: index > 0,
+    case 'expression': {
+      // slot.wording: the wording a form belongs to, the same for the three orders of a yes / no question
+      const asForm = (text) => text.replace(/…/g, '').replace(/[\s.!?]+$/, '');
+      return expressionWordings(entry).map(({ text, wording, fromAlt }) => ({
+        form: asForm(text), slot: { wording: normalizeText(asForm(wording)) }, hint: null, fromAlt,
       }));
+    }
     default:
       return [];
   }
@@ -1013,15 +1084,18 @@ function slotMismatch(formSlot, blank, sentenceContext) {
 }
 
 // The entry's own forms and those of its acceptedSynonyms, each with mismatch = why it doesn't fit (null if it does).
-// Expressions: only the wording in the sentence is this entry's answer, unless the example has anyWording (then all
-// its wordings are); a synonym expression replaces it whole.
+// Expressions: only the wording in the sentence is this entry's answer (in any of its yes / no question orders),
+// unless the example has anyWording (then all its wordings are); a synonym expression replaces it whole.
 function fillInCandidates(entry, fillIn, sentenceContext, ctx) {
   const blanked = normalizeText(fillIn.answer);
   const anyWording = fillIn.example?.anyWording === true;
   const describe = (owner, isSynonym) => (f) => {
     const text = normalizeText(f.form);
+    const sameWording = text === blanked || (!isSynonym && f.slot.wording != null && f.slot.wording === fillIn.slot.wording);
+    // An example flagged invariable (foncé in "marron foncé") takes only the form in the sentence
     const mismatch = entry.type === 'expression'
-      ? (isSynonym || anyWording || text === blanked ? null : 'form')
+      ? (isSynonym || anyWording || sameWording ? null : 'form')
+      : sentenceContext.invariable && !isSynonym ? (text === blanked ? null : 'invariable')
       : slotMismatch(f.slot, fillIn.slot, sentenceContext);
     return { ...f, text, owner, isSynonym, mismatch };
   };
@@ -1062,6 +1136,8 @@ function imperativeMismatchNote(entry, fillIn, candidate) {
   return `That's ${personName(person)} of ${entry.infinitive}. Here you need the imperative: ${answer}.`;
 }
 
+const invariableInSentenceNote = (answer) => `Right word, but in this sentence it never changes (no -e, no -s): ${answer}.`;
+
 // The note for a right word that doesn't fit this sentence
 function fillInMismatchNote(entry, fillIn, candidate, before) {
   const answer = `**${fillIn.answer}**`;
@@ -1086,6 +1162,8 @@ function fillInMismatchNote(entry, fillIn, candidate, before) {
       return `**${candidate.form}** is another form of this expression, but the sentence uses ${answer}.`;
     case 'elision':
       return `**${candidate.form}** is right, but it doesn't fit after **${before}**: here it's ${answer}.`;
+    case 'invariable':
+      return invariableInSentenceNote(answer);
     default:
       if (entry.type === 'adjective') {
         const femNote = entry.masc && entry.masc !== entry.fem ? ` Feminine: ${feminineRule(entry.masc, entry.fem)}` : '';
@@ -1101,6 +1179,7 @@ function gradeFillIn(entry, fillIn, raw, ctx) {
   const before = wordBeforeBlank(fillIn.sentence);
   const sentenceContext = {
     eitherGender: fillIn.example?.eitherGender === true && GENDER_FLEXIBLE_TYPES.has(entry.type),
+    invariable: fillIn.example?.invariable === true && entry.type === 'adjective',
     needsElision: isNoun ? elisionAfter(before) : null,
   };
   const candidates = fillInCandidates(entry, fillIn, sentenceContext, ctx);
@@ -1138,6 +1217,13 @@ function gradeFillIn(entry, fillIn, raw, ctx) {
     const showRule = !unfitting.isSynonym && !fillIn.slot.imperative;
     return { result: 'partial', notes: [fillInMismatchNote(entry, fillIn, unfitting, before), showRule ? rule : null].filter(Boolean) };
   }
+  // An invariable blank written as if it agreed (marrons, foncées) that isn't one of the entry's own forms
+  const invariableBlank = sentenceContext.invariable
+    || (entry.invariable === true && normalizeText(fillIn.answer) === normalizeText(entry.masc));
+  if (invariableBlank && agreedFormOf(typed, fillIn.answer)) {
+    const answer = `**${fillIn.answer}**`;
+    return { result: 'partial', notes: [sentenceContext.invariable ? invariableInSentenceNote(answer) : invariableNote(fillIn.answer)] };
+  }
   if (fillIn.slot.imperative) {
     const withoutSubject = typed.replace(/^(?:je |j'|tu |il |elle |on |nous |vous |ils |elles )/, '');
     if (withoutSubject !== typed && candidates.some((c) => !c.isSynonym && compareText(withoutSubject, c.text).kind === 'exact')) {
@@ -1170,16 +1256,15 @@ function gradeEntry(entry, raw, ctx) {
   }
 }
 
-// item: { entry, fillIn? }. Returns { result, correctAnswer, notes, showExample }
+// item: { entry, fillIn? }. Returns { result, correctAnswer, notes, tip, showExample }
 export function gradeItem(item, raw, ctx = {}) {
   const { entry, fillIn } = item;
   const correctAnswer = fillIn ? fillIn.answer : formatAnswer(entry);
+  // The tip is useful whatever the result, so it is kept apart from the notes and always shown
+  const tip = entry.tip || null;
   if (isDontKnow(raw)) {
-    return { result: 'wrong', correctAnswer, notes: [entry.tip].filter(Boolean), showExample: true };
+    return { result: 'wrong', correctAnswer, notes: [], tip, showExample: true };
   }
   const grade = fillIn ? gradeFillIn(entry, fillIn, raw, ctx) : gradeEntry(entry, raw, ctx);
-  const notes = [...grade.notes];
-  if (grade.result !== 'correct' && entry.tip) notes.push(`💡 ${entry.tip}`);
-  if (grade.result === 'correct') notes.push(kindsNote(entry, ctx.lookup));
-  return { result: grade.result, correctAnswer, notes: unique(notes.filter(Boolean)), showExample: grade.result !== 'correct' };
+  return { result: grade.result, correctAnswer, notes: unique(grade.notes.filter(Boolean)), tip, showExample: grade.result !== 'correct' };
 }

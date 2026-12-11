@@ -1,7 +1,7 @@
 // Checks the grading rules against real mistakes. Run: node scripts/test-grading.js
 import fs from 'node:fs';
 import { gradeItem, buildLookup } from '../js/grading.js';
-import { buildFillIn, buildItems } from '../js/selection.js';
+import { buildFillIn, buildItems, hintSentences } from '../js/selection.js';
 
 const { words } = JSON.parse(fs.readFileSync(new URL('../vocab.json', import.meta.url), 'utf8'));
 const byId = new Map(words.map((w) => [w.id, w]));
@@ -105,7 +105,16 @@ check('n-gateau', 'les gâteaus', 'partial', 'The plural is **gâteaux**, not g�
 check('n-maison', 'les maisonx', 'partial', 'The plural is **maisons**, not maisonx.');
 // A "les …" alt is the plural, not an accepted answer on the singular card; countries keep theirs
 check('n-cadeau', 'les cadeaux', 'partial', 'Give the singular: **le cadeau**.');
-check('c-hollande', 'les Pays-Bas', 'correct');
+{
+  // No real country has a "les …" alt any more: a test-only one (la Hollande with les Pays-Bas as its alt)
+  const country = { id: 'c-test-hollande', type: 'country', en: 'Holland', fr: 'Hollande', gender: 'f', article: 'la', inTo: 'en Hollande', themes: ['Countries'], alt: ['les Pays-Bas (m)'] };
+  const graded = gradeItem({ entry: country }, 'les Pays-Bas', ctx);
+  const ok = graded.result === 'correct';
+  if (!ok) failures++;
+  console.log(`${ok ? '✓' : '✗'} ${country.id} "les Pays-Bas" → ${graded.result}${ok ? '' : ' (expected correct)'}\n    ${graded.notes.join(' | ')}`);
+}
+check('c-hollande', 'les Pays-Bas (m)', 'correct');
+check('c-hollande', 'la Hollande', 'correct');
 check('n-voisin', 'les voisines', 'partial', 'Give the singular: **la voisine**.');
 // The plural is also a confusable entry: its meaning is added
 check('n-travail', 'les travaux', 'partial', '**les travaux (m)** = roadworks');
@@ -133,6 +142,12 @@ check('adj-ennuyeux', 'bruyant / bruyante', 'wrong', '**bruyant** = noisy');
 check('adj-sale', 'sale', 'correct');
 check('adj-sale', 'sale / sale', 'correct');
 check('nat-italien', 'italien / italiene', 'partial', '-ien → -ienne');
+// Invariable adjectives: one spelling for every gender and number; an agreed spelling gets the reason
+check('adj-marron', 'marron', 'correct');
+check('adj-marron', 'marron / marron', 'correct');
+check('adj-marron', 'marrons', 'partial', '**marron** never changes');
+check('adj-marron', 'marron / marronne', 'partial', '**marron** never changes');
+check('adj-bleu-fonce', 'bleue foncée', 'partial', '**bleu foncé** never changes');
 // Verbs
 check('v-manger', 'manger, mange, manges, mange, mangons, mangez, mangent', 'partial', 'Only **nous**');
 check('v-manger', 'manger, mange, manges, mange, mangons, mangez, mangent', 'partial', 'keep the **e** before -ons');
@@ -140,6 +155,8 @@ check('v-manger', 'manger\nje mange\ntu manges\nil/elle/on mange\nnous mangeons\
 check('v-manger', 'manger - mange; manges; mange; mangeons; mangez; mangent', 'correct');
 check('v-commencer', 'commencer, commence, commences, commence, commencons, commencez, commencent', 'partial', '**ç**');
 check('v-epeler', "épeler, j'épele, épeles, épele, épelons, épelez, épelent", 'partial', 'Double **l**');
+check('v-jeter', 'jeter, jete, jetes, jete, jetons, jetez, jetent', 'partial', 'Double **t** except with nous and vous');
+check('v-jeter', 'jeter, jette, jettes, jette, jetons, jetez, jettent', 'correct');
 check('v-preferer', 'préférer, préfére, préféres, préfére, préférons, préférez, préférent', 'partial', 'é → è');
 check('v-choisir', 'choiser, choise, choises, choise, choisons, choisez, choisent', 'wrong', "isn't a French verb");
 check('v-coudre', 'couturer, couture, coutures, couture, couturons, couturez, couturent', 'wrong', 'irregular');
@@ -327,11 +344,86 @@ function checkFillIn(idOrEntry, exampleFragment, answer, expectedResult, expecte
   console.log(`${ok ? '✓' : '✗'} ${entry.id} [${fillIn.sentence}] "${answer}" → ${graded.result}${ok ? '' : ` (expected ${expectedResult}${expectedNoteFragment ? ` + "${expectedNoteFragment}"` : ''})`}\n    ${notes}`);
 }
 
-// kindOf: base word answered correctly lists its kinds
-check('n-sac', 'le sac', 'correct', 'Also: **le sac à dos** (backpack, rucksack) · **le sac de sport** (sports bag) · **le sac à main** (handbag) · **le sac à ordinateur** (laptop bag)');
+// Invariable in fill-ins: an invariable entry has no plural (bios); an example flagged invariable (marron foncé) takes
+// only the form in the sentence, and the other forms get the reason instead of "must agree"
+checkFillIn('adj-bio', 'paniers', 'bio', 'correct');
+checkFillIn('adj-bio', 'paniers', 'bios', 'partial', '**bio** never changes');
+checkFillIn('adj-bleu-clair', 'chemise', 'bleue claire', 'partial', '**bleu clair** never changes');
+checkFillIn('adj-fonce', 'marron', 'foncé', 'correct');
+checkFillIn('adj-fonce', 'marron', 'foncés', 'partial', 'in this sentence it never changes');
+checkFillIn('adj-clair', 'marron', 'claire', 'partial', 'in this sentence it never changes');
+checkFillIn('adj-fin', 'tranche', 'fins', 'partial', 'must agree with the noun');
+
+// Yes / no questions: tu / vous + verb or est-ce que is also right in the other two word orders, on the card and in a
+// fill-in of the same wording; question words, "what…?" prompts and a pronoun after the subject are not covered
+check('x-tu-as-un-animal', 'As-tu un animal de compagnie ?', 'correct');
+check('x-tu-as-un-animal', 'Avez-vous un animal ?', 'correct');
+check('x-tu-as-un-animal', 'est-ce que tu as un animal de compagnie', 'correct');
+check('x-tu-as-un-animal', 'As tu un animal ?', 'partial', 'Almost — the spelling is **As-tu un animal ?**');
+check('x-tu-as-un-animal', 'Avez-vous des enfants ?', 'wrong', '**Tu as des enfants ?** = Do you have children?');
+check('x-tu-vas-bien', 'Vas-tu bien ?', 'correct');
+check('x-tu-vas-bien', 'Allez-vous bien ?', 'correct');
+check('x-est-ce-que-tu-marches-beaucoup', 'Tu marches beaucoup ?', 'correct');
+check('x-est-ce-que-tu-marches-beaucoup', 'Marchez-vous beaucoup ?', 'correct');
+check('x-tu-as-un-frere-ou-une-soeur', 'As-tu un frère ou une sœur ?', 'correct'); // ou = or isn't a question word
+check('x-tu-habites-ou', 'Est-ce que tu habites où ?', 'wrong');
+check('x-tu-habites-ou', 'Où habites-tu ?', 'correct'); // a hand-written alt
+check('x-vous-desirez', 'Désirez-vous ?', 'wrong'); // What would you like?
+check('x-comment-tu-t-appelles', "Est-ce que tu t'appelles comment ?", 'wrong');
+checkFillIn('x-vous-avez-des', 'tartes', 'Avez-vous des', 'correct');
+checkFillIn('x-vous-avez-des', 'tartes', 'Est-ce que vous avez des', 'correct');
+checkFillIn('x-vous-avez-des', 'tartes', 'As-tu des', 'partial', 'another form of this expression');
+checkFillIn('x-est-ce-que-tu-marches-beaucoup', 'kilomètres', 'Marches-tu beaucoup', 'correct');
+checkFillIn('x-est-ce-que-tu-marches-beaucoup', 'kilomètres', 'Vous marchez beaucoup', 'partial', 'another form of this expression');
+{
+  // An example written in another order is blanked whole, and the plain order is right in it
+  const dog = { id: 'x-test-dog', type: 'expression', en: 'Do you have a dog?', fr: 'Tu as un chien ?', themes: ['Questions'],
+    examples: [{ fr: 'As-tu un chien ? – Oui, un petit.', en: 'Do you have a dog? – Yes, a small one.' }] };
+  checkFillIn(dog, 'chien', 'Tu as un chien', 'correct');
+  const dogHints = hintSentences(dog);
+  checkHints('x-test-dog: an example in another word order is blanked too', dogHints[0] === '______ ? – Oui, un petit.', dogHints);
+}
+
+// "Examples" study aid: every form of the word is blanked; a sentence where it can't be found (conjugated expression)
+// is left out; the fill-in's own sentence isn't repeated; a reflexive infinitive is blanked without its pronoun
+function checkHints(name, ok, sentences) {
+  if (!ok) failures++;
+  console.log(`${ok ? '✓' : '✗'} hints: ${name}\n    ${JSON.stringify(sentences)}`);
+}
+{
+  const penser = byId.get('v-penser');
+  const penserHints = hintSentences(penser);
+  checkHints('v-penser: all 3 examples, no form of penser left', penserHints.length === 3 && !penserHints.some((h) => /\bpense/i.test(h)), penserHints);
+  const hongrois = hintSentences(byId.get('nat-hongrois'));
+  checkHints('nat-hongrois: both genders blanked', hongrois[0] === 'Il est ______, elle est ______.', hongrois);
+  const fete = hintSentences(byId.get('x-faire-la-fete'));
+  checkHints('x-faire-la-fete: conjugated, so no sentence', fete.length === 0, fete);
+  const reposer = hintSentences(byId.get('v-se-reposer'));
+  checkHints('v-se-reposer: "me ______"', reposer.some((h) => h.includes('me ______')), reposer);
+  const withoutOwn = hintSentences(penser, penser.examples[0]);
+  checkHints('fill-in sentence not repeated', withoutOwn.length === 2 && !withoutOwn.some((h) => h.startsWith('Il ')), withoutOwn);
+  const items = buildItems([penser, byId.get('x-faire-la-fete')]);
+  checkHints('buildItems gives every item its hints', items.every((item) => Array.isArray(item.hints)) && items[1].hints.length === 0, items.map((i) => i.hints.length));
+}
+
+// Results page: the tip comes whatever the result (apart from the notes); each accepted answer is on its own line
+{
+  const raisin = gradeItem({ entry: byId.get('n-raisin') }, 'le raisin', ctx);
+  const tipOk = raisin.result === 'correct' && raisin.notes.length === 0 && raisin.tip === byId.get('n-raisin').tip;
+  if (!tipOk) failures++;
+  console.log(`${tipOk ? '✓' : '✗'} n-raisin correct answer still has its tip, no notes\n    ${JSON.stringify(raisin)}`);
+  const animal = gradeItem({ entry: byId.get('x-tu-as-un-animal') }, '?', ctx).correctAnswer;
+  const linesOk = animal === 'Tu as un animal de compagnie ?\nTu as un animal ?\nVous avez un animal de compagnie ?\nVous avez un animal ?';
+  if (!linesOk) failures++;
+  console.log(`${linesOk ? '✓' : '✗'} x-tu-as-un-animal correct answer: one line per accepted answer\n    ${JSON.stringify(animal)}`);
+}
+
+// kindOf: a correct answer to a base word doesn't list its kinds
+check('n-sac', 'le sac', 'correct');
+expectNoNoteContaining('n-sac', 'le sac', 'le sac à dos');
+check('adj-bleu', 'bleu / bleue', 'correct');
+expectNoNoteContaining('adj-bleu', 'bleu / bleue', 'bleu foncé');
 check('n-sac', 'la sac', 'wrong');
-expectNoNoteContaining('n-sac', 'la sac', 'Also:');
-check('adj-bleu', 'bleu / bleue', 'correct', '**bleu foncé** (dark blue)');
 // kindOf: wrong answer that is another entry
 check('n-bouteille-en-plastique', 'la bouteille', 'wrong', 'Almost: **la bouteille** (bottle) is the general word; this one is more specific.');
 check('adj-bleu-fonce', 'bleu / bleue', 'wrong', 'Almost: **bleu** (blue) is the general word');
@@ -371,9 +463,9 @@ function expectNoNoteContaining(id, answer, fragment) {
   const results = [
     ['3 warnings logged', warnings.length === 3 && ['n-unknown-base', 'n-self', 'n-chained'].every((id) => warnings.some((w) => w.includes(id)))],
     ['unknown base ignored', testLookup.baseOf(byTestId.get('n-unknown-base')) === null],
-    ['self link ignored', testLookup.baseOf(byTestId.get('n-self')) === null && testLookup.kindsOf(byTestId.get('n-self')).length === 0],
-    ['chained link ignored', testLookup.baseOf(byTestId.get('n-chained')) === null && testLookup.kindsOf(byTestId.get('n-unknown-base')).length === 0],
-    ['valid link kept', testLookup.kindsOf(byTestId.get('n-base')).map((k) => k.id).join() === 'n-good-kind'],
+    ['self link ignored', testLookup.baseOf(byTestId.get('n-self')) === null],
+    ['chained link ignored', testLookup.baseOf(byTestId.get('n-chained')) === null],
+    ['valid link kept', testLookup.baseOf(byTestId.get('n-good-kind'))?.id === 'n-base'],
     ['grading still works', gradeItem({ entry: byTestId.get('n-unknown-base') }, 'le x', { lookup: testLookup }).notes.length === 0],
   ];
   for (const [name, ok] of results) {

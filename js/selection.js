@@ -113,9 +113,28 @@ export function buildFillIn(entry, random = Math.random) {
 
 const pickRandom = (items, random) => (items.length ? items[Math.floor(random() * items.length)] : null);
 
+// The "Examples" study aid on the practice page: the entry's French example sentences with every form of the word
+// blanked (conjugated, plural, both genders, alts), so they help without giving the answer away. A sentence in which
+// no form is found (a conjugated expression: "Nous faisons… la fête") would show the answer, so it is left out, and
+// so are leftovers under 4 letters ("Un ______."). exceptExample: the fill-in's own sentence, already on screen.
+// A reflexive verb's infinitive is also blanked without its pronoun ("je dois me ______" for se reposer).
+export function hintSentences(entry, exceptExample = null) {
+  const reflexiveInfinitive = entry.type === 'verb' ? entry.infinitive.replace(/^(?:se |s')/, '') : null;
+  const forms = [...new Set([...fillInForms(entry).map((f) => f.form), reflexiveInfinitive].filter(Boolean))]
+    .sort((a, b) => b.length - a.length);
+  if (!forms.length) return [];
+  const anyForm = new RegExp(`(?<![\\p{L}])(?:${forms.map(escapeRegExp).join('|')})(?![\\p{L}])`, 'giu');
+  const sentences = (entry.examples || []).filter((example) => example !== exceptExample).map((example) => {
+    const blanked = example.fr.replace(anyForm, BLANK);
+    const lettersLeft = blanked.split(BLANK).join('').replace(/[^\p{L}]/gu, '').length;
+    return blanked !== example.fr && lettersLeft >= 4 ? blanked : null;
+  });
+  return [...new Set(sentences.filter(Boolean))];
+}
+
 // Mostly vocab: 1–2 of the set become sentence fill-ins when possible.
 // Each item carries the one example it uses (the fill-in's, otherwise a random one), so the
-// question and the results show the same sentence.
+// question and the results show the same sentence. hints: the sentences for the "Examples" study aid.
 export function buildItems(chosenWords, random = Math.random) {
   const fillInCount = random() < 0.5 ? 1 : 2;
   const fillInsById = new Map();
@@ -127,8 +146,8 @@ export function buildItems(chosenWords, random = Math.random) {
   return chosenWords.map((entry) => {
     if (fillInIds.has(entry.id)) {
       const fillIn = fillInsById.get(entry.id);
-      return { entry, fillIn, example: fillIn.example };
+      return { entry, fillIn, example: fillIn.example, hints: hintSentences(entry, fillIn.example) };
     }
-    return { entry, example: pickRandom(entry.examples || [], random) };
+    return { entry, example: pickRandom(entry.examples || [], random), hints: hintSentences(entry) };
   });
 }
