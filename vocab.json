@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "themes": [
     "People & identity",
     "Jobs & work",
@@ -7843,7 +7843,7 @@
     {
       "id": "adj-moche",
       "type": "adjective",
-      "en": "ugly (= pas beau / pas belle)",
+      "en": "ugly (informal)",
       "masc": "moche",
       "fem": "moche",
       "themes": [
@@ -9285,6 +9285,9 @@
       "themes": [
         "Colours"
       ],
+      "confusables": [
+        "adj-jeune"
+      ],
       "examples": [
         {
           "fr": "La lampe est jaune.",
@@ -9515,7 +9518,7 @@
     {
       "id": "x-coucou",
       "type": "expression",
-      "en": "Hi there (very informal, ≈ salut)",
+      "en": "Hi there (very informal)",
       "fr": "Coucou",
       "themes": [
         "Greetings & phrases"
@@ -9646,7 +9649,9 @@
       "alt": [
         "Comment tu vas ?",
         "Comment allez-vous ?",
-        "Comment vous allez ?"
+        "Comment vous allez ?",
+        "Tu vas comment ?",
+        "Vous allez comment ?"
       ],
       "examples": [
         {
@@ -9657,7 +9662,7 @@
     {
       "id": "x-je-vais-bien",
       "type": "expression",
-      "en": "I'm well. (= ça va)",
+      "en": "I'm well.",
       "fr": "Je vais bien.",
       "themes": [
         "Greetings & phrases"
@@ -10046,7 +10051,8 @@
         "Comment vous vous appelez ?",
         "Comment vous appelez-vous ?",
         "Tu t'appelles comment ?",
-        "Comment t'appelles-tu ?"
+        "Comment t'appelles-tu ?",
+        "Vous vous appelez comment ?"
       ]
     },
     {
@@ -10083,6 +10089,9 @@
       "themes": [
         "Questions",
         "Language & grammar"
+      ],
+      "alt": [
+        "Ça s'écrit comment ?"
       ]
     },
     {
@@ -10163,7 +10172,9 @@
       "alt": [
         "Tu as quel âge ?",
         "Quel âge avez-vous ?",
-        "Vous avez quel âge ?"
+        "Vous avez quel âge ?",
+        "Quel âge tu as ?",
+        "Quel âge vous avez ?"
       ]
     },
     {
@@ -10216,7 +10227,9 @@
         "Town & places"
       ],
       "alt": [
-        "Comment est votre quartier ?"
+        "Comment est votre quartier ?",
+        "Ton quartier est comment ?",
+        "Votre quartier est comment ?"
       ]
     },
     {
@@ -10229,7 +10242,11 @@
         "Hobbies & free time"
       ],
       "alt": [
-        "Qu'est-ce que vous aimez ?"
+        "Qu'est-ce que vous aimez ?",
+        "Tu aimes quoi ?",
+        "Qu'aimes-tu ?",
+        "Vous aimez quoi ?",
+        "Qu'aimez-vous ?"
       ]
     },
     {
@@ -10281,7 +10298,9 @@
         "Family & relationships"
       ],
       "alt": [
-        "Comment s'appellent vos parents ?"
+        "Comment s'appellent vos parents ?",
+        "Tes parents s'appellent comment ?",
+        "Vos parents s'appellent comment ?"
       ],
       "tip": "`Quels sont les noms de tes parents ?` is correct but unnatural, and `nom` often means surname. For first names: `Quels sont les prénoms de tes parents ?`"
     },
@@ -10308,7 +10327,9 @@
         "Family & relationships"
       ],
       "alt": [
-        "Quel âge ont vos parents ?"
+        "Quel âge ont vos parents ?",
+        "Tes parents ont quel âge ?",
+        "Vos parents ont quel âge ?"
       ]
     },
     {
@@ -10345,6 +10366,10 @@
       "themes": [
         "Questions",
         "Time & dates"
+      ],
+      "alt": [
+        "Combien de jours y a-t-il dans une semaine ?",
+        "Il y a combien de jours dans une semaine ?"
       ]
     },
     {
@@ -10368,6 +10393,9 @@
       "themes": [
         "Questions",
         "Language & grammar"
+      ],
+      "alt": [
+        "Comment prononce-t-on… ?"
       ],
       "tip": "`on` = people in general. `Comment tu prononces… ?` asks one person how they say it."
     },
@@ -10414,7 +10442,11 @@
         "Jobs & work"
       ],
       "alt": [
-        "Qu'est-ce que vous faites dans la vie ?"
+        "Qu'est-ce que vous faites dans la vie ?",
+        "Que fais-tu dans la vie ?",
+        "Tu fais quoi dans la vie ?",
+        "Que faites-vous dans la vie ?",
+        "Vous faites quoi dans la vie ?"
       ],
       "confusables": [
         "x-quel-est-ton-metier"
@@ -10512,7 +10544,15 @@
       "alt": [
         "Quels magasins il y a dans ton quartier ?",
         "Quels commerces il y a dans votre quartier ?",
-        "Quels magasins il y a dans votre quartier ?"
+        "Quels magasins il y a dans votre quartier ?",
+        "Quels commerces y a-t-il dans ton quartier ?",
+        "Quels magasins y a-t-il dans ton quartier ?",
+        "Il y a quels commerces dans ton quartier ?",
+        "Il y a quels magasins dans ton quartier ?",
+        "Quels commerces y a-t-il dans votre quartier ?",
+        "Quels magasins y a-t-il dans votre quartier ?",
+        "Il y a quels commerces dans votre quartier ?",
+        "Il y a quels magasins dans votre quartier ?"
       ]
     },
     {
@@ -10563,7 +10603,13 @@
         "Où vous êtes née ?",
         "Où êtes-vous né(e) ?",
         "Où êtes-vous né ?",
-        "Où êtes-vous née ?"
+        "Où êtes-vous née ?",
+        "Tu es né(e) où ?",
+        "Tu es né où ?",
+        "Tu es née où ?",
+        "Vous êtes né(e) où ?",
+        "Vous êtes né où ?",
+        "Vous êtes née où ?"
       ]
     },
     {
@@ -10577,7 +10623,11 @@
         "People & identity"
       ],
       "alt": [
-        "Quelles langues vous parlez ?"
+        "Quelles langues vous parlez ?",
+        "Quelles langues parles-tu ?",
+        "Tu parles quelles langues ?",
+        "Quelles langues parlez-vous ?",
+        "Vous parlez quelles langues ?"
       ]
     },
     {
@@ -10591,7 +10641,11 @@
         "School & studies"
       ],
       "alt": [
-        "Où vous étudiez ?"
+        "Où vous étudiez ?",
+        "Tu étudies où ?",
+        "Où étudies-tu ?",
+        "Vous étudiez où ?",
+        "Où étudiez-vous ?"
       ]
     },
     {
@@ -10675,7 +10729,15 @@
       "alt": [
         "Quelles activités tu aimes faire le week-end ?",
         "Quelles activités vous aimez faire pendant le week-end ?",
-        "Quelles activités vous aimez faire le week-end ?"
+        "Quelles activités vous aimez faire le week-end ?",
+        "Quelles activités aimes-tu faire pendant le week-end ?",
+        "Quelles activités aimes-tu faire le week-end ?",
+        "Tu aimes faire quelles activités pendant le week-end ?",
+        "Tu aimes faire quelles activités le week-end ?",
+        "Quelles activités aimez-vous faire pendant le week-end ?",
+        "Quelles activités aimez-vous faire le week-end ?",
+        "Vous aimez faire quelles activités pendant le week-end ?",
+        "Vous aimez faire quelles activités le week-end ?"
       ]
     },
     {
@@ -10694,7 +10756,15 @@
       "alt": [
         "Qu'est-ce que tu aimes faire pendant le week-end ?",
         "Qu'est-ce que vous aimez faire le week-end ?",
-        "Qu'est-ce que vous aimez faire pendant le week-end ?"
+        "Qu'est-ce que vous aimez faire pendant le week-end ?",
+        "Qu'aimes-tu faire le week-end ?",
+        "Qu'aimes-tu faire pendant le week-end ?",
+        "Tu aimes faire quoi le week-end ?",
+        "Tu aimes faire quoi pendant le week-end ?",
+        "Qu'aimez-vous faire le week-end ?",
+        "Qu'aimez-vous faire pendant le week-end ?",
+        "Vous aimez faire quoi le week-end ?",
+        "Vous aimez faire quoi pendant le week-end ?"
       ]
     },
     {
@@ -10793,7 +10863,11 @@
         "Family & relationships"
       ],
       "alt": [
-        "Quelles activités vos enfants aiment ?"
+        "Quelles activités vos enfants aiment ?",
+        "Quelles activités aiment tes enfants ?",
+        "Tes enfants aiment quelles activités ?",
+        "Quelles activités aiment vos enfants ?",
+        "Vos enfants aiment quelles activités ?"
       ]
     },
     {
@@ -10807,7 +10881,9 @@
         "Family & relationships"
       ],
       "alt": [
-        "Quel âge a votre frère ?"
+        "Quel âge a votre frère ?",
+        "Ton frère a quel âge ?",
+        "Votre frère a quel âge ?"
       ]
     },
     {
@@ -10985,7 +11061,8 @@
         "Position words"
       ],
       "confusables": [
-        "adj-sur"
+        "adj-sur",
+        "x-sous"
       ],
       "examples": [
         {
@@ -11032,6 +11109,9 @@
       "fr": "devant",
       "themes": [
         "Position words"
+      ],
+      "confusables": [
+        "x-en-face-de"
       ],
       "examples": [
         {
@@ -15405,6 +15485,9 @@
       "themes": [
         "Hobbies & free time"
       ],
+      "alt": [
+        "les instruments de musique"
+      ],
       "examples": [
         {
           "fr": "Elles ont des instruments de musique.",
@@ -15666,13 +15749,16 @@
       "themes": [
         "Bakery & desserts"
       ],
+      "alt": [
+        "les pains au chocolat"
+      ],
       "confusables": [
         "n-pain-aux-raisins"
       ],
       "examples": [
         {
           "fr": "J'adore les pains au chocolat.",
-          "en": "I love pains au chocolat."
+          "en": "I love chocolate pastries."
         }
       ]
     },
@@ -16366,7 +16452,7 @@
       "examples": [
         {
           "fr": "Tu peux épeler le mot banane ?",
-          "en": "Can you spell the word banana?"
+          "en": "Can you spell the word for banana?"
         }
       ]
     },
@@ -16628,6 +16714,10 @@
       "article": "la",
       "themes": [
         "Fruit & vegetables"
+      ],
+      "confusables": [
+        "n-mur",
+        "adj-mur"
       ],
       "examples": [
         {
@@ -16999,8 +17089,7 @@
       ],
       "examples": [
         {
-          "fr": "Les cannelés sont délicieux.",
-          "en": "Cannelés are delicious."
+          "fr": "Les cannelés sont délicieux."
         }
       ]
     },
@@ -17107,6 +17196,9 @@
       "themes": [
         "Bakery & desserts"
       ],
+      "confusables": [
+        "n-eclair"
+      ],
       "examples": [
         {
           "fr": "Je voudrais un éclair au chocolat, s'il vous plaît.",
@@ -17144,8 +17236,7 @@
       ],
       "examples": [
         {
-          "fr": "J'achète des financiers à la pâtisserie.",
-          "en": "I buy financiers at the cake shop."
+          "fr": "J'achète des financiers à la pâtisserie."
         }
       ]
     },
@@ -17495,6 +17586,9 @@
         "Food & dishes"
       ],
       "kindOf": "n-fromage",
+      "alt": [
+        "les fromages de chèvre"
+      ],
       "examples": [
         {
           "fr": "Deux fromages de chèvre, s'il vous plaît.",
@@ -17971,8 +18065,7 @@
       ],
       "examples": [
         {
-          "fr": "Une tranche de saucisson.",
-          "en": "A slice of saucisson."
+          "fr": "Une tranche de saucisson."
         }
       ]
     },
@@ -18455,7 +18548,7 @@
       "alt": [
         "les crêpes"
       ],
-      "tip": "`On mange des crêpes à la Chandeleur, le 2 février.`",
+      "tip": "`On mange des crêpes à la Chandeleur, le 2 février.` = People eat crêpes at Candlemas, on 2 February.",
       "confusables": [
         "n-pancakes"
       ],
@@ -18869,8 +18962,7 @@
       "kindOf": "n-cafe",
       "examples": [
         {
-          "fr": "Un café viennois, c'est un café avec de la chantilly.",
-          "en": "A café viennois is a coffee with whipped cream."
+          "fr": "Un café viennois, c'est un café avec de la chantilly."
         }
       ]
     },
@@ -19763,8 +19855,7 @@
       ],
       "examples": [
         {
-          "fr": "Moi, j'adore la crème brûlée.",
-          "en": "I love crème brûlée."
+          "fr": "Moi, j'adore la crème brûlée."
         }
       ]
     },
@@ -19942,6 +20033,9 @@
         "Animals"
       ],
       "kindOf": "n-poisson",
+      "alt": [
+        "les poissons rouges"
+      ],
       "examples": [
         {
           "fr": "J'ai des poissons rouges.",
@@ -21294,7 +21388,7 @@
       "id": "n-lego",
       "type": "noun",
       "en": "Lego (the toy)",
-      "fr": "légo",
+      "fr": "Lego",
       "gender": "m",
       "article": "le",
       "themes": [
@@ -21302,7 +21396,7 @@
         "Everyday objects"
       ],
       "alt": [
-        "le Lego",
+        "le légo",
         "les Lego",
         "les légos"
       ],
@@ -21485,6 +21579,7 @@
       "themes": [
         "Everyday objects"
       ],
+      "kindOf": "n-boite",
       "examples": [
         {
           "fr": "J'ai une clé pour la boîte aux lettres.",
@@ -21746,6 +21841,9 @@
         "Everyday objects"
       ],
       "kindOf": "n-crayon",
+      "alt": [
+        "les crayons de couleur"
+      ],
       "examples": [
         {
           "fr": "J'ai des crayons de couleur dans ma trousse.",
@@ -24917,6 +25015,9 @@
       "themes": [
         "Describing"
       ],
+      "confusables": [
+        "adj-jaune"
+      ],
       "examples": [
         {
           "fr": "Hélène a 15 ans. Elle est jeune.",
@@ -25828,6 +25929,7 @@
       "themes": [
         "Shopping"
       ],
+      "kindOf": "n-boite",
       "examples": [
         {
           "fr": "Il y a une boîte de conserve sur la table.",
@@ -25948,7 +26050,8 @@
       ],
       "alt": [
         "Qu'est-ce que vous désirez ?",
-        "Qu'est-ce que vous voulez ?"
+        "Qu'est-ce que vous voulez ?",
+        "Que désirez-vous ?"
       ],
       "tip": "In bakeries you'll often hear `Je vous écoute.` (literally: I'm listening to you)",
       "confusables": [
@@ -25971,7 +26074,8 @@
         "Shopping"
       ],
       "alt": [
-        "Je peux vous aider ?"
+        "Comment puis-je vous aider ?",
+        "Comment est-ce que je peux vous aider ?"
       ],
       "tip": "To a friend: `Comment je peux t'aider ?` In bakeries you'll often hear `Je vous écoute.` (literally: I'm listening to you)",
       "confusables": [
@@ -26014,7 +26118,11 @@
         "Shopping"
       ],
       "alt": [
-        "Combien de… vous désirez ?"
+        "Combien de… vous désirez ?",
+        "Vous voulez combien de… ?",
+        "Combien de… voulez-vous ?",
+        "Vous désirez combien de… ?",
+        "Combien de… désirez-vous ?"
       ],
       "examples": [
         {
@@ -26223,6 +26331,10 @@
         "Questions",
         "Shopping"
       ],
+      "alt": [
+        "Comment préférez-vous payer ?",
+        "Vous préférez payer comment ?"
+      ],
       "examples": [
         {
           "fr": "Comment vous préférez payer ? – Je préfère payer par carte.",
@@ -26317,7 +26429,9 @@
         "Time & dates"
       ],
       "alt": [
-        "Quel jour on est ?"
+        "Quel jour on est ?",
+        "On est quel jour ?",
+        "Nous sommes quel jour ?"
       ]
     },
     {
@@ -26328,6 +26442,10 @@
       "themes": [
         "Questions",
         "Travel & sightseeing"
+      ],
+      "alt": [
+        "Qu'y a-t-il à voir ?",
+        "Il y a quoi à voir ?"
       ],
       "examples": [
         {
@@ -27019,8 +27137,7 @@
       "kindOf": "n-fromage",
       "examples": [
         {
-          "fr": "Tu préfères le fromage blanc ou le yaourt ?",
-          "en": "Do you prefer fromage blanc or yoghurt?"
+          "fr": "Tu préfères le fromage blanc ou le yaourt ?"
         }
       ]
     },
@@ -27367,6 +27484,9 @@
         "Restaurant & café"
       ],
       "kindOf": "n-verre",
+      "alt": [
+        "les verres à eau"
+      ],
       "tip": "`un verre à eau` (the glass) / `un verre d'eau` (a glass of water)",
       "examples": [
         {
@@ -27386,6 +27506,9 @@
         "Restaurant & café"
       ],
       "kindOf": "n-verre",
+      "alt": [
+        "les verres à vin"
+      ],
       "tip": "`un verre à vin` (the glass) / `un verre de vin` (a glass of wine)",
       "examples": [
         {
@@ -27405,6 +27528,9 @@
         "Restaurant & café"
       ],
       "kindOf": "n-tasse",
+      "alt": [
+        "les tasses à café"
+      ],
       "tip": "`une tasse à café` (the cup) / `une tasse de café` (a cup of coffee)",
       "examples": [
         {
@@ -27899,6 +28025,9 @@
         "Travel & sightseeing"
       ],
       "kindOf": "n-bain",
+      "alt": [
+        "les bains thermaux"
+      ],
       "tip": "Plural: `les bains thermaux`.",
       "examples": [
         {
@@ -29005,6 +29134,9 @@
         "Town & places"
       ],
       "tip": "`à côté de` + place = next to: `à côté de la gare`.",
+      "confusables": [
+        "x-a-cote-de"
+      ],
       "examples": [
         {
           "fr": "Et là, à côté, ce sont les jardins.",
@@ -29184,7 +29316,9 @@
         "Transport"
       ],
       "alt": [
-        "le mode de transport"
+        "le mode de transport",
+        "les moyens de transport",
+        "les modes de transport"
       ],
       "tip": "Plural: `les moyens de transport`.",
       "examples": [
@@ -30547,7 +30681,7 @@
     {
       "id": "n-bac",
       "type": "noun",
-      "en": "baccalauréat (school-leaving exam)",
+      "en": "school-leaving exam (end of upper secondary school)",
       "fr": "bac",
       "gender": "m",
       "article": "le",
@@ -30564,7 +30698,7 @@
       "examples": [
         {
           "fr": "Il passe le bac à 18 ans.",
-          "en": "He takes the baccalauréat at 18."
+          "en": "He takes his school-leaving exam at 18."
         }
       ]
     },
@@ -30580,8 +30714,7 @@
       ],
       "examples": [
         {
-          "fr": "Elle étudie dans une grande école.",
-          "en": "She studies at a grande école."
+          "fr": "Elle étudie dans une grande école."
         }
       ]
     },
@@ -31106,8 +31239,7 @@
       ],
       "examples": [
         {
-          "fr": "Le code postal commence par le numéro du département.",
-          "en": "The postcode starts with the number of the département."
+          "fr": "Le code postal commence par le numéro du département."
         }
       ]
     },
@@ -31227,7 +31359,7 @@
     {
       "id": "v-se-garer",
       "type": "verb",
-      "en": "to park",
+      "en": "to park (no object: I park)",
       "infinitive": "se garer",
       "conj": [
         "me gare",
@@ -31241,6 +31373,9 @@
         "Transport"
       ],
       "tip": "`garer la voiture` = to park the car; `une place de parking` = a parking space.",
+      "confusables": [
+        "v-garer"
+      ],
       "examples": [
         {
           "fr": "Je me gare près de mon immeuble.",
@@ -31587,6 +31722,9 @@
         "Position words",
         "Town & places"
       ],
+      "confusables": [
+        "x-a-gauche-de"
+      ],
       "examples": [
         {
           "fr": "Tournez à gauche.",
@@ -31604,7 +31742,8 @@
         "Town & places"
       ],
       "confusables": [
-        "x-tout-droit"
+        "x-tout-droit",
+        "x-a-droite-de"
       ],
       "examples": [
         {
@@ -32681,6 +32820,9 @@
       "themes": [
         "Travel & sightseeing",
         "Everyday objects"
+      ],
+      "alt": [
+        "les cartes postales"
       ],
       "examples": [
         {
@@ -35393,7 +35535,10 @@
       ],
       "alt": [
         "Comment vous vous habillez ?",
-        "Comment t'habilles-tu ?"
+        "Comment t'habilles-tu ?",
+        "Tu t'habilles comment ?",
+        "Comment vous habillez-vous ?",
+        "Vous vous habillez comment ?"
       ],
       "examples": [
         {
@@ -35414,7 +35559,9 @@
         "Clothes & accessories"
       ],
       "alt": [
-        "Comment il vous va ?"
+        "Comment il vous va ?",
+        "Elle vous va comment ?",
+        "Il vous va comment ?"
       ],
       "tip": "`il / elle` = the piece of clothing: `le pantalon` → `il`, `la jupe` → `elle`.",
       "examples": [
@@ -37964,7 +38111,7 @@
       "alt": [
         "les ordinateurs fixes"
       ],
-      "tip": "`un PC` = a computer (portable or fixe).",
+      "tip": "`un PC` = a computer (`portable` or `fixe`).",
       "examples": [
         {
           "fr": "Au bureau, j'ai un ordinateur fixe.",
@@ -38003,7 +38150,7 @@
         "Everyday objects",
         "Transport"
       ],
-      "tip": "Say `gé-pé-èss`.",
+      "tip": "Say \"gé-pé-èss\".",
       "examples": [
         {
           "fr": "Dans la voiture, j'utilise le GPS.",
@@ -38357,14 +38504,16 @@
       "themes": [
         "Everyday objects"
       ],
-      "tip": "The alarm clock (the object) = le réveil.",
-      "confusables": ["n-reveil"],
+      "tip": "The alarm clock (the object) = `le réveil`.",
+      "confusables": [
+        "n-reveil"
+      ],
       "examples": [
         {
           "fr": "L'alarme incendie sonne !",
           "en": "The fire alarm is going off!"
         },
-        { 
+        {
           "fr": "J'ai trois alarmes sur mon téléphone.",
           "en": "I have three alarms on my phone."
         }
@@ -39455,7 +39604,7 @@
     {
       "id": "v-servir",
       "type": "verb",
-      "en": "to serve; to be used for (servir à)",
+      "en": "to serve; to be used for",
       "infinitive": "servir",
       "conj": [
         "sers",
@@ -39469,7 +39618,7 @@
       "themes": [
         "Common words"
       ],
-      "tip": "Like `partir`: `je sers`, `nous servons`. `Ça sert à quoi ?` = What's it for?",
+      "tip": "Like `partir`: `je sers`, `nous servons`. `servir à` + infinitive = to be used for: `Ça sert à quoi ?` = What's it for?",
       "examples": [
         {
           "fr": "Une montre connectée sert à téléphoner.",
@@ -39499,6 +39648,10 @@
         {
           "fr": "Je suis malade, je dois me reposer.",
           "en": "I'm ill, I have to rest."
+        },
+        {
+          "fr": "Le dimanche, je me repose à la maison.",
+          "en": "On Sundays I rest at home."
         }
       ]
     },
@@ -41042,6 +41195,9 @@
         "Position words",
         "Shopping"
       ],
+      "alt": [
+        "au-dessous"
+      ],
       "tip": "`en dessous de` + noun: `en dessous de la table`. The opposite is `au-dessus`.",
       "confusables": [
         "x-au-dessus"
@@ -41282,7 +41438,9 @@
       "alt": [
         "Tu viens d'où ?",
         "D'où venez-vous ?",
-        "Vous venez d'où ?"
+        "Vous venez d'où ?",
+        "D'où tu viens ?",
+        "D'où vous venez ?"
       ],
       "examples": [
         {
@@ -42333,6 +42491,9 @@
         "Body & health"
       ],
       "tip": "`prendre un bain` = to have a bath; `prendre une douche` = to have a shower.",
+      "confusables": [
+        "n-baignoire"
+      ],
       "examples": [
         {
           "fr": "Le dimanche, je prends un bain.",
@@ -42351,8 +42512,10 @@
         "Home & housework",
         "Everyday objects"
       ],
-      "tip": "From `se réveiller`. `Le réveil sonne.` = The alarm goes off. On a phone, you can also say: mettre une alarme.",
-      "confusables": ["n-alarme"],
+      "tip": "From `se réveiller`. `Le réveil sonne.` = The alarm goes off. On a phone, you can also say: `mettre une alarme`.",
+      "confusables": [
+        "n-alarme"
+      ],
       "examples": [
         {
           "fr": "Mon réveil est sur la table de nuit.",
@@ -42654,7 +42817,7 @@
       "gender": "f",
       "article": "la",
       "themes": [
-        "Common words"
+        "Law & justice"
       ],
       "examples": [
         {
@@ -42778,6 +42941,10 @@
       "themes": [
         "Home & housework"
       ],
+      "confusables": [
+        "n-mure",
+        "adj-mur"
+      ],
       "examples": [
         {
           "fr": "Il y a un tableau sur le mur.",
@@ -42867,7 +43034,7 @@
       "gender": "f",
       "article": "la",
       "themes": [
-        "Common words"
+        "Law & justice"
       ],
       "examples": [
         {
@@ -42958,6 +43125,9 @@
         "Home & housework"
       ],
       "tip": "`une chambre d'hôtel` = a hotel room.",
+      "confusables": [
+        "n-piece"
+      ],
       "examples": [
         {
           "fr": "Ma chambre est au premier étage.",
@@ -43158,6 +43328,7 @@
         "Home & housework",
         "Everyday objects"
       ],
+      "kindOf": "n-four",
       "alt": [
         "le micro-ondes",
         "les fours à micro-ondes"
@@ -43314,6 +43485,10 @@
         {
           "fr": "Je vais me crémer le visage après la douche.",
           "en": "I'm going to put cream on my face after the shower."
+        },
+        {
+          "fr": "Après la douche, je me crème le visage.",
+          "en": "After the shower I put cream on my face."
         }
       ]
     },
@@ -43439,6 +43614,9 @@
       "themes": [
         "Common words",
         "Nature & weather"
+      ],
+      "confusables": [
+        "v-murir"
       ],
       "examples": [
         {
@@ -43652,6 +43830,10 @@
         {
           "fr": "Nous adorons nous retrouver dans un bar près du bureau.",
           "en": "We love meeting up in a bar near the office."
+        },
+        {
+          "fr": "Le vendredi soir, nous nous retrouvons au café.",
+          "en": "On Friday evenings we meet up at the café."
         }
       ]
     },
@@ -43833,7 +44015,7 @@
     {
       "id": "v-nourrir",
       "type": "verb",
-      "en": "to feed",
+      "en": "to feed, to nourish",
       "infinitive": "nourrir",
       "conj": [
         "nourris",
@@ -43951,6 +44133,9 @@
       "rule": "-ir-iss",
       "themes": [
         "Home & housework"
+      ],
+      "acceptedSynonyms": [
+        "v-construire"
       ],
       "examples": [
         {
@@ -44284,6 +44469,9 @@
         "Jobs & work"
       ],
       "tip": "`une réunion` = a meeting.",
+      "confusables": [
+        "v-reunifier"
+      ],
       "examples": [
         {
           "fr": "Je réunis tous les employés pour une réunion.",
@@ -44384,6 +44572,9 @@
         "Fruit & vegetables"
       ],
       "tip": "From `mûr` (ripe).",
+      "confusables": [
+        "v-mourir"
+      ],
       "examples": [
         {
           "fr": "Les fruits mûrissent trop vite avec la chaleur.",
@@ -44443,7 +44634,7 @@
     {
       "id": "v-se-rejouir",
       "type": "verb",
-      "en": "to look forward to, to be delighted (se réjouir de)",
+      "en": "to look forward to, to be delighted",
       "infinitive": "se réjouir",
       "conj": [
         "me réjouis",
@@ -44457,6 +44648,7 @@
       "themes": [
         "Likes & opinions"
       ],
+      "tip": "`se réjouir de` + noun: `je me réjouis des vacances`.",
       "examples": [
         {
           "fr": "Je me réjouis de l'arrivée du printemps.",
@@ -44976,7 +45168,7 @@
     {
       "id": "v-assister",
       "type": "verb",
-      "en": "to attend, to go to (assister à)",
+      "en": "to attend, to go to (an event)",
       "infinitive": "assister",
       "conj": [
         "j'assiste",
@@ -46155,6 +46347,9 @@
         "Colours",
         "Describing"
       ],
+      "acceptedSynonyms": [
+        "adj-sombre"
+      ],
       "tip": "After a colour it never changes: `des yeux marron foncé`, `une jupe bleu foncé`. The opposite is `clair`.",
       "examples": [
         {
@@ -46265,6 +46460,1106 @@
         {
           "fr": "Il a les cheveux poivre et sel.",
           "en": "He has salt-and-pepper hair."
+        }
+      ]
+    },
+    {
+      "id": "n-choix",
+      "type": "noun",
+      "en": "choice",
+      "fr": "choix",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Common words",
+        "Shopping"
+      ],
+      "tip": "From `choisir`. Same in the plural: `les choix`.",
+      "examples": [
+        {
+          "fr": "Il y a beaucoup de choix dans ce magasin.",
+          "en": "There is a lot of choice in this shop."
+        }
+      ]
+    },
+    {
+      "id": "n-reflexion",
+      "type": "noun",
+      "en": "thought, reflection",
+      "fr": "réflexion",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Common words",
+        "School & studies"
+      ],
+      "tip": "From `réfléchir`.",
+      "examples": [
+        {
+          "fr": "Après réflexion, je préfère rester à la maison.",
+          "en": "After thinking about it, I prefer to stay at home."
+        }
+      ]
+    },
+    {
+      "id": "n-punition",
+      "type": "noun",
+      "en": "punishment",
+      "fr": "punition",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "School & studies",
+        "Family & relationships"
+      ],
+      "tip": "From `punir`.",
+      "examples": [
+        {
+          "fr": "Pas de télé ce soir : c'est ta punition !",
+          "en": "No TV tonight: that's your punishment!"
+        }
+      ]
+    },
+    {
+      "id": "n-inscription",
+      "type": "noun",
+      "en": "registration, enrolment",
+      "fr": "inscription",
+      "gender": "f",
+      "article": "l'",
+      "themes": [
+        "School & studies"
+      ],
+      "tip": "`un formulaire d'inscription` = a registration form.",
+      "examples": [
+        {
+          "fr": "L'inscription au cours de français est en septembre.",
+          "en": "Registration for the French course is in September."
+        }
+      ]
+    },
+    {
+      "id": "n-communaute",
+      "type": "noun",
+      "en": "community",
+      "fr": "communauté",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "People & identity"
+      ],
+      "examples": [
+        {
+          "fr": "Il y a une grande communauté française à Londres.",
+          "en": "There's a big French community in London."
+        }
+      ]
+    },
+    {
+      "id": "n-exportation",
+      "type": "noun",
+      "en": "export",
+      "fr": "exportation",
+      "gender": "f",
+      "article": "l'",
+      "themes": [
+        "Jobs & work"
+      ],
+      "examples": [
+        {
+          "fr": "Les exportations de vin augmentent.",
+          "en": "Wine exports are going up."
+        }
+      ]
+    },
+    {
+      "id": "n-rafraichissement",
+      "type": "noun",
+      "en": "refreshment, cold drink",
+      "fr": "rafraîchissement",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Drinks"
+      ],
+      "examples": [
+        {
+          "fr": "Après la randonnée, nous prenons un rafraîchissement.",
+          "en": "After the hike we have a cold drink."
+        }
+      ]
+    },
+    {
+      "id": "n-eclair",
+      "type": "noun",
+      "en": "flash of lightning",
+      "fr": "éclair",
+      "gender": "m",
+      "article": "l'",
+      "themes": [
+        "Nature & weather"
+      ],
+      "tip": "`un éclair au chocolat` is the pastry.",
+      "confusables": [
+        "n-eclair-au-chocolat"
+      ],
+      "examples": [
+        {
+          "fr": "Pendant l'orage, il y a des éclairs.",
+          "en": "During the storm there is lightning."
+        }
+      ]
+    },
+    {
+      "id": "n-piece",
+      "type": "noun",
+      "en": "room (in a flat or house)",
+      "fr": "pièce",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "`une pièce` = any room; `une chambre` = a bedroom. Also a coin (`une pièce de 2 euros`) and a play (`une pièce de théâtre`).",
+      "confusables": [
+        "n-chambre"
+      ],
+      "examples": [
+        {
+          "fr": "Mon appartement a trois pièces : le salon, la chambre et la cuisine.",
+          "en": "My flat has three rooms: the living room, the bedroom and the kitchen."
+        }
+      ]
+    },
+    {
+      "id": "n-fauteuil",
+      "type": "noun",
+      "en": "armchair",
+      "fr": "fauteuil",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "Said \"fo-teuy\".",
+      "examples": [
+        {
+          "fr": "Mon grand-père lit dans son fauteuil.",
+          "en": "My grandfather reads in his armchair."
+        }
+      ]
+    },
+    {
+      "id": "n-tapis",
+      "type": "noun",
+      "en": "rug, carpet",
+      "fr": "tapis",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "Same in the plural: `les tapis`. `un tapis de yoga` = a yoga mat.",
+      "examples": [
+        {
+          "fr": "Le chat dort sur le tapis.",
+          "en": "The cat is sleeping on the rug."
+        }
+      ]
+    },
+    {
+      "id": "n-tableau",
+      "type": "noun",
+      "en": "painting, picture (on a wall)",
+      "fr": "tableau",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework",
+        "Hobbies & free time"
+      ],
+      "tip": "Also the board in a classroom. Plural: `les tableaux`.",
+      "examples": [
+        {
+          "fr": "Il y a un joli tableau au-dessus du canapé.",
+          "en": "There's a nice painting above the sofa."
+        }
+      ]
+    },
+    {
+      "id": "n-armoire",
+      "type": "noun",
+      "en": "wardrobe",
+      "fr": "armoire",
+      "gender": "f",
+      "article": "l'",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Mes vêtements sont dans l'armoire.",
+          "en": "My clothes are in the wardrobe."
+        }
+      ]
+    },
+    {
+      "id": "n-commode",
+      "type": "noun",
+      "en": "chest of drawers",
+      "fr": "commode",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "As an adjective, `commode` means handy, practical.",
+      "examples": [
+        {
+          "fr": "Mes pulls sont dans la commode.",
+          "en": "My jumpers are in the chest of drawers."
+        }
+      ]
+    },
+    {
+      "id": "n-table-de-chevet",
+      "type": "noun",
+      "en": "bedside table",
+      "fr": "table de chevet",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "kindOf": "n-table",
+      "alt": [
+        "la table de nuit",
+        "les tables de chevet"
+      ],
+      "examples": [
+        {
+          "fr": "Mon réveil est sur la table de chevet.",
+          "en": "My alarm clock is on the bedside table."
+        }
+      ]
+    },
+    {
+      "id": "n-radiateur",
+      "type": "noun",
+      "en": "radiator",
+      "fr": "radiateur",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Il fait froid, j'allume le radiateur.",
+          "en": "It's cold, I'm turning on the radiator."
+        }
+      ]
+    },
+    {
+      "id": "n-baignoire",
+      "type": "noun",
+      "en": "bathtub",
+      "fr": "baignoire",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "`le bain` = the bath you take: `prendre un bain`.",
+      "confusables": [
+        "n-bain"
+      ],
+      "examples": [
+        {
+          "fr": "Il y a une baignoire dans la salle de bains.",
+          "en": "There is a bathtub in the bathroom."
+        }
+      ]
+    },
+    {
+      "id": "n-lavabo",
+      "type": "noun",
+      "en": "washbasin (in the bathroom)",
+      "fr": "lavabo",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "The kitchen sink is `l'évier`.",
+      "examples": [
+        {
+          "fr": "Je me lave les mains au lavabo.",
+          "en": "I wash my hands at the washbasin."
+        }
+      ]
+    },
+    {
+      "id": "n-rideau",
+      "type": "noun",
+      "en": "curtain",
+      "fr": "rideau",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "Plural: `les rideaux`.",
+      "examples": [
+        {
+          "fr": "Je ferme le rideau de ma chambre.",
+          "en": "I close my bedroom curtain."
+        }
+      ]
+    },
+    {
+      "id": "n-rideau-de-douche",
+      "type": "noun",
+      "en": "shower curtain",
+      "fr": "rideau de douche",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "kindOf": "n-rideau",
+      "alt": [
+        "les rideaux de douche"
+      ],
+      "examples": [
+        {
+          "fr": "Le rideau de douche est orange.",
+          "en": "The shower curtain is orange."
+        }
+      ]
+    },
+    {
+      "id": "n-tabouret",
+      "type": "noun",
+      "en": "stool",
+      "fr": "tabouret",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework"
+      ],
+      "examples": [
+        {
+          "fr": "Dans la cuisine, il y a quatre tabourets.",
+          "en": "In the kitchen there are four stools."
+        }
+      ]
+    },
+    {
+      "id": "n-four",
+      "type": "noun",
+      "en": "oven",
+      "fr": "four",
+      "gender": "m",
+      "article": "le",
+      "themes": [
+        "Home & housework",
+        "Food & dishes"
+      ],
+      "tip": "`le four à micro-ondes` (`le micro-ondes`) = the microwave.",
+      "examples": [
+        {
+          "fr": "Le gâteau est dans le four.",
+          "en": "The cake is in the oven."
+        }
+      ]
+    },
+    {
+      "id": "n-boite",
+      "type": "noun",
+      "en": "box",
+      "fr": "boîte",
+      "gender": "f",
+      "article": "la",
+      "themes": [
+        "Everyday objects"
+      ],
+      "tip": "In speech, `une boîte` is also a company or a nightclub.",
+      "examples": [
+        {
+          "fr": "Le chat est dans la boîte.",
+          "en": "The cat is in the box."
+        }
+      ]
+    },
+    {
+      "id": "v-assombrir",
+      "type": "verb",
+      "en": "to darken, to make darker",
+      "infinitive": "assombrir",
+      "conj": [
+        "j'assombris",
+        "assombris",
+        "assombrit",
+        "assombrissons",
+        "assombrissez",
+        "assombrissent"
+      ],
+      "rule": "-ir-iss",
+      "themes": [
+        "Nature & weather",
+        "Describing"
+      ],
+      "tip": "From `sombre` (dark).",
+      "examples": [
+        {
+          "fr": "Les nuages assombrissent le ciel.",
+          "en": "The clouds are darkening the sky."
+        }
+      ]
+    },
+    {
+      "id": "v-s-assombrir",
+      "type": "verb",
+      "en": "to get dark, to cloud over (the sky)",
+      "infinitive": "s'assombrir",
+      "conj": [
+        "m'assombris",
+        "t'assombris",
+        "s'assombrit",
+        "nous assombrissons",
+        "vous assombrissez",
+        "s'assombrissent"
+      ],
+      "rule": "-ir-iss",
+      "themes": [
+        "Nature & weather"
+      ],
+      "tip": "The opposite is `s'éclaircir`.",
+      "examples": [
+        {
+          "fr": "Le ciel s'assombrit, il va pleuvoir.",
+          "en": "The sky is getting dark, it's going to rain."
+        }
+      ]
+    },
+    {
+      "id": "v-eclaircir",
+      "type": "verb",
+      "en": "to lighten, to make lighter",
+      "infinitive": "éclaircir",
+      "conj": [
+        "j'éclaircis",
+        "éclaircis",
+        "éclaircit",
+        "éclaircissons",
+        "éclaircissez",
+        "éclaircissent"
+      ],
+      "rule": "-ir-iss",
+      "themes": [
+        "Describing",
+        "Colours"
+      ],
+      "tip": "From `clair`: `rendre clair`.",
+      "examples": [
+        {
+          "fr": "Le soleil éclaircit mes cheveux en été.",
+          "en": "The sun lightens my hair in summer."
+        }
+      ]
+    },
+    {
+      "id": "v-s-eclaircir",
+      "type": "verb",
+      "en": "to clear up, to brighten (the sky)",
+      "infinitive": "s'éclaircir",
+      "conj": [
+        "m'éclaircis",
+        "t'éclaircis",
+        "s'éclaircit",
+        "nous éclaircissons",
+        "vous éclaircissez",
+        "s'éclaircissent"
+      ],
+      "rule": "-ir-iss",
+      "themes": [
+        "Nature & weather"
+      ],
+      "tip": "The opposite is `s'assombrir`.",
+      "examples": [
+        {
+          "fr": "Après la pluie, le ciel s'éclaircit.",
+          "en": "After the rain, the sky clears up."
+        }
+      ]
+    },
+    {
+      "id": "v-enlaidir",
+      "type": "verb",
+      "en": "to make uglier",
+      "infinitive": "enlaidir",
+      "conj": [
+        "j'enlaidis",
+        "enlaidis",
+        "enlaidit",
+        "enlaidissons",
+        "enlaidissez",
+        "enlaidissent"
+      ],
+      "rule": "-ir-iss",
+      "themes": [
+        "Describing",
+        "Home & housework"
+      ],
+      "tip": "From `laid`: `rendre laid`. The opposite is `embellir`; `s'enlaidir` = to get uglier.",
+      "examples": [
+        {
+          "fr": "Ces grands immeubles enlaidissent la ville.",
+          "en": "These big buildings make the town uglier."
+        }
+      ]
+    },
+    {
+      "id": "v-epaissir",
+      "type": "verb",
+      "en": "to thicken",
+      "infinitive": "épaissir",
+      "conj": [
+        "j'épaissis",
+        "épaissis",
+        "épaissit",
+        "épaississons",
+        "épaississez",
+        "épaississent"
+      ],
+      "rule": "-ir-iss",
+      "themes": [
+        "Food & dishes",
+        "Describing"
+      ],
+      "tip": "From `épais`: `rendre épais`.",
+      "examples": [
+        {
+          "fr": "La sauce épaissit sur le feu.",
+          "en": "The sauce thickens on the heat."
+        }
+      ]
+    },
+    {
+      "id": "v-verdir",
+      "type": "verb",
+      "en": "to turn green",
+      "infinitive": "verdir",
+      "conj": [
+        "verdis",
+        "verdis",
+        "verdit",
+        "verdissons",
+        "verdissez",
+        "verdissent"
+      ],
+      "rule": "-ir-iss",
+      "themes": [
+        "Nature & weather",
+        "Colours"
+      ],
+      "tip": "From `vert`.",
+      "examples": [
+        {
+          "fr": "Au printemps, les arbres verdissent.",
+          "en": "In spring the trees turn green."
+        }
+      ]
+    },
+    {
+      "id": "v-brunir",
+      "type": "verb",
+      "en": "to tan, to turn brown",
+      "infinitive": "brunir",
+      "conj": [
+        "brunis",
+        "brunis",
+        "brunit",
+        "brunissons",
+        "brunissez",
+        "brunissent"
+      ],
+      "rule": "-ir-iss",
+      "themes": [
+        "Colours",
+        "Body & health"
+      ],
+      "tip": "From `brun`. For skin, people usually say `bronzer`.",
+      "examples": [
+        {
+          "fr": "Au soleil, ma peau brunit vite.",
+          "en": "In the sun my skin tans quickly."
+        }
+      ]
+    },
+    {
+      "id": "v-geler",
+      "type": "verb",
+      "en": "to freeze",
+      "infinitive": "geler",
+      "conj": [
+        "gèle",
+        "gèles",
+        "gèle",
+        "gelons",
+        "gelez",
+        "gèlent"
+      ],
+      "rule": "e→è",
+      "themes": [
+        "Nature & weather"
+      ],
+      "tip": "Like `acheter`: `il gèle`, `nous gelons`.",
+      "examples": [
+        {
+          "fr": "En hiver, il gèle souvent la nuit.",
+          "en": "In winter it often freezes at night."
+        }
+      ]
+    },
+    {
+      "id": "v-construire",
+      "type": "verb",
+      "en": "to build",
+      "infinitive": "construire",
+      "conj": [
+        "construis",
+        "construis",
+        "construit",
+        "construisons",
+        "construisez",
+        "construisent"
+      ],
+      "rule": "irregular",
+      "themes": [
+        "Home & housework",
+        "Town & places"
+      ],
+      "acceptedSynonyms": [
+        "v-batir"
+      ],
+      "tip": "Like `conduire`. `bâtir` = `construire`.",
+      "examples": [
+        {
+          "fr": "Ils construisent une nouvelle école dans le quartier.",
+          "en": "They're building a new school in the neighbourhood."
+        }
+      ]
+    },
+    {
+      "id": "v-entreprendre",
+      "type": "verb",
+      "en": "to undertake, to take on",
+      "infinitive": "entreprendre",
+      "conj": [
+        "j'entreprends",
+        "entreprends",
+        "entreprend",
+        "entreprenons",
+        "entreprenez",
+        "entreprennent"
+      ],
+      "rule": "irregular",
+      "themes": [
+        "Jobs & work",
+        "Common words"
+      ],
+      "tip": "Like `prendre`. `une entreprise` = a company.",
+      "examples": [
+        {
+          "fr": "Vous réussissez tout ce que vous entreprenez.",
+          "en": "You succeed in everything you take on."
+        }
+      ]
+    },
+    {
+      "id": "v-reunifier",
+      "type": "verb",
+      "en": "to reunify, to make one again",
+      "infinitive": "réunifier",
+      "conj": [
+        "réunifie",
+        "réunifies",
+        "réunifie",
+        "réunifions",
+        "réunifiez",
+        "réunifient"
+      ],
+      "themes": [
+        "Common words"
+      ],
+      "tip": "`réunir` = to gather people; `réunifier` = to make one again (a country).",
+      "confusables": [
+        "v-reunir"
+      ],
+      "examples": [
+        {
+          "fr": "Le pays veut réunifier ses deux régions.",
+          "en": "The country wants to reunify its two regions."
+        }
+      ]
+    },
+    {
+      "id": "v-trinquer",
+      "type": "verb",
+      "en": "to clink glasses, to drink a toast",
+      "infinitive": "trinquer",
+      "conj": [
+        "trinque",
+        "trinques",
+        "trinque",
+        "trinquons",
+        "trinquez",
+        "trinquent"
+      ],
+      "themes": [
+        "Drinks",
+        "Hobbies & free time"
+      ],
+      "tip": "You say `Santé !` or `Tchin-tchin !`.",
+      "examples": [
+        {
+          "fr": "Nous remplissons nos verres pour trinquer tous ensemble.",
+          "en": "We fill our glasses to drink a toast all together."
+        }
+      ]
+    },
+    {
+      "id": "v-se-loger",
+      "type": "verb",
+      "en": "to find somewhere to live",
+      "infinitive": "se loger",
+      "conj": [
+        "me loge",
+        "te loges",
+        "se loge",
+        "nous logeons",
+        "vous logez",
+        "se logent"
+      ],
+      "rule": "-ger",
+      "themes": [
+        "Home & housework"
+      ],
+      "tip": "From `le logement`.",
+      "examples": [
+        {
+          "fr": "À Paris, il est difficile de se loger.",
+          "en": "In Paris it's hard to find somewhere to live."
+        }
+      ]
+    },
+    {
+      "id": "v-garer",
+      "type": "verb",
+      "en": "to park (a car)",
+      "infinitive": "garer",
+      "conj": [
+        "gare",
+        "gares",
+        "gare",
+        "garons",
+        "garez",
+        "garent"
+      ],
+      "themes": [
+        "Transport"
+      ],
+      "tip": "`garer la voiture` = to park the car; with no object, `se garer`: `je me gare`.",
+      "confusables": [
+        "v-se-garer"
+      ],
+      "examples": [
+        {
+          "fr": "Nous garons notre voiture dans la rue.",
+          "en": "We park our car in the street."
+        }
+      ]
+    },
+    {
+      "id": "adj-tetu",
+      "type": "adjective",
+      "en": "stubborn",
+      "masc": "têtu",
+      "fem": "têtue",
+      "themes": [
+        "Describing",
+        "People & identity"
+      ],
+      "examples": [
+        {
+          "fr": "Mon fils est très têtu.",
+          "en": "My son is very stubborn."
+        }
+      ]
+    },
+    {
+      "id": "adj-ronchon",
+      "type": "adjective",
+      "en": "grumpy (informal)",
+      "masc": "ronchon",
+      "fem": "ronchonne",
+      "themes": [
+        "Describing",
+        "People & identity"
+      ],
+      "tip": "Informal. You also hear `elle est ronchon` for a woman.",
+      "examples": [
+        {
+          "fr": "Le matin, avant mon café, je suis ronchonne.",
+          "en": "In the morning, before my coffee, I'm grumpy.",
+          "eitherGender": true
+        }
+      ]
+    },
+    {
+      "id": "adj-sombre",
+      "type": "adjective",
+      "en": "dark (a room, the sky)",
+      "masc": "sombre",
+      "fem": "sombre",
+      "themes": [
+        "Describing",
+        "Nature & weather"
+      ],
+      "tip": "After a colour name, people usually say `foncé`: `bleu foncé`. The opposite is `clair`.",
+      "confusables": [
+        "adj-fonce"
+      ],
+      "examples": [
+        {
+          "fr": "Ma chambre est petite et sombre.",
+          "en": "My bedroom is small and dark."
+        }
+      ]
+    },
+    {
+      "id": "adj-pale",
+      "type": "adjective",
+      "en": "pale",
+      "masc": "pâle",
+      "fem": "pâle",
+      "themes": [
+        "Describing",
+        "Body & health"
+      ],
+      "tip": "From it: `pâlir` (to go pale).",
+      "examples": [
+        {
+          "fr": "Tu es malade ? Tu es tout pâle !",
+          "en": "Are you ill? You're very pale!"
+        }
+      ]
+    },
+    {
+      "id": "adj-mur",
+      "type": "adjective",
+      "en": "ripe",
+      "masc": "mûr",
+      "fem": "mûre",
+      "themes": [
+        "Fruit & vegetables",
+        "Food & dishes"
+      ],
+      "tip": "From it: `mûrir`. Don't confuse `mûr` (ripe), `le mur` (wall) and `la mûre` (blackberry).",
+      "confusables": [
+        "n-mur",
+        "n-mure"
+      ],
+      "examples": [
+        {
+          "fr": "Les bananes sont bien mûres.",
+          "en": "The bananas are nice and ripe."
+        }
+      ]
+    },
+    {
+      "id": "adj-rafraichissant",
+      "type": "adjective",
+      "en": "refreshing",
+      "masc": "rafraîchissant",
+      "fem": "rafraîchissante",
+      "themes": [
+        "Drinks",
+        "Describing"
+      ],
+      "tip": "From `rafraîchir`.",
+      "examples": [
+        {
+          "fr": "Une limonade bien fraîche, c'est rafraîchissant !",
+          "en": "A nice cold lemonade is refreshing!"
+        }
+      ]
+    },
+    {
+      "id": "x-presque",
+      "type": "expression",
+      "en": "almost, nearly",
+      "fr": "presque",
+      "themes": [
+        "Quantity & degree",
+        "Time & dates"
+      ],
+      "tip": "`C'est presque le week-end` = `c'est bientôt le week-end`: it's nearly the weekend.",
+      "examples": [
+        {
+          "fr": "Mon verre est presque vide.",
+          "en": "My glass is almost empty."
+        }
+      ]
+    },
+    {
+      "id": "x-donner-a-manger",
+      "type": "expression",
+      "en": "to give food to (a pet, a child)",
+      "fr": "donner à manger",
+      "themes": [
+        "Animals",
+        "Food & dishes"
+      ],
+      "tip": "`donner à manger à quelqu'un` = `nourrir`.",
+      "examples": [
+        {
+          "fr": "Tu peux donner à manger au chat ce soir ?",
+          "en": "Can you feed the cat tonight?"
+        }
+      ]
+    },
+    {
+      "id": "x-suffisamment",
+      "type": "expression",
+      "en": "enough, sufficiently",
+      "fr": "suffisamment",
+      "themes": [
+        "Quantity & degree"
+      ],
+      "acceptedSynonyms": [
+        "x-assez"
+      ],
+      "tip": "`suffisamment de` + noun, like `assez de`.",
+      "examples": [
+        {
+          "fr": "Les fleurs fleurissent quand il y a suffisamment de soleil.",
+          "en": "The flowers bloom when there is enough sun."
+        }
+      ]
+    },
+    {
+      "id": "x-sous",
+      "type": "expression",
+      "en": "under",
+      "fr": "sous",
+      "themes": [
+        "Position words"
+      ],
+      "tip": "The opposite is `sur`.",
+      "confusables": [
+        "x-sur"
+      ],
+      "examples": [
+        {
+          "fr": "Le chat dort sous la table.",
+          "en": "The cat is sleeping under the table."
+        }
+      ]
+    },
+    {
+      "id": "x-derriere",
+      "type": "expression",
+      "en": "behind",
+      "fr": "derrière",
+      "themes": [
+        "Position words"
+      ],
+      "tip": "The opposite is `devant`.",
+      "examples": [
+        {
+          "fr": "Le jardin est derrière la maison.",
+          "en": "The garden is behind the house."
+        }
+      ]
+    },
+    {
+      "id": "x-a-cote-de",
+      "type": "expression",
+      "en": "next to",
+      "fr": "à côté de",
+      "themes": [
+        "Position words",
+        "Town & places"
+      ],
+      "tip": "`de` changes: `à côté du parc`, `à côté de l'école`, `à côté des magasins`. With no noun after it, `à côté` = next door, nearby.",
+      "confusables": [
+        "x-a-cote"
+      ],
+      "examples": [
+        {
+          "fr": "La boulangerie est à côté de la poste.",
+          "en": "The bakery is next to the post office."
+        }
+      ]
+    },
+    {
+      "id": "x-en-face-de",
+      "type": "expression",
+      "en": "opposite, across from",
+      "fr": "en face de",
+      "themes": [
+        "Position words",
+        "Town & places"
+      ],
+      "tip": "`en face du parc`. In front of is `devant`.",
+      "confusables": [
+        "x-devant"
+      ],
+      "examples": [
+        {
+          "fr": "L'école est en face de la gare.",
+          "en": "The school is opposite the station."
+        }
+      ]
+    },
+    {
+      "id": "x-a-droite-de",
+      "type": "expression",
+      "en": "to the right of",
+      "fr": "à droite de",
+      "themes": [
+        "Position words"
+      ],
+      "tip": "`à droite du cinéma`. With no noun after it, `à droite` = on the right.",
+      "confusables": [
+        "x-a-droite"
+      ],
+      "examples": [
+        {
+          "fr": "Le salon est à droite de la cuisine.",
+          "en": "The living room is to the right of the kitchen."
+        }
+      ]
+    },
+    {
+      "id": "x-a-gauche-de",
+      "type": "expression",
+      "en": "to the left of",
+      "fr": "à gauche de",
+      "themes": [
+        "Position words"
+      ],
+      "tip": "`à gauche du supermarché`. With no noun after it, `à gauche` = on the left.",
+      "confusables": [
+        "x-a-gauche"
+      ],
+      "examples": [
+        {
+          "fr": "La chaise est à gauche de la table.",
+          "en": "The chair is to the left of the table."
         }
       ]
     }
